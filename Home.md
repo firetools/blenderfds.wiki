@@ -1,9 +1,7 @@
-# Welcome to the *BlenderFDS* addon wiki!
+This is the home wiki page of *BlenderFDS*, the open user interface for the NIST Fire Dynamics Simulator (FDS) [NIST Fire Dynamics Simulator (FDS)](https://pages.nist.gov/fds-smv/).
 
-The open user interface for the NIST Fire Dynamics Simulator (FDS) [NIST Fire Dynamics Simulator (FDS)](https://pages.nist.gov/fds-smv/).
-
- * **Learn** how to use BlenderFDS on the wiki pages, listed on the right.
- * **Discuss** about its usage on the [BlenderFDS discussion group](https://groups.google.com/g/blenderfds).
+ * **Learn** how to use this tool on the [wiki pages](https://github.com/firetools/blenderfds/wiki).
+ * **Discuss** about the usage on its [discussion group](https://groups.google.com/g/blenderfds).
  * File **issues** on the [issue tracker](https://github.com/firetools/blenderfds/issues). 
  
 ---

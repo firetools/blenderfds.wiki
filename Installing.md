@@ -2,21 +2,24 @@ This wiki page describes how to set up your *BlenderFDS* installation.
 
 ## Requirements
 
-First, install the [Blender application](https://www.blender.org/) on your computer, as explained in the relevant [Blender documentation](https://docs.blender.org/manual/en/latest/getting_started/installing/index.html).
+First, install the [Blender application](https://www.blender.org/) on your computer,
+as explained in the relevant [Blender documentation](https://docs.blender.org/manual/en/latest/getting_started/installing/index.html).
 
 Take a look at the [software requirements](Software-requirements) page for required software versions.
 
 ## Install a *stable* version
 
-Being so specific in scope, the *BlenderFDS* addon is not distributed with Blender. To begin using this plugin, you need to download, install, and enable the latest released version as follows.
+Being so specific in scope, the *BlenderFDS* addon is not distributed with Blender.
+To begin using this plugin, you need to download, install, and enable the latest released version as follows.
 
 ### Step 1: Download the plugin
 
-Go to the [release page](https://github.com/firetools/blenderfds/releases) and click on the `blenderfds.zip` package of the latest release.
-
-![](images/FIXME.png)
+Go to the [release page](https://github.com/firetools/blenderfds/releases)
+and click on the `blenderfds.zip` package of the latest release.
 
 The release zipped file is downloaded to your computer.
+
+![](images/installing/pref_addon_download.png)
 
 ### Step 2: Install and enable the addon
 
@@ -26,11 +29,14 @@ To install the just downloaded release:
  * open the `Preferences` panel by clicking on the `Edit > Preferences` menu;
  * select the `Add-ons` section in the `Preferences` panel;
  * click on the `Install` button and use the file browser to select the `blenderfds.zip` you downloaded in the previous step;
- * enable the *BlenderFDS* addon by checking the box to the right;
+ * enable the *BlenderFDS* addon by checking the box to the left;
+
+![](images/installing/pref_addon_enable.png)
 
 The BlenderFDS functionality should become immediately available.
 
-If the addon does not activate, check the console window for any errors that may have occurred. In this case, please file an issue on the [issue tracker](https://github.com/firetools/blenderfds/issues).
+If the addon does not activate, check the console window for any errors that may have occurred.
+In this case, please file an issue on the [issue tracker](https://github.com/firetools/blenderfds/issues).
 
 ### Step 3: Post install setup
 
@@ -39,6 +45,8 @@ By clicking on the arrow at the left of the addon in the `Preferences > Add-ons`
 FIXME link to prefs wiki page
 
 Click on the `Load BlenderFDS default settings` button to complete the setup.
+
+![](images/installing/pref_addon_postinstall.png)
 
 ## Install a *live* development version
 
@@ -69,6 +77,8 @@ To enable the just cloned addon:
  * select the `Add-ons` section in the `Preferences` panel;
  * search and enable the *BlenderFDS* addon by checking the box to the right;
 
+![](images/installing/pref_addon_enable.png)
+
 The BlenderFDS functionality should become immediately available.
 
 If the addon does not activate, check the console window for any errors that may have occurred. In this case, please file an issue on the [issue tracker](https://github.com/firetools/blenderfds/issues).
@@ -77,3 +87,5 @@ If the addon does not activate, check the console window for any errors that may
 ### Step 3: Post install setup
 
 Do what is described in step 3 of the previous paragraph to setup the addon.
+
+![](images/installing/ui_imported_couch.png)

@@ -40,11 +40,9 @@ In this case, please file an issue on the [issue tracker](https://github.com/fir
 
 ### Step 3: Post install setup
 
-By clicking on the arrow at the left of the addon in the `Preferences > Add-ons` panel, you can see the relevant information and links. In the same section, you find the *BlenderFDS* preferences.
+By clicking on the arrow at the left of the addon in the `Preferences > Add-ons` panel, you can see the relevant information and links. In the same section, you find the *BlenderFDS* [preferences]().
 
-FIXME link to prefs wiki page
-
-Click on the `Load BlenderFDS default settings` button to complete the setup.
+Click on the `Load Default BlenderFDS Settings` button to complete the setup.
 
 ![](images/installing/pref_addon_postinstall.png)
 

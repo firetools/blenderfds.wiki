@@ -1,4 +1,4 @@
-#### 2020-11-01: [BlenderFDS 5.0.0](https://github.com/firetools/blenderfds/releases/tag/v5.0.0)
+#### UNRELEASED: [BlenderFDS 5.0.0](https://github.com/firetools/blenderfds/releases/tag/v5.0.0)
 
 A new **major** BlenderFDS release is out, ported to the Blender 2.9x series:
 

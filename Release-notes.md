@@ -2,20 +2,28 @@
 
 A new **major** BlenderFDS release is out, ported to the Blender 2.9x series:
 
-* Exporting target is **FDS version 7 (unreleased)**, but compatible with current released FDS (`File > Export > FDS case`).
+* Exporting target is **FDS version 7 (unreleased)**, but the exported file is compatible with the current released FDS solver (`File > Export > FDS case`).
 * This BlenderFDS version shall be installed as an addon of **Blender 2.90.1**. It does **not** work with older versions and it **is not guaranteed** to work with newer ones.
 * The new file format is not fully backward compatible, so double check your old input files.
 
 ###### New features for users:
 
-FIXME
+* All the new Blender 2.9x features for 3d modelling, see its [release notes](https://wiki.blender.org/wiki/Reference/Release_Notes)
+* New `Align selected` operator for `MESH`, that correctly aligns MESH cells.
+* New `Remesh` tools for automatic improvement of Blender Mesh quality and detection of defects that render it not manifold.
+* New operator for setting geolocation of any element into the FDS case, after georeferencing your case by setting the origin geolocation.
+  For example, you can put a `DEVC` at a specific coordinate without effort, and check the position on a map.
+* New management tool for *other parameters*, in addition to those that are directly managed.
+* New managed namelists: `GEOM`, `PRES`, `CATF`
+* `GEOM` check sanity, check intersections, `BINARY_FILE`, `IS_TERRAIN`, `MOVE_ID`
 
 ###### New features for developers:
 
+* The new verification suite automatically checks the code by performing full import and export of all the official FDS V&V cases.
 * The Blender Object, Material, Collection, and Scene are extended with `from_fds()` and `to_fds()` methods.
 * The code is fully documented with Doxygen. 
 * Cleaner Python code structure, fully object-oriented.
-* The code is now linted with `pylint` and formatted with `black`
+* The code is now linted with `pylint` and formatted with `black`.
 
 
 ***

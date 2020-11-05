@@ -1,4 +1,4 @@
-#### UNRELEASED: [BlenderFDS 5.0.0](https://github.com/firetools/blenderfds/releases/tag/v5.0.0)
+#### 2020-11-05: [BlenderFDS 5.0.0](https://github.com/firetools/blenderfds/releases/tag/v5.0.0)
 
 A new **major** BlenderFDS release is out, ported to the Blender 2.9x series:
 
@@ -9,13 +9,16 @@ A new **major** BlenderFDS release is out, ported to the Blender 2.9x series:
 ###### New features for users:
 
 * All the new Blender 2.9x features for 3d modelling, see its [release notes](https://wiki.blender.org/wiki/Reference/Release_Notes)
-* New `Align selected` operator for `MESH`, that correctly aligns MESH cells.
-* New `Remesh` tools for automatic improvement of Blender Mesh quality and detection of defects that render it not manifold.
+* New managed namelists: `GEOM`, `PRES`, `CATF`, `MOVE`.
+* The `GEOM` namelist offers tools for:
+  * automatic improvement of Blender Mesh quality and detection of defects that render it not manifold;
+  * checking for intersections with other Blender Objects;
+  * exporting and importing the new binary `bingeom` format (`BINARY_FILE`);
+  * exporting and importing terrains (`IS_TERRAIN`);
 * New operator for setting geolocation of any element into the FDS case, after georeferencing your case by setting the origin geolocation.
-  For example, you can put a `DEVC` at a specific coordinate without effort, and check the position on a map.
+  For example, you can put a `DEVC` at a specific coordinate without effort, and check the position on an online map.
+* New `Align selected` operator for `MESH`, that correctly aligns MESH cells.
 * New management tool for *other parameters*, in addition to those that are directly managed.
-* New managed namelists: `GEOM`, `PRES`, `CATF`
-* `GEOM` check sanity, check intersections, `BINARY_FILE`, `IS_TERRAIN`, `MOVE_ID`
 
 ###### New features for developers:
 

@@ -16,7 +16,7 @@ We are going to open Blender, explore the BlenderFDS interface, and inspect the 
 Then we will export the case, and run it within the FDS solver.
 
 After that we are going to import one of your existing FDS cases,
-and discover that many FDS case can coexist in the same `.blend` file
+and discover that many FDS cases can coexist in the same `.blend` file
 and share common assets.
 
 So, let's start!

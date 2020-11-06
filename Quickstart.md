@@ -172,7 +172,7 @@ Here I am opening the `Example_case.fds` file with the GEdit text editor on a Li
 
 On MS Windows you can install the free and open-source [Notepad++](https://notepad-plus-plus.org/) with its [FDS extension](https://github.com/firetools/notepad-plus-plus-fds).
 
-On Mac OSX, I don't know for now. (FIXME anybody?)
+On macOS, you can install [Sublime Text](https://www.sublimetext.com/) and use [SublimeFDS](https://github.com/rmcdermo/SublimeFDS) for syntax highlighting.
 
 ![](images/quickstart/fds_gedit.png)
 

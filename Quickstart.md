@@ -195,6 +195,8 @@ you can go back to BlenderFDS and try another useful feature.
 
 Click on the `File > Import > NIST FDS` menu, and import any of your FDS cases. The new case is being imported into a new `Blender Scene`, as each scene of a `.blend` file refers to a different FDS case.
 
+![](images/quickstart/bf_file_import.png)
+
 The `.blend` file can contain many scenes, and the scenes can share data-block assets (eg. `Blender Objects`, `Materials`, ...). So you can have one `.blend` file containing all the variations of many FDS case related to the same project or research. 
 
 Here I am importing the `couch.fds` case from the example files included in the official FDS package inside the `FDS/FDS6/Examples/Fires` directory.

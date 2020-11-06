@@ -43,8 +43,6 @@ If you hover your cursor over any of the settings, an help popup appears providi
 
 ## Step 3: Explore the BlenderFDS user interface
 
-![](images/quickstart/bf_editors.png)
-
 Blender provides a number of different editors for displaying and modifying different aspects of data.
 In BlenderFDS we generally use only some of them:
 
@@ -56,26 +54,28 @@ In BlenderFDS we generally use only some of them:
 
  * and the `Text Editor`.
 
-### The 3D Viewport editor
+ ![](images/quickstart/bf_editors.png)
 
-![](images/quickstart/bf_editor_3dviewport.png)
+### The 3D Viewport editor
 
 The `3D Viewport` editor is used to interact with the 3D scene for modeling.
 
-#### Modes
+![](images/quickstart/bf_editor_3dviewport.png)
 
-On the left-hand side of this editor, you see its several editor modes, used for editing different kinds of data.
+#### Editing modes
+
+On the left-hand side of this editor, you see its several editing modes, used for editing different kinds of data.
 In BlenderFDS we are going to use just two of them:
 
- * `Object Mode` is the default mode, and it is dedicated to Object data-block editing (eg. position, rotation, size, ...).
+ * `Object Mode` is the default mode, and it is dedicated to object data-block editing (eg. position, rotation, size, ...).
 
- * `Edit Mode` is dedicated to Object shape editing (eg. creating/moving/linking vertices/edges/faces). In Blender the object shape is called the `Blender Mesh`.
+ * `Edit Mode` is dedicated to object shape editing (eg. creating/moving/linking vertices/edges/faces). In Blender the object shape is called the `Blender Mesh`.
 
 #### Sidebar
 
 On the right-hand side of the `3D Viewport` you see the `Sidebar`, that has a specific tab `FDS` for BlenderFDS related activities. The sidebar panels change depending on the selected object namelist.
 
-In the following example, you see:
+In the following picture, you see:
  * the sidebar panel offering some tools for a `MESH` namelist;
  * the `Remesh` panel, that collects several tools used to fix malformed geometries and make them manifold (eg. the triangulated surfaces required by the `GEOM` namelist);
  * the `Geolocation` panel, with tools that allow the precise geographic positiong of objects on the calculation domain, an useful feature when dealing with terrains in wildfire simulation cases or fire smoke pollution dispersion studies.
@@ -84,13 +84,13 @@ In the following example, you see:
 
 ### The Outliner editor
 
-![](images/quickstart/bf_editor_outliner.png)
-
 The `Outliner` is a tree that organizes the data of the blend file: `Blender Scenes`, `Collections`, `Objects`, `Meshes`, and `Materials`. This editor is used to view, select, manage the data in the scene.
 
 Each row in the `Outliner` shows a data-block, and what other data-blocks it contains. Data-blocks can be dragged and dropped to manage data relations. Objects can be moved to collections by dropping on the name or contents of a collection.
 
-Collections are a way BlenderFDS uses to organize the FDS case.
+Collections are a way BlenderFDS uses to organize the FDS case. The exported namelists are first ordered by collection, then by `ID` parameter alphabetic order. 
+
+![](images/quickstart/bf_editor_outliner.png)
 
 ### The Properties editor
 
@@ -102,8 +102,6 @@ Let's explore each of them.
 
 #### Blender Scene tab
 
-![](images/quickstart/bf_panel_scene.png)
-
 The `Blender Scene` tab is used for the FDS case general configuration.
 In these panels you can edit the parameters of many general FDS namelists: `HEAD`, `TIME`, `MISC`, `REAC`, ...
 
@@ -111,9 +109,9 @@ Each panel manages several of the most common parameters of the related namelist
 
 At the top of the tab, you find two buttons: `FDS Code` and `Copy To`. Clicking on the first button shows the FDS code that is going to be exported from the selected `Blender Scene`. The second button is used to copy the properties from a scene to another.
 
-#### Blender Object tab
+![](images/quickstart/bf_panel_scene.png)
 
-![](images/quickstart/bf_panel_object.png)
+#### Blender Object tab
 
 The `Blender Object` tab is used for adding the parameters of FDS namelist groups having any kind of geometric effect, such as `OBST`, `VENT`, `GEOM`, `SLCF`, ...
 
@@ -125,20 +123,22 @@ At the top of the tab, you find three buttons: `FDS Geometry`, `FDS Code`, and `
 
 See [this wiki page](Geometries) for further details on how object geometries are exported to the FDS case.
 
-#### Blender Material tab
+![](images/quickstart/bf_panel_object.png)
 
-![](images/quickstart/bf_panel_material.png)
+#### Blender Material tab
 
 The `Blender Material` tab is used for editing the FDS boundary conditions in the `SURF` namelist, related to the currently selected Blender Object.
 
 The panel manages several common `SURF` parameters; any parameter that is not directly managed by the interface can be entered in the generic `Other Parameters` widget at the very bottom of the panel.
 
-### The Text Editor
+![](images/quickstart/bf_panel_material.png)
 
-![](images/quickstart/bf_editor_texteditor.png)
+### The Text Editor
 
 The `Text Editor` is used to create a text file, that BlenderFDS can directly attach to the exported FDS case.
 This feature is used to append other non-geometrical or unmanaged namelists (eg. `MATL`, `BNDF`, ...) to the FDS case.
+
+![](images/quickstart/bf_editor_texteditor.png)
 
 The choice of the `Free Text` file to be attached to the FDS case is specified in the `Properties` editor.
 
@@ -158,9 +158,9 @@ Now click on the `File > Export > NIST FDS` menu, and export the FDS case you ju
 
 ## Step 6: Look at what you have done!
 
-![](images/quickstart/bf_file_export_filebrowser.png)
-
 The `Example_case.fds` file was exported.
+
+![](images/quickstart/bf_file_export_filebrowser.png)
 
 If you have a proper text editor installed on your computer, you can double click on the `Example_case.fds` file, and see what is inside.
 

@@ -62,6 +62,8 @@ In BlenderFDS we generally use only some of them:
 
 The `3D Viewport` editor is used to interact with the 3D scene for modeling.
 
+#### Modes
+
 On the left-hand side of this editor, you see its several editor modes, used for editing different kinds of data.
 In BlenderFDS we are going to use just two of them:
 
@@ -69,7 +71,16 @@ In BlenderFDS we are going to use just two of them:
 
  * `Edit Mode` is dedicated to Object shape editing (eg. creating/moving/linking vertices/edges/faces). In Blender the object shape is called the `Blender Mesh`.
 
-On the right-hand side of the `3D Viewport` you see the `Sidebar`, that has a specific tab `FDS` for namelist tools.
+#### Sidebar
+
+On the right-hand side of the `3D Viewport` you see the `Sidebar`, that has a specific tab `FDS` for BlenderFDS related activities. The sidebar panels change depending on the selected object namelist.
+
+In the following example, you see:
+ * the sidebar panel offering some tools for a `MESH` namelist;
+ * the `Remesh` panel, that collects several tools used to fix malformed geometries and make them manifold (eg. the triangulated surfaces required by the `GEOM` namelist);
+ * the `Geolocation` panel, with tools that allow the precise geographic positiong of objects on the calculation domain, an useful feature when dealing with terrains in wildfire simulation cases or fire smoke pollution dispersion studies.
+
+![](images/quickstart/bf_editor_3dviewport_sidebar.png)
 
 ### The Outliner editor
 

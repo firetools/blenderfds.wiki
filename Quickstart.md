@@ -153,7 +153,7 @@ The `Example_case.fds` file was exported.
 
 If you have a proper text editor installed on your computer, you can double click on the `Example_case.fds` file, and see what is inside.
 
-Here I am opening the `Example_case.fds` file with the GEdit text editor on a Linux computer. Notice the nice syntax-highlighting that is provided by GEdit with the [FDS extension](https://github.com/firetools/gedit-fds).
+Here I am opening the `Example_case.fds` file with the GEdit text editor on a Linux computer. Notice the nice syntax-highlighting that is provided by [GEdit](https://wiki.gnome.org/Apps/Gedit) with the [FDS extension](https://github.com/firetools/gedit-fds).
 
 On MS Windows you can install the free and open-source [Notepad++](https://notepad-plus-plus.org/) with its [FDS extension](https://github.com/firetools/notepad-plus-plus-fds).
 
@@ -182,11 +182,17 @@ The newly opened Smokeview window displays all the wonders of the calculation we
 While your computer is running the `Example_case.fds` you just created,
 you can go back to BlenderFDS and try another useful feature.
 
-Click on the `File > Import > NIST FDS` menu, and import any of your FDS cases.
+Click on the `File > Import > NIST FDS` menu, and import any of your FDS cases. The new case is being imported into a new `Blender Scene`, as each scene of a `.blend` file refers to a different FDS case.
+
+The `.blend` file can contain many scenes, and the scenes can share data-block assets (eg. `Blender Objects`, `Materials`, ...). So you can have one `.blend` file containing all the variations of many FDS case related to the same project or research. 
 
 Here I am importing the `couch.fds` case from the example files included in the official FDS package inside the `FDS/FDS6/Examples/Fires` directory.
 
 ![](images/quickstart/bf_couch.png)
+
+If you want to quickly, navigate between the scenes click on the pop-down menu shown in the following picture.
+
+![](images/quickstart/bf_couch_navigate_scenes.png)
 
 ## Step 9: Relax and enjoy
 

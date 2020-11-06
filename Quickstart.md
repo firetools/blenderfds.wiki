@@ -15,6 +15,10 @@ If you are completely new to Blender, I suggest the following preliminary intere
 We are going to open Blender, explore the BlenderFDS interface, and inspect the example FDS case.
 Then we will export the case, and run it within the FDS solver.
 
+After that we are going to import one of your existing FDS cases,
+and discover that many FDS case can coexist in the same `.blend` file
+and share common assets.
+
 So, let's start!
 
 ## Step 1: Open Blender
@@ -197,7 +201,7 @@ Click on the `File > Import > NIST FDS` menu, and import any of your FDS cases. 
 
 ![](images/quickstart/bf_file_import.png)
 
-The `.blend` file can contain many scenes, and the scenes can share data-block assets (eg. `Blender Objects`, `Materials`, ...). So you can have one `.blend` file containing all the variations of many FDS case related to the same project or research. 
+The `.blend` file can contain many scenes, and the scenes can share data-block assets (eg. `Blender Objects`, `Materials`). So you can have one only `.blend` file containing all the variations of your many FDS cases related to the same project or research.
 
 Here I am importing the `couch.fds` case from the example files included in the official FDS package inside the `FDS/FDS6/Examples/Fires` directory.
 

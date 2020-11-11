@@ -10,9 +10,9 @@ See the FIXME wiki page for a description of the Blender data-blocks and how the
 
 ![](images/geometries/faces_edges_vertices.png)
 
-## The FDS geometric namelist
+## The traditional FDS geometric namelists
 
-Some *geometric* FDS namelists extend their effects to volumes, surfaces, planes, faces, segments, or points in the FDS domain. For example, this namelist generates a box-shaped obstacle to the fluid:
+Some *geometric* FDS namelists extend their effects to volumes, planes, faces, segments, or points in the FDS domain. For example, this namelist generates a box-shaped obstacle to the fluid:
 
 ```fortran
 &OBST ID='Example obstacle' XB=-1.0,1.0,-1.0,1.0,-1.0,1.0, /
@@ -22,19 +22,7 @@ See the [FDS User's Guide](https://pages.nist.gov/fds-smv/manuals.html) for furt
 
 The more common geometric FDS namelists are: `DEVC`, `HOLE`, `HVAC`, `INIT`, `MESH`, `OBST`, `PROF`, `SLCF`, `VENT`, and `ZONE`. Those namelists always require one or more of the following geometric parameters: `XB`, `XYZ`, or `PB*` (that is `PBX`, `PBY`, or `PBZ`).
 
-From FDS version 7 an additional geometric namelist named `GEOM` is being used. This namelist extends the traditional `OBST` box-shaped obstacle to a generic-shaped obstacle in the fluid domain. The `GEOM` namelist requires other geometric parameters as `VERTS`, `FACES`, `VOLUS`, or the reference to an external `.bingeom` binary file called from the `BINGEOM_FILE` parameter.
-For example:
-
-```fortran
-&GEOM ID='Example' SURF_ID='S1','S2',...
-      VERTS=-1.0,1.0,-1.0,... FACES=1,2,1,1,...
-      /
-&GEOM ID='Example' SURF_ID='S1','S2',...
-      BINGEOM_FILE='~/example.bingeom'
-      /
-```
-
-## The `XB` parameter
+### The `XB` parameter
 
 | `XB` set to | Exported as | Example |
 | :---: | :--- | :---: |
@@ -58,7 +46,7 @@ The `IDs suffix` setting adds different kinds of suffixes to the object `ID` par
 ![](images/geometries/T_VOXELS_ob_voxel_size.png)
 
 
-## The `XYZ` namelist parameter
+### The `XYZ` parameter
 
 | `XYZ` set to | Exported as | Example |
 | :---: | :--- | :---: |
@@ -80,12 +68,25 @@ By setting the `IDs Suffix` to `z` you obtain these `DEVC` namelists with nice `
 &DEVC ID='TC_z+0.900' XYZ=1.500000,1.500000,0.900000 QUANTITY='THERMOCOUPLE' /
 ```
 
-## The `PBX`, `PBY`, and `PBZ` namelist parameters
+### The `PBX`, `PBY`, and `PBZ` parameters
 
 | `PB*` set to | Exported as | Example |
 | :---: | :--- | :---: |
 | `Planes` | Many namelists, one per face of the shape, set parallel to reference planes | ![](images/geometry/T_FACES.png) |
 
-## The `GEOM` namelist and its parameters
+## The `GEOM` namelist
+
+From FDS version 7 an additional geometric namelist named `GEOM` is going to be availbale. This namelist extends the traditional `OBST` box-shaped obstacle to a generic-shaped obstacle in the fluid domain. The `GEOM` namelist requires other geometric parameters as `VERTS`, `FACES`, `VOLUS`, or the reference to an external `.bingeom` binary file called from the `BINGEOM_FILE` parameter.
+
+For example:
+
+```fortran
+&GEOM ID='Example' SURF_ID='S1','S2',...
+      VERTS=-1.0,1.0,-1.0,... FACES=1,2,1,1,...
+      /
+&GEOM ID='Example' SURF_ID='S1','S2',...
+      BINGEOM_FILE='~/example.bingeom'
+      /
+```
 
 WIP

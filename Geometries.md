@@ -50,8 +50,8 @@ The `IDs suffix` setting adds different kinds of suffixes to the object `ID` par
 
 | `XYZ` | Exported as | Example |
 | :---: | :--- | :---: |
-| `Center`   | One namelist, center point of the object | ![](images/geometries/T_CENTER.png) |
 | `Vertices` | Many namelists, one per shape vertex | ![](images/geometries/T_VERTICES.png) |
+| `Center`   | One namelist, center point of the object | None |
 
 For example, if you wish to create a line of thermocouples:
 add a new an object, set its namelist to `DEVC` and `XB` parameter to `Vertices`.

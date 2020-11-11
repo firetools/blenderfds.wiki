@@ -26,10 +26,10 @@ The more common geometric FDS namelists are: `DEVC`, `HOLE`, `HVAC`, `INIT`, `ME
 
 | `XB` set to | Exported as | Example |
 | :---: | :--- | :---: |
-| `BBox`   | One namelist, a parallelepiped corresponding to the bounding box of the shape | ![](images/geometry/T_BBOX.png) |
-| `Voxels` | Many namelists, stair-stepping approximation of the shape volume | ![](images/geometry/T_VOXELS.png) |
-| `Faces`  | Many namelists, one per face of the shape, set parallel to reference planes | ![](images/geometry/T_FACES.png) 
-| `Edges`  | Many namelists, original shape edges. | ![](images/geometry/T_EDGES.png) |
+| `BBox`   | One namelist, a parallelepiped corresponding to the bounding box of the shape | ![](images/geometries/T_BBOX.png) |
+| `Voxels` | Many namelists, stair-stepping approximation of the shape volume | ![](images/geometries/T_VOXELS.png) |
+| `Faces`  | Many namelists, one per face of the shape, set parallel to reference planes | ![](images/geometries/T_FACES.png) 
+| `Edges`  | Many namelists, original shape edges. | ![](images/geometries/T_EDGES.png) |
 
 When stair-stepping the shape volume, the size of the voxel is taken from the `Voxel/Pixel Size` setting on the `FDS Case Config` panel.
 
@@ -50,8 +50,8 @@ The `IDs suffix` setting adds different kinds of suffixes to the object `ID` par
 
 | `XYZ` set to | Exported as | Example |
 | :---: | :--- | :---: |
-| `Center`   | One namelist, center point of the object | ![](images/geometry/T_CENTER.png) |
-| `Vertices` | Many namelists, one per shape vertex | ![](images/geometry/T_VERTICES.png) |
+| `Center`   | One namelist, center point of the object | ![](images/geometries/T_CENTER.png) |
+| `Vertices` | Many namelists, one per shape vertex | ![](images/geometries/T_VERTICES.png) |
 
 For example, if you wish to create a line of thermocouples,
 add a new an object, set its namelist to `DEVC` and the `XB` parameter to `Vertices`.
@@ -72,7 +72,7 @@ By setting the `IDs Suffix` to `z` you obtain these `DEVC` namelists with nice `
 
 | `PB*` set to | Exported as | Example |
 | :---: | :--- | :---: |
-| `Planes` | Many namelists, one per face of the shape, set parallel to reference planes | ![](images/geometry/T_FACES.png) |
+| `Planes` | Many namelists, one per face of the shape, set parallel to reference planes | ![](images/geometries/T_FACES.png) |
 
 ## The `GEOM` namelist
 

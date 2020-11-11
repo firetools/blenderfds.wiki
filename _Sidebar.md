@@ -7,9 +7,14 @@
 
 :white_check_mark: [Quickstart](Quickstart)
 
+:white_check_mark: [Geometries](Geometries)
+
+
 <!--
 
+:white_check_mark: [Blender to FDS](Blender-to-FDS)
 
+:white_check_mark: [User interface](User-interface)
 :white_check_mark: [Errors](Recovering-from-errors)
 
 

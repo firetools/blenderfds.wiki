@@ -22,7 +22,14 @@ See the [FDS User's Guide](https://pages.nist.gov/fds-smv/manuals.html) for furt
 
 The more common geometric FDS namelists are: `DEVC`, `HOLE`, `HVAC`, `INIT`, `MESH`, `OBST`, `PROF`, `SLCF`, `VENT`, and `ZONE`. Those namelists always require one or more of the following geometric parameters: `XB`, `XYZ`, or `PB*` (that is `PBX`, `PBY`, or `PBZ`).
 
+BlenderFDS manages those geometric parameters, and takes care of exporting/importing them to FDS as shown in the following paragraphs.
+
 ### The `XB` parameter
+
+![](images/geometries/entities_XB.png)
+
+In FDS, the `XB` parameter is able to represent a parallelepiped parallel to the reference axis, a flat face perpendicular to one of the reference axis, or any segment in space. BlenderFDS proposes several different
+choices for exporting object shapes to the `XB` parameter.
 
 | `XB`  | Exported as | Example |
 | :---: | :--- | :---: |
@@ -48,6 +55,9 @@ The `IDs suffix` setting adds different kinds of suffixes to the object `ID` par
 
 ### The `XYZ` parameter
 
+In FDS, the `XB` parameter is able to represent a point in space. BlenderFDS proposes two different
+choices for exporting object shapes to the `XYZ` parameter.
+
 | `XYZ` | Exported as | Example |
 | :---: | :--- | :---: |
 | `Vertices` | Many namelists, one per shape vertex | ![](images/geometries/T_VERTICES.png) |
@@ -70,6 +80,8 @@ By setting the `IDs Suffix` to `z` you obtain these `DEVC` namelists with nice `
 
 ### The `PBX`, `PBY`, and `PBZ` parameters
 
+In FDS, the `PB*` parameters are able to represent a plane perpendicular to one of the reference axis. BlenderFDS proposes one way of exporting object shapes to the `PB*` parameters.
+
 | `PB*` | Exported as | Example |
 | :---: | :--- | :---: |
 | `Planes` | Many namelists, one per face of the shape, set parallel to reference planes | ![](images/geometries/T_FACES.png) |
@@ -90,7 +102,7 @@ Here are the `SLCF` namelists you obtain:
 
 ## The `GEOM` namelist
 
-From FDS version 7 an additional geometric namelist named `GEOM` is going to be availbale. This namelist extends the traditional `OBST` box-shaped obstacle to a generic-shaped obstacle in the fluid domain. The `GEOM` namelist requires other geometric parameters as `VERTS`, `FACES`, `VOLUS`, or the reference to an external `.bingeom` binary file called from the `BINGEOM_FILE` parameter.
+Recent FDS versions propose an additional geometric namelist named `GEOM`. This namelist extends the traditional `OBST` box-shaped obstacle to a generic-shaped obstacle in the fluid domain. The `GEOM` namelist requires other geometric parameters as `VERTS`, `FACES`, `VOLUS`, or the reference to an external `.bingeom` binary file called from the `BINGEOM_FILE` parameter.
 
 For example:
 
@@ -102,5 +114,27 @@ For example:
       BINGEOM_FILE='~/example.bingeom'
       /
 ```
+
+BlenderFDS can export/import both formats.
+
+As already said, the shape of a Blender Object is made of vertices, edges, and faces. It is exactly the same representation used by the `GEOM` namelist in FDS. So the shapes of the objects can be exported/imported without modification.
+
+![](images/geometries/GEOM_UI.png)
+
+### The `GEOM` properties panel
+
+The `GEOM` properties panel has several settings.
+
+FDS has strict requirements on the quality of the triangulated surface of `GEOM` namelists. When representing a solid obstacle in space, the surface shall be manifold and closed. So BlenderFDS performs a series of automatic sanity checks while exporting. These checks can be disabled by toggling the `Check Sanity While Exporting` parameter.
+
+If you want to add a `MOVE` namelist to explicitely write the rotation, location, and scale of the `GEOM` namelist, you can set the `MOVE_ID` toggle and provide a name for the transformation. 
+
+If you want to export the binary format of the `GEOM` namelist, set the `BINARY_FILE` parameter. Then select the path and filename of the `.bingeom` file that is going to be created upon export. The default filename is taken from the `Blender Mesh`, that can be shared between the objects (eg. several identical chairs around a table, sharing the same `Blender Mesh` shape).
+
+![](images/geometries/GEOM_UI_panel.png)
+
+### The `GEOM` tool sidebar
+
+![](images/geometries/GEOM_UI_sidebar.png)
 
 WIP

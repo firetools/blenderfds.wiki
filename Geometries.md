@@ -1,1 +1,92 @@
-Work in progress
+This wiki page explains how the geometries referenced by a `Blender Object` are exported to FDS *geometric* namelists.
+
+## The Blender Object and its shape
+
+Each `Blender Object` represents a geometric entity in the `Blender Scene` domain.
+
+While the object data-block acts as a local reference system and contains the item *location*, *rotation*, and *scale*, the object shape is described by a related `Blender Mesh` data-block. The mesh is a collection of connected *vertices*, *edges*, and *faces*.
+
+See the FIXME wiki page for a description of the Blender data-blocks and how they are exported/imported to the FDS case.
+
+![](images/geometries/faces_edges_vertices.png)
+
+## The FDS geometric namelist
+
+Some *geometric* FDS namelists extend their effects to volumes, surfaces, planes, faces, segments, or points in the FDS domain. For example, this namelist generates a box-shaped obstacle to the fluid:
+
+```&OBST ID='Example obstacle' XB=-1.0,1.0,-1.0,1.0,-1.0,1.0, /```
+
+See the [FDS User's Guide](https://pages.nist.gov/fds-smv/manuals.html) for further details.
+
+The more common geometric FDS namelists are: `DEVC`, `HOLE`, `HVAC`, `INIT`, `MESH`, `OBST`, `PROF`, `SLCF`, `VENT`, and `ZONE`.
+
+Those namelists always require one or more of the following geometric parameters:
+`XB`, `XYZ`, or `PB*` (that is `PBX`, `PBY`, or `PBZ`).
+
+From FDS version 7 an additional geometric namelist named `GEOM` is being used. This namelist extends the traditional `OBST` box-shaped obstacle to a generic-shaped obstacle in the fluid domain. The `GEOM` namelist requires other geometric parameters as `VERTS`, `FACES`, `VOLUS`, or the reference to an external `.bingeom` binary file called from the `BINGEOM_FILE` parameter.
+For example:
+
+```
+&GEOM ID='Example' SURF_ID='S1','S2',...
+      VERTS=-1.0,1.0,-1.0,... FACES=1,2,1,1,...
+      /
+&GEOM ID='Example' SURF_ID='S1','S2',...
+      BINGEOM_FILE='~/example.bingeom'
+      /
+```
+
+## The `XB` parameter
+
+| `XB` set to | Exported as | Example |
+| :---: | :--- | :---: |
+| `BBox`   | One namelist, a parallelepiped corresponding to the bounding box of the shape | ![](images/geometry/T_BBOX.png) |
+| `Voxels` | Many namelists, stair-stepping approximation of the shape volume | ![](images/geometry/T_VOXELS.png) |
+| `Faces`  | Many namelists, one per face of the shape, set parallel to reference planes | ![](images/geometry/T_FACES.png) 
+| `Edges`  | Many namelists, original shape edges. | ![](images/geometry/T_EDGES.png) |
+
+When stair-stepping the shape volume, the size of the voxel is taken from the `Voxel/Pixel Size` setting on the `FDS Case Config` panel.
+
+![](images/geometries/T_VOXELS_sc_voxel_size.png)
+
+The resolution can be also customized for each object by filling the appropriate setting under the `XB` label.
+
+The `Center Voxels/Pixels` setting centers the stair-stepping algorithm to the object, instead of the default alignment with other objects voxels.
+The default alignment prevents the formation of holes between the stair-stepped shapes.
+The voxel centering improves the fidelity of the stair-stepped geometry to the original shape, eg for creating a symmetric stair-stepped sphere.
+
+The `IDs suffix` setting adds different kinds of suffixes to the object `ID` parameter, when generating multiple namelists from the same object.
+
+![](images/geometries/T_VOXELS_ob_voxel_size.png)
+
+
+## The `XYZ` namelist parameter
+
+| `XYZ` set to | Exported as | Example |
+| :---: | :--- | :---: |
+| `Center`   | One namelist, center point of the object | ![](images/geometry/T_CENTER.png) |
+| `Vertices` | Many namelists, one per shape vertex | ![](images/geometry/T_VERTICES.png) |
+
+For example, if you wish to create a line of thermocouples,
+add a new an object, set its namelist to `DEVC` and the `XB` parameter to `Vertices`.
+Then create the vertices in the appropriate locations.
+
+![](images/geometries/DEVC_thermocouples_XYZ.png)
+
+By setting the `IDs Suffix` to `z` you obtain these `DEVC` namelists with nice `ID` parameters:
+
+```
+! XYZ Vertices: 7
+&DEVC ID='TC_z+0.500' XYZ=1.500000,1.500000,0.500000 QUANTITY='THERMOCOUPLE' /
+&DEVC ID='TC_z+0.700' XYZ=1.500000,1.500000,0.700000 QUANTITY='THERMOCOUPLE' /
+&DEVC ID='TC_z+0.900' XYZ=1.500000,1.500000,0.900000 QUANTITY='THERMOCOUPLE' /
+```
+
+## The `PBX`, `PBY`, and `PBZ` namelist parameters
+
+| `PB*` set to | Exported as | Example |
+| :---: | :--- | :---: |
+| `Planes` | Many namelists, one per face of the shape, set parallel to reference planes | ![](images/geometry/T_FACES.png) |
+
+## The `GEOM` namelist and its parameters
+
+WIP

@@ -24,7 +24,7 @@ The more common geometric FDS namelists are: `DEVC`, `HOLE`, `HVAC`, `INIT`, `ME
 
 ### The `XB` parameter
 
-| `XB` set to | Exported as | Example |
+| `XB`  | Exported as | Example |
 | :---: | :--- | :---: |
 | `BBox`   | One namelist, a parallelepiped corresponding to the bounding box of the shape | ![](images/geometries/T_BBOX.png) |
 | `Voxels` | Many namelists, stair-stepping approximation of the shape volume | ![](images/geometries/T_VOXELS.png) |
@@ -48,13 +48,13 @@ The `IDs suffix` setting adds different kinds of suffixes to the object `ID` par
 
 ### The `XYZ` parameter
 
-| `XYZ` set to | Exported as | Example |
+| `XYZ` | Exported as | Example |
 | :---: | :--- | :---: |
 | `Center`   | One namelist, center point of the object | ![](images/geometries/T_CENTER.png) |
 | `Vertices` | Many namelists, one per shape vertex | ![](images/geometries/T_VERTICES.png) |
 
-For example, if you wish to create a line of thermocouples,
-add a new an object, set its namelist to `DEVC` and the `XB` parameter to `Vertices`.
+For example, if you wish to create a line of thermocouples:
+add a new an object, set its namelist to `DEVC` and `XB` parameter to `Vertices`.
 Then create the vertices in the appropriate locations.
 
 ![](images/geometries/DEVC_thermocouples_XYZ.png)
@@ -70,9 +70,23 @@ By setting the `IDs Suffix` to `z` you obtain these `DEVC` namelists with nice `
 
 ### The `PBX`, `PBY`, and `PBZ` parameters
 
-| `PB*` set to | Exported as | Example |
+| `PB*` | Exported as | Example |
 | :---: | :--- | :---: |
 | `Planes` | Many namelists, one per face of the shape, set parallel to reference planes | ![](images/geometries/T_FACES.png) |
+
+For example, if you need to generate several `SLCF` slice files: add a new an object,
+set its namelist to `SLCF` and `PB*` parameter to `Planes`.
+The faces you create in the object are transformed into planes, parallel to reference planes.
+
+![](images/geometries/SLCF_PB.png)
+
+Here are the `SLCF` namelists you obtain:
+
+```fortran
+! PB* Planes: 2
+&SLCF ID='Temp slice_x+0.000' PBX=0.000000 QUANTITY='TEMPERATURE' VECTOR=T CELL_CENTERED=T /
+&SLCF ID='Temp slice_y-0.000' PBY=-0.000000 QUANTITY='TEMPERATURE' VECTOR=T CELL_CENTERED=T /
+```
 
 ## The `GEOM` namelist
 

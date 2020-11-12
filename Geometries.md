@@ -163,7 +163,7 @@ When the `3D Viewport` editor is in `Edit Mode`, a `Clean Up` panel is shown, wh
 
 ![](images/geometries/GEOM_UI_sidebar_edit_mode.png)
 
-#### Remeshing panel
+### Remeshing panel
 
 Remeshing is a technique that automatically rebuilds the geometry with a more uniform topology, and is often used to fix bad geometries.
 

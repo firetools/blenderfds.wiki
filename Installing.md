@@ -1,5 +1,9 @@
 This wiki page describes how to set up your BlenderFDS installation.
 
+ * [Requirements](#requirements)
+ * [Install a *stable* version](#install-a-stable-version)
+ * [Install a *live* development version](#install-a-live-development-version)
+
 ## Requirements
 
 First, install the [Blender application](https://www.blender.org/) on your computer,

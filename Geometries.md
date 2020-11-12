@@ -1,5 +1,9 @@
 This wiki page explains how the geometries referenced by a `Blender Object` are exported to FDS *geometric* namelists.
 
+ * [The Blender Object and its shape](#the-blender-object-and-its-shape)
+ * [The traditional FDS geometric namelists](#the-traditional-fds-geometric-namelists)
+ * [The `GEOM` namelist](#the-geom-namelist)
+
 ## The Blender Object and its shape
 
 Each `Blender Object` represents a geometric entity in the `Blender Scene` domain.

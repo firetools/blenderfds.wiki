@@ -125,15 +125,29 @@ As already said, the shape of a Blender Object is made of vertices, edges, and f
 
 The `GEOM` properties panel has several settings.
 
-FDS has strict requirements on the quality of the triangulated surface of `GEOM` namelists. When representing a solid obstacle in space, the surface shall be manifold and closed. So BlenderFDS performs a series of automatic sanity checks while exporting. These checks can be disabled by toggling the `Check Sanity While Exporting` parameter.
+FDS has strict requirements on the quality of the triangulated surface of `GEOM` namelists. When representing a solid obstacle in space, the surface shall be manifold and closed. So BlenderFDS performs a series of automatic sanity checks while exporting. If they are too intrusive for your use case, these checks can be disabled by toggling the `Check Sanity While Exporting` parameter.
 
-If you want to add a `MOVE` namelist to explicitely write the rotation, location, and scale of the `GEOM` namelist, you can set the `MOVE_ID` toggle and provide a name for the transformation. 
+If you want to add a `MOVE` namelist to explicitely write the *rotation*, *location*, and *scale* applied to the `GEOM` namelist shape, you can set the `MOVE_ID` toggle and also provide an optional name for the transformation. 
 
-If you want to export the binary format of the `GEOM` namelist, set the `BINARY_FILE` parameter. Then select the path and filename of the `.bingeom` file that is going to be created upon export. The default filename is taken from the `Blender Mesh`, that can be shared between the objects (eg. several identical chairs around a table, sharing the same `Blender Mesh` shape).
+If you want to export the binary format of the `GEOM` namelist, set the `BINARY_FILE` parameter. You can optionally select the path and filename of the `.bingeom` file that is going to be created upon export. The default filename is taken from the `Blender Mesh` name, that contains the shape of the object and can be shared between several object instances (eg. several identical chairs around a table, sharing the same `Blender Mesh` shape).
 
 ![](images/geometries/GEOM_UI_panel.png)
 
+By setting the `IS_TERRAIN` toggle, the `GEOM` namelist can also be used to describe vast terrains, eg. for wildfire or smoke dispersion of fire pollutants simulations. In this case the `GEOM` namelist may only describe the surface of the terrain, there is no need to create the solid ground beneath it. 
+
+If the terrain geometry does not complitely cover the calculation domain, set the `EXTEND_TERRAIN` toggle, and FDS will extend the surface to the entire domain. 
+
+![](images/web/qgis2fds-blenderfds.gif)
+
+Another companion tool is [qgis2fds](https://github.com/firetools/qgis2fds/wiki), an open [QGIS](http://www.qgis.org) plugin
+that exports terrains and landuse for wildfire simulation and atmospheric dispersion of fire pollutants.
+The resulting FDS file can be imported to BlenderFDS for further customization.
+
+Another tool was developed for importing geographical data, named qgis2fds, that extends the QGIS geographical information system software to export digital elevation models and landuse to FDS.
+
 ### The `GEOM` tool sidebar
+
+The `GEOM` sidebar contains 
 
 ![](images/geometries/GEOM_UI_sidebar.png)
 

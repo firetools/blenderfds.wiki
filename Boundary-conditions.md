@@ -67,9 +67,7 @@ and assign those boundary conditions to each of the faces of the object shape.
 
 The following screencast shows how to assign different boundary conditions to the faces of the object shape. 
 
-<video width="853" height="557" controls preload> 
-    <source src="https://github.com/firetools/blenderfds/wiki/images/boundary-conditions/GEOM_assign_material.webm"></source> 
-</video>
+![](images/boundary-conditions/GEOM_assign_material.gif)
 
 Here is an example of the exported FDS namelists:
 

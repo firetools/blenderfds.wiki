@@ -1,9 +1,8 @@
 This wiki page explains how to set and link boundary conditions to the object geometries
 
  * [The Blender Object and its Material data-blocks](#the-blender-object-and-its-material-data-blocks)
- * [Linking boundary conditions to `OBST` and `VENT` namelists](#setting-obst-and-vent-namelists)
- * [Setting `SURF` namelists](#setting-surf-namelists)
- * [Setting `GEOM` namelists](#the-geom-namelist)
+ * [Setting the boundary condition of `OBST` and `VENT` namelists](#setting-the-boundary-condition-of-OBST-and-vent-namelists)
+ * [Setting the boundary conditions of `GEOM` namelists](#setting-the-boundary-conditions-of-geom-namelists)
 
 ## The Blender Object and its Material data-blocks
 
@@ -34,8 +33,10 @@ The `Material` tab of the `Properties` panel contains the parameters of the link
 ![](images/boundary-conditions/SURF_properties.png)
 
 By default, the `SURF` namelist gets exported only when called by any of the exported objects.
-Anyway, you can have all the `SURF` lines exported by selecting the `Export All SURFs` toggle
-in the exporting panel.
+Anyway, you can have all the `SURF` lines exported by selecting the `All SURFs` toggle
+in the exporting panel opened by the `File > Export > NIST FDS` menu.
+
+![](images/boundary-conditions/Export_all_SURFs.png)
 
 Here is an example of the exported FDS namelists:
 
@@ -48,7 +49,7 @@ Conversely, the `SURF_IDS` and `SURF_ID6` parameters of the `OBST` namelist are 
 If you need to define different boundary conditions on the faces of an `OBST` parallelepiped,
 add one or more `VENTs` over the appropriate faces, or use the new `GEOM` namelist.
 
-## Setting `GEOM` namelists
+## Setting the boundary conditions of `GEOM` namelists
 
 The `GEOM` geometric namelist extends the traditional `OBST` box-shaped obstacle
 to a generic-shaped obstacle in the fluid domain, as shown in the [Geometries wiki page](Geometries).
@@ -66,7 +67,9 @@ and assign those boundary conditions to each of the faces of the object shape.
 
 The following screencast shows how to assign different boundary conditions to the faces of the object shape. 
 
-![](images/boundary-conditions/GEOM_assign_material.gif)
+<video width="853" height="557" controls preload> 
+    <source src="https://github.com/firetools/blenderfds/wiki/images/boundary-conditions/GEOM_assign_material.webm"></source> 
+</video>
 
 Here is an example of the exported FDS namelists:
 

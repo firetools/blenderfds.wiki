@@ -1,3 +1,16 @@
+#### 2021-02-16: [BlenderFDS 5.1.0](https://github.com/firetools/blenderfds/releases/tag/v5.1.0)
+
+A new **minor** release is out.
+
+* Exporting target is **FDS version 7 (unreleased)**, but the exported file is compatible with the current released FDS solver (`File > Export > FDS case`).
+* This BlenderFDS version shall be installed as an addon of **Blender 2.91.2**. It does **not** work with older versions and it **is not guaranteed** to work with newer ones.
+
+###### New features for users:
+
+* As requested by the users, BlenderFDS now takes into account the Blender [View Layers](https://docs.blender.org/manual/en/latest/render/layers/layers.html) settings.
+Blender collections that are not enabled in the current view layer, and all the contained objects, are excluded from exporting.
+The user can set and export different geometric configurations from several `View layer` instances of the same `Scene`.
+
 #### 2020-11-12: [BlenderFDS 5.0.1](https://github.com/firetools/blenderfds/releases/tag/v5.0.1)
 
 A new **maintenance** release is out. Just bugfixing.

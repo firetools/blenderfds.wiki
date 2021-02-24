@@ -5,4 +5,4 @@ The latest *BlenderFDS* addon version is tested with the following software vers
 | Tool | Supported version |
 | :--- | ---: |
 | FDS  | 6 and 7 (unreleased) |
-| Blender | 2.90.1 |
+| Blender | 2.91.2 |

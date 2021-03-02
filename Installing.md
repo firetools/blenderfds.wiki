@@ -56,13 +56,17 @@ If you want to stay on the edge of development to test brand new features, inste
 
 ### Step 1: Find the right location
 
-As explained in the [Blender documentation](http://docs.blender.org/manual/en/latest/advanced/blender_directory_layout.html), the user's addons are collected in a directory that depends of the operating system:
+[This Blender documentation page](https://docs.blender.org/manual/en/latest/advanced/blender_directory_layout.html)
+specifies the default directories for Blender application and settings, depending on the operating system.
 
-* on Linux: `~/.config/blender/2.90/scripts/addons/`
-* on MacOS: `~/Library/ApplicationSupport/Blender/2.90/scripts/addons/`
-* on MS Windows: `%USERPROFILE%\AppData\Roaming\BlenderFoundation\Blender\2.90\scripts\addons\`
+For example, the user's addons are currently stored in:
 
-This is the right location for the clone of the `firetools/blenderfds` repository. Note that, if installing the first addon yourself, you may need to create the `addons` directory.
+ * on Linux: `$HOME/.config/blender/2.92/script/addons/` 
+ * on MacOS: `/Users/$USER/Library/Application Support/Blender/2.92/script/addons/` 
+ * on Windows: `%USERPROFILE%\AppData\Roaming\Blender Foundation\Blender\2.92\script\addons\` 
+
+This `addons` directory is the right location for the clone of the `firetools/blenderfds` repository.
+Note that, if installing the first addon yourself, you may need to create the `addons` directory.
 
 ### Step 2: Clone the repo and enable the addon
 

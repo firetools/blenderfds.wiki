@@ -66,7 +66,8 @@ For example, the user's addons are currently stored in:
  * on Windows: `%USERPROFILE%\AppData\Roaming\Blender Foundation\Blender\2.92\script\addons\` 
 
 This `addons` directory is the right location for the clone of the `firetools/blenderfds` repository.
-Note that, if installing the first addon yourself, you may need to create the `addons` directory.
+
+Note that, if installing the first addon yourself, you may need to create the `addons` directory and its tree.
 
 ### Step 2: Clone the repo and enable the addon
 

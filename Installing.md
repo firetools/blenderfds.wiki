@@ -61,8 +61,8 @@ specifies the default directories for Blender application and settings, dependin
 
 For example, the user's addons are currently stored in:
 
- * on Linux: `$HOME/.config/blender/2.92/script/addons/` 
- * on MacOS: `/Users/$USER/Library/Application Support/Blender/2.92/script/addons/` 
+ * on Linux: `$HOME/.config/blender/2.92/script/addons/` (in my case the `$HOME` variable contains the `/home/egissi/` directory)
+ * on macOS: `/Users/$USER/Library/Application Support/Blender/2.92/script/addons/` 
  * on Windows: `%USERPROFILE%\AppData\Roaming\Blender Foundation\Blender\2.92\script\addons\` 
 
 This `addons` directory is the right location for the clone of the `firetools/blenderfds` repository.

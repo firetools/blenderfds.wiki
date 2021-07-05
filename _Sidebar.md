@@ -1,7 +1,7 @@
 
 :white_check_mark: [Release notes](Release-notes)
 
-:white_check_mark: [Installing](Installing)
+:white_check_mark: [Install](Install)
 
 :white_check_mark: [Requirements](Software-requirements)
 

@@ -133,7 +133,7 @@ FDS has strict requirements on the quality of the triangulated surface of `GEOM`
 
 If you want to add a `MOVE` namelist to explicitely write the *rotation*, *location*, and *scale* applied to the `GEOM` namelist shape, you can set the `MOVE_ID` toggle and also provide an optional name for the transformation. 
 
-If you want to export the binary format of the `GEOM` namelist, set the `BINARY_FILE` parameter. You can optionally select the path and filename of the `.bingeom` file that is going to be created upon export. The default filename is taken from the `Blender Mesh` name, that contains the shape of the object and can be shared between several object instances (eg. several identical chairs around a table, sharing the same `Blender Mesh` shape).
+If you want to export the binary format of the `GEOM` namelist, set the `BINARY_FILE` parameter. You can optionally select the path and filename of the `.bingeom` file that is going to be created upon export. The default filename is taken from the `Blender Mesh` name, that contains the shape of the object and can be shared between several object instances (eg. several identical chairs around a table, sharing the same `Blender Mesh` shape). If the same shape is shared by several `GEOM` instances, one only common `.bingeom` file is exported.
 
 ![](images/geometries/GEOM_UI_panel.png)
 

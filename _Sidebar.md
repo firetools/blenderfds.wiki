@@ -1,15 +1,18 @@
 
-:white_check_mark: [Release notes](Release-notes)
+:arrow_forward: [Release notes](Release-notes)
 
-:white_check_mark: [Install](Install)
+:arrow_forward: [Install](Install)
 
-:white_check_mark: [Requirements](Software-requirements)
+:arrow_forward: [Requirements](Software-requirements)
 
-:white_check_mark: [Quickstart](Quickstart)
+:arrow_forward: [Quickstart](Quickstart)
 
-:white_check_mark: [Geometries](Geometries)
+:arrow_forward: [Geometries](Geometries)
 
-:white_check_mark: [Boundary conditions](Boundary-conditions)
+:arrow_forward: [Boundary conditions](Boundary-conditions)
+
+:fire: [Organize your cases](Organize-cases)
+
 
 <!--
 

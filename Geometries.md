@@ -174,3 +174,5 @@ Remeshing is a technique that automatically rebuilds the geometry with a more un
 The BlenderFDS `Remesh` panel is a convenience copy of the same panel used in Blender in `Sculpting Mode`. Read its documentation [here](https://docs.blender.org/manual/en/latest/sculpt_paint/sculpting/tool_settings/remesh.html).
 
 See also the Blender `Remesh Modifier` for a different approach to the same technique, [here](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/remesh.html) is its documentation.
+
+![](images/geometries/remesh.png)

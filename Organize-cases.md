@@ -2,9 +2,7 @@ This wiki page explains how to organize the namelists of your FDS case
 
  * [Overall order of the exported FDS namelist groups](#overall-order-of-the-exported-FDS-namelist-groups)
  * [Order your geometric namelists with collections](#order-your-geometric-namelists-with-collections)
- * TODO [Parenting geometric entities](#parenting-geometric-entities)
- * TODO
- * TODO
+ * [Parenting geometric entities](#parenting-geometric-entities)
 
 ## Overall order of the exported FDS namelist groups
 
@@ -96,7 +94,7 @@ TODO
 
 TODO
 
-## Share entities between with linked libraries
+## Share entities between projects with linked libraries
 
 TODO
 

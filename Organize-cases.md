@@ -2,7 +2,9 @@ This wiki page explains how to organize the namelists of your FDS case
 
  * [Overall order of the exported FDS namelist groups](#overall-order-of-the-exported-FDS-namelist-groups)
  * [Order your geometric namelists with collections](#order-your-geometric-namelists-with-collections)
- * [Parenting geometric entities](#parenting geometric entities)
+ * TODO [Parenting geometric entities](#parenting-geometric-entities)
+ * TODO
+ * TODO
 
 ## Overall order of the exported FDS namelist groups
 
@@ -71,19 +73,30 @@ See [this page](https://docs.blender.org/manual/en/latest/scene_layout/collectio
 
 ## Parenting geometric entities
 
-Unlike collections, parenting groups objects together with a transformation relationship.
+When modeling a compound object, such a table and its chairs, you may choose to model the different parts as separate objects. However, all of the parts may be related to each other. In these cases, you want to designate one object (eg. the table) as the parent of all the children (eg. the chairs). Movement, rotation or scaling of the parent also affects the children.
 
-TODO
+Unlike collections, parenting objects groups them together with a *transformation relationship*.
+
+Here is the example of the table and its chairs objects, grouped in a `Table collection` before parenting:
+
+![](images/organize-cases/tandc_before_parent.png)
+
+To parent the chairs to the table, drag and drop each chair over the table name in the `Outliner` panel while pressing the `Shift` key.
+After parenting, if you rotate the table, the chairs are rotated accordingly:
+
+![](images/organize-cases/tandc_after_parent.png)
+
+See [this page](https://docs.blender.org/manual/en/2.93/scene_layout/object/editing/parent.html) of the Blender Manual for a reference on parenting geometric entities.
 
 ## Set FDS case variations with view layers
 
 TODO
 
-## Set many FDS cases with scenes
+## Set many related FDS cases with scenes
 
 TODO
 
-## Share entities with linked libraries
+## Share entities between with linked libraries
 
 TODO
 

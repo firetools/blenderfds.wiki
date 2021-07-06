@@ -6,7 +6,7 @@ This wiki page explains how to organize the namelists of your FDS case
 
 ## Overall order of the exported FDS namelist groups
 
-A tipical FDS case consists of thousand of lines.
+A typical FDS case consists of thousand of lines.
 BlenderFDS generates a sorted list of FDS namelist groups from `Blender Scene`, `Object`, and `Material` entities.
 
 The order of namelists in the exported FDS case file is the following:

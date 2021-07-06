@@ -25,7 +25,7 @@ The geometric entities are grouped by `Blender Collection` and sorted in alphabe
 ## Order your geometric namelists with collections
 
 There are always many `Blender Object` entities in a `Scene`, each of them representing one or more namelist groups.
-In fact a typical FDS case consists of solid obstacles (eg. `OBST`, `GEOM`), their boundary condition patches (eg. `VENT`), many output quantities or control devices (eg. `SLCF`, `DEVC`, ...), and more.
+In fact a typical FDS case consists of solid obstacles (e.g., `OBST`, `GEOM`), their boundary condition patches (e.g., `VENT`), many output quantities or control devices (e.g., `SLCF`, `DEVC`, ...), and more.
 
 `Blender Collection` entities help you keep everything organized by allowing you to group related geometric entities together.
 Collections are used to just logically organize your case, or to facilitate one-step appending or linking between several Blender files or across scenes.
@@ -38,7 +38,7 @@ You can reorder the collections by dragging and dropping their names in the `Out
 
 For example, if you want to have all your `MESH` lines, and relative `VENT` boundary conditions, first in the FDS case file:
 
- * create a collection suitably named (eg. `Domain`),
+ * create a collection suitably named (e.g., `Domain`),
  * put all your `MESH` and related `VENT` entities into the collection,
  * drop the created collection to the first position in the `Outliner` panel,
  
@@ -71,7 +71,7 @@ See [this page](https://docs.blender.org/manual/en/latest/scene_layout/collectio
 
 ## Parenting geometric entities
 
-When modeling a compound object, such a table and its chairs, you may choose to model the different parts as separate objects. However, all of the parts may be related to each other. In these cases, you want to designate one object (eg. the table) as the parent of all the children (eg. the chairs). Movement, rotation or scaling of the parent also affects the children.
+When modeling a compound object, such a table and its chairs, you may choose to model the different parts as separate objects. However, all of the parts may be related to each other. In these cases, you want to designate one object (e.g., the table) as the parent of all the children (e.g., the chairs). Movement, rotation or scaling of the parent also affects the children.
 
 Unlike collections, parenting objects groups them together with a *transformation relationship*.
 
@@ -84,7 +84,7 @@ After parenting, if you rotate the table, the chairs are rotated accordingly:
 
 ![](images/organize-cases/tandc_after_parent.png)
 
-See [this page](https://docs.blender.org/manual/en/2.93/scene_layout/object/editing/parent.html) of the Blender Manual for a reference on parenting geometric entities.
+See [this page](https://docs.blender.org/manual/en/2.93/scene_layout/object/editing/parent.html) the Blender Manual for a reference on parenting geometric entities.
 
 ## Set FDS case variations with view layers
 

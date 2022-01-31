@@ -1,3 +1,13 @@
+#### 2022-00-00: [BlenderFDS next]()
+
+This is the development version, still unreleased.
+
+* Blender 3.x
+* MESH split
+* link/unlink imported fds case
+* ...
+
+
 #### 2021-02-16: [BlenderFDS 5.1.0](https://github.com/firetools/blenderfds/releases/tag/v5.1.0)
 
 A new **minor** release is out.

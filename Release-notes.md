@@ -4,7 +4,6 @@ This is the development version, still unreleased.
 
 * Blender 3.x
 * MESH split
-* link/unlink imported fds case
 * ...
 
 

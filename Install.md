@@ -2,7 +2,7 @@ This wiki page describes how to set up your BlenderFDS installation.
 
  * [Requirements](#requirements)
  * [Install a *stable* version](#install-a-stable-version)
- * [Install a *live* development version](#install-a-live-development-version)
+ * [Install a *development* version](#install-a-live-development-version)
 
 ## Requirements
 
@@ -52,7 +52,7 @@ Click on the `Load Default BlenderFDS Settings` button to complete the setup.
 
 ![](images/install/pref_addon_postinstall.png)
 
-## Install a *live* development version
+## Install a *development* version
 
 If you want to stay on the edge of development to test brand new features, instead of installing a stable version, you can clone the `firetools/blenderfds` repository to your local Blender addons folder. Beware that you need to be Git savvy to install a *live* development version.
 

@@ -11,6 +11,8 @@ as explained in the relevant [Blender documentation](https://docs.blender.org/ma
 
 Take a look at the [software requirements](Software-requirements) page for required software versions.
 
+![](images/install/ui_imported_couch.png)
+
 ## Install a *stable* version
 
 Being so specific in scope, the BlenderFDS addon is not distributed with Blender.
@@ -19,7 +21,7 @@ To begin using this plugin, you need to download, install, and enable the latest
 ### Step 1: Download the plugin
 
 Go to the [release page](https://github.com/firetools/blenderfds/releases)
-and click on the `blenderfds.zip` package of the latest release.
+and click on the `blenderfds.zip` package of the latest stable release.
 
 The release zipped file is downloaded to your computer.
 
@@ -90,9 +92,10 @@ The BlenderFDS functionality should become immediately available.
 
 If the addon does not activate, check the console window for any errors that may have occurred. In this case, please file an issue on the [issue tracker](https://github.com/firetools/blenderfds/issues).
 
-
 ### Step 3: Post install setup
 
-Do what is described in step 3 of the previous paragraph to setup the addon.
+By clicking on the arrow at the left of the addon in the `Preferences > Add-ons` panel, you can see the relevant information and links. In the same section, you find the BlenderFDS [preferences]().
 
-![](images/install/ui_imported_couch.png)
+Click on the `Load Default BlenderFDS Settings` button to complete the setup.
+
+![](images/install/pref_addon_postinstall.png)

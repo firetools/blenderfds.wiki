@@ -1,17 +1,17 @@
 
-:arrow_forward: [Release notes](Release-notes)
+* [Release notes](Release-notes)
 
-:arrow_forward: [Install](Install)
+* [Install](Install)
 
-:arrow_forward: [Requirements](Software-requirements)
+* [Requirements](Software-requirements)
 
-:arrow_forward: [Quickstart](Quickstart)
+* [Quickstart](Quickstart) :fire:
 
-:arrow_forward: [Geometries](Geometries)
+* [Geometries](Geometries)
 
-:arrow_forward: [Boundary conditions](Boundary-conditions)
+* [Boundary conditions](Boundary-conditions)
 
-:fire: [Organize your cases](Organize-cases)
+* [Organize your cases](Organize-cases) :soon:
 
 
 <!--

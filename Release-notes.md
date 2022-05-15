@@ -1,6 +1,6 @@
 #### 2022-00-00: [BlenderFDS dev](https://github.com/firetools/blenderfds/archive/refs/heads/master.zip)
 
-This is the development version, still unreleased.
+This is the current development version, still unreleased.
 
 * Blender 3.x
 * MESH split

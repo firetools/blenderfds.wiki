@@ -1,4 +1,4 @@
-#### 2022-00-00: [BlenderFDS dev]()
+#### 2022-00-00: [BlenderFDS dev](https://github.com/firetools/blenderfds/archive/refs/heads/master.zip)
 
 This is the development version, still unreleased.
 

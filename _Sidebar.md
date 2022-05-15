@@ -11,7 +11,7 @@
 
 * [Boundary conditions](Boundary-conditions)
 
-* [Organize your cases](Organize-cases) :soon:
+* [Organize your cases](Organize-cases)
 
 
 <!--

@@ -1,0 +1,16 @@
+This wiki page additional resources for fire simulation in general.
+
+* [Documentation](#documentation)
+* [Tools](#tools)
+
+## Documentation
+
+* [FDS and Smokeview home page](https://pages.nist.gov/fds-smv/), [NIST](https://www.nist.gov/)
+* [FDS material data resources](https://support.thunderheadeng.com/pyrosim/data-references/), [Thunderhead EC, Inc.](https://www.thunderheadeng.com/)
+
+## Tools
+
+* [UT Online calculators](https://www.utfireresearch.com/online-calculators), [UT Fire Research Group](https://www.utfireresearch.com/)
+* [NUREG Fire Dynamics Tools](https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr1805/s1/index.html), [US NRC](https://www.nrc.gov/)
+* [Verification and Validation of Selected Fire Models](https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr1824/index.html), [US NRC]
+* [Other useful tools](https://www.thunderheadeng.com/pyrosim/resources/), [Thunderhead EC, Inc.](https://www.thunderheadeng.com/)

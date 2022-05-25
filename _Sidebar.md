@@ -13,6 +13,8 @@
 
 * [Organize your cases](Organize-cases)
 
+* [Resources](Resources)
+
 
 <!--
 

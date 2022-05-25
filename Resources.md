@@ -12,5 +12,5 @@ This wiki page additional resources for fire simulation in general.
 
 * [UT Online calculators](https://www.utfireresearch.com/online-calculators), [UT Fire Research Group](https://www.utfireresearch.com/)
 * [NUREG Fire Dynamics Tools](https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr1805/s1/index.html), [US NRC](https://www.nrc.gov/)
-* [Verification and Validation of Selected Fire Models](https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr1824/index.html), [US NRC]
+* [NUREG 1824, Verification and Validation of Selected Fire Models](https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr1824/index.html), [US NRC](https://www.nrc.gov/)
 * [Other useful tools](https://www.thunderheadeng.com/pyrosim/resources/), [Thunderhead EC, Inc.](https://www.thunderheadeng.com/)

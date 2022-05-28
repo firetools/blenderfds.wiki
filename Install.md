@@ -2,7 +2,7 @@ This wiki page describes how to set up your BlenderFDS installation.
 
  * [Requirements](#requirements)
  * [Install a *stable* version](#install-a-stable-version)
- * [Install a *development* version](#install-a-live-development-version)
+ * [Install a *development* version](#install-a-development-version)
 
 ## Requirements
 

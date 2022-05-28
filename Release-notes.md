@@ -24,7 +24,7 @@ The *beta version* of a new **major** release is out.
 
 > :warning: FDS developers advise that the `GEOM` namelist is not yet ready for production.
 
-* Full `GEOM` namelist support, at FDS current state of development.
+* Improved full `GEOM` namelist support, at its current state of development in FDS.
 * Support for **shared** `BINARY_FILE` in `GEOM` namelists. If two or more `GEOM` namelists share the same Blender Mesh (the geometric shape of the Blender Object) the exported bingeom file is not duplicated and it is shared in the FDS case, too. A `MOVE` namelist is added for specifing position, orientation, and scaling of each `GEOM` instance of the same bingeom file in the computational domain.
 * Improved check on the orientation of `FACES` normal vectors for `GEOM` exporting.
 * Improved Remesh panel from Blender 3.2 for easier remeshing of `GEOM` geometries.

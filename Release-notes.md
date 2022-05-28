@@ -9,7 +9,7 @@ The *beta version* of a new **major** release is out.
 
 #### Support for parallel computation, improved domain management
 
-* Rewritten `MESH` namelist management. The computational domain can now be splitted in sub `MESHes` or multiplied FDS `MULT` like.
+* Rewritten `MESH` namelist management. The computational domain can now be splitted in sub `MESHes` or multiplied using the `MULT` namelist.
 * Added automatic `MPI_PROCESS` allocation for `MESH` namelists. You can set the number of available processes and BlenderFDS distributes the `MESHes` evenly by their number of cells. This feature alone substantially improves your hardware usage and reduce computation times.
 * Added support for setting the number of OpenMP threads in computations run from BlenderFDS.
 * Added utility for cell size estimation according to [US NRC, NUREG 1824](https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr1824/index.html) 
@@ -17,7 +17,7 @@ The *beta version* of a new **major** release is out.
 
 #### Run FDS and Smokeview from BlenderFDS
 
-* Added support for running FDS and Smokeview directly from BlenderFDS on all platforms. Linux, MacOS, and MS Windows local calculation are supported by default
+* Added support for running FDS and Smokeview directly from BlenderFDS on all platforms. Starting a local calculation on Linux, MacOS, and MS Windows computers is supported by default.
 * FDS and Smokeview running commands can be easily customized from the preferences, and even linked to external scripts, so that you can run your FDS cases everywhere (eg. on clusters or cloud services).
 
 #### `GEOM` namelist
@@ -25,7 +25,7 @@ The *beta version* of a new **major** release is out.
 > :warning: FDS developers advise that the `GEOM` namelist is not yet ready for production.
 
 * Full `GEOM` namelist support, at FDS current state of development.
-* Support for shared `BINARY_FILE` by `GEOM` namelists. If two or more `GEOM` namelists share the same Blender Mesh the exported bingeom file is not duplicated and it is shared in the FDS case too. In this case, `MOVE` namelist is added for specifing position, orientation, and scaling of each `GEOM` instance in the computational domain.
+* Support for shared `BINARY_FILE` in `GEOM` namelists. If two or more `GEOM` namelists share the same Blender Mesh (the geometric shape of the Blender Object) the exported bingeom file is not duplicated and it is shared in the FDS case, too. A `MOVE` namelist is added for specifing position, orientation, and scaling of each `GEOM` instance of the same bingeom file in the computational domain.
 * Improved check on the orientation of `FACES` normal vectors for `GEOM` exporting.
 * Improved Remesh panel from Blender 3.2 for easier remeshing of `GEOM` geometries.
 

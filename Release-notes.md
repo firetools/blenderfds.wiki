@@ -3,7 +3,7 @@
 The *beta version* of a new **major** release is out.
 
 * Exporting target is **FDS version 7 (unreleased)**, but the exported file is compatible with the current released FDS solver (`File > Export > FDS case`).
-* This BlenderFDS version shall be installed as an addon of **Blender 3.2.0 beta**. It does **not** work with older versions and it **is not guaranteed** to work with newer ones.
+* This BlenderFDS version shall be installed as an addon of [**Blender 3.2.0 beta**](https://builder.blender.org/download/daily/). It does **not** work with older versions and it **is not guaranteed** to work with newer ones.
 
 ### What's new
 

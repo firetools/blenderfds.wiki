@@ -9,23 +9,23 @@ The *beta version* of a new **major** release is out.
 
 #### Support for parallel computation, improved domain management
 
-* Rewritten `MESH` namelist management. The computational domain can now be splitted in sub `MESHes` or multiplied using the `MULT` namelist.
-* Added automatic `MPI_PROCESS` allocation for `MESH` namelists. You can set the number of available processes and BlenderFDS distributes the `MESHes` evenly by their number of cells. This feature alone substantially improves your hardware usage and reduce computation times.
+* Rewritten `MESH` namelist management. The computational domain can now be **splitted** in sub `MESHes` or **multiplied** using the `MULT` namelist.
+* Added automatic `MPI_PROCESS` **allocation** for `MESH` namelists. You can set the number of available processes and BlenderFDS distributes the `MESHes` evenly to the processes by their number of cells. This feature alone substantially improves your hardware usage and reduce computation times.
 * Added support for setting the number of OpenMP threads in computations run from BlenderFDS.
-* Added utility for cell size estimation according to [US NRC, NUREG 1824](https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr1824/index.html) 
-* Improved utility to snap and align `MESH` cells according to FDS requirements.
+* Added utility for **cell size estimation** according to [US NRC, NUREG 1824](https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr1824/index.html) 
+* Improved utility to **snap and align** different `MESH` cells according to FDS requirements.
 
 #### Run FDS and Smokeview from BlenderFDS
 
-* Added support for running FDS and Smokeview directly from BlenderFDS on all platforms. Starting a local calculation on Linux, MacOS, and MS Windows computers is supported by default.
-* FDS and Smokeview running commands can be easily customized from the preferences, and even linked to external scripts, so that you can run your FDS cases everywhere (eg. on clusters or cloud services).
+* Added support for **running FDS and Smokeview** directly from BlenderFDS on all platforms. Starting a local calculation on Linux, MacOS, and MS Windows computers is supported by default.
+* FDS and Smokeview running commands can be easily customized from the preferences, and even linked to external scripts, so that you can run your FDS cases **everywhere** (eg. on clusters or cloud services).
 
 #### `GEOM` namelist
 
 > :warning: FDS developers advise that the `GEOM` namelist is not yet ready for production.
 
 * Full `GEOM` namelist support, at FDS current state of development.
-* Support for shared `BINARY_FILE` in `GEOM` namelists. If two or more `GEOM` namelists share the same Blender Mesh (the geometric shape of the Blender Object) the exported bingeom file is not duplicated and it is shared in the FDS case, too. A `MOVE` namelist is added for specifing position, orientation, and scaling of each `GEOM` instance of the same bingeom file in the computational domain.
+* Support for **shared** `BINARY_FILE` in `GEOM` namelists. If two or more `GEOM` namelists share the same Blender Mesh (the geometric shape of the Blender Object) the exported bingeom file is not duplicated and it is shared in the FDS case, too. A `MOVE` namelist is added for specifing position, orientation, and scaling of each `GEOM` instance of the same bingeom file in the computational domain.
 * Improved check on the orientation of `FACES` normal vectors for `GEOM` exporting.
 * Improved Remesh panel from Blender 3.2 for easier remeshing of `GEOM` geometries.
 
@@ -38,7 +38,7 @@ The *beta version* of a new **major** release is out.
 #### FDS case
 
 * Updated namelists parameters to FDS current development.
-* Improved default text formatting of the exported FDS case for added readability by human beings.
+* Improved default text formatting of the exported FDS case for **added readability** by human beings.
 
 #### Scriptability and customization
 
@@ -48,20 +48,20 @@ The *beta version* of a new **major** release is out.
 #### User interface
 
 * Ported BlenderFDS addon to Blender 3.2.x series. Updated its user interface to the new Blender guidelines.
-* Simplified Blender user interface, the majority of Blender redundant or unused features are hidden. If needed, you can reenable standard Blender interface from the preferences.
-* Improved support for Blender Units settings, you can work in metrical or imperial units.
+* **Simplified** Blender user interface, the majority of Blender redundant or unused features are hidden. If needed, you can reenable standard Blender interface from the preferences.
+* Improved support for Blender Units settings, you can also build your geometry in **imperial units**.
 * Unified file path transformations to hopefully overcome related bugs on the MS Windows platform.
 * Set Blender `render.engine` to `WORKBENCH` to improve `3DView` display and Blender Material preview. A related bug on the Blender side was opened and is still unsolved at the moment: [T98428](https://developer.blender.org/T98428).
 
 #### Removed features
 
 * Removed `HVAC` namelist support, unfortunately it was not stable and mature enough.
-* Removed any reference to FDS+EVAC. Looking forward to open alternatives to this beloved project.
+* Removed any reference to FDS+EVAC. Looking forward to **open alternatives** to this beloved project.
 * Removed seldom used `SURF` namelist parameters for simplicity.
 
 #### Usability and stability,
 
-* Renewed automatic BlenderFDS verification suite, guaranteeing better stability of the results, and usability. All the FDS Validation and Verification cases are imported and exported. At the time of this release the verification gives:
+* Renewed automatic BlenderFDS **verification suite**, guaranteeing better stability of the results, and usability. All the cases from the FDS Validation and Verification are imported and exported. At the time of this release the verification gives:
 
 ```
 Overall test results (see details in file):

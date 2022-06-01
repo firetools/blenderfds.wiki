@@ -63,9 +63,9 @@ specifies the default directories for Blender application and settings, dependin
 
 For example, the user's addons are currently stored in:
 
- * on Linux: `$HOME/.config/blender/2.92/scripts/addons/` (in my case the `$HOME` variable contains the `/home/egissi/` directory)
- * on macOS: `/Users/$USER/Library/Application Support/Blender/2.92/scripts/addons/` 
- * on Windows: `%USERPROFILE%\AppData\Roaming\Blender Foundation\Blender\2.92\scripts\addons\` 
+ * on Linux: `$HOME/.config/blender/3.2/scripts/addons/` (in my case the `$HOME` variable contains the `/home/egissi/` directory)
+ * on macOS: `/Users/$USER/Library/Application Support/Blender/3.2/scripts/addons/` 
+ * on Windows: `%USERPROFILE%\AppData\Roaming\Blender Foundation\Blender\3.2\scripts\addons\` 
 
 This `addons` directory is the right location for the clone of the `firetools/blenderfds` repository.
 
@@ -75,13 +75,13 @@ Note that, if installing the first addon yourself, you may need to create the `a
 
 Next, with the `Git` tool already installed, get into your `addons` directory and clone the `blenderfds` repository as follows:
 ```
-$ cd ~/Library/ApplicationSupport/Blender/2.90/scripts/addons/
+$ cd ~/Library/ApplicationSupport/Blender/3.2/scripts/addons/
 $ git clone git@github.com:firetools/blenderfds.git
 ```
 
 To enable the just cloned addon:
 
- * launch Blender;
+ * launch Blender (note: if Blender is open, first close it, then reopen);
  * open the `Preferences` panel by clicking on the `Edit > Preferences` menu;
  * select the `Add-ons` section in the `Preferences` panel;
  * search and enable the BlenderFDS addon by checking the box to the right;

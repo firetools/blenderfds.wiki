@@ -1,9 +1,10 @@
 This wiki page additional resources for fire simulation in general.
 
-* [Documentation](#documentation)
-* [Tools](#tools)
+* [FDS/Smokeview](#fds)
+* [Fire engineering tools](#fire-engineering-tools)
+* [Learn Blender](#learn-blender)
 
-## FDS/Smokeview
+## FDS
 
 * [FDS and Smokeview home page](https://pages.nist.gov/fds-smv/), [NIST](https://www.nist.gov/)
 * [FDS material data resources](https://support.thunderheadeng.com/pyrosim/data-references/), [Thunderhead EC, Inc.](https://www.thunderheadeng.com/)

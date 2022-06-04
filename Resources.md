@@ -1,4 +1,4 @@
-This wiki page additional resources for fire simulation in general.
+This wiki page additional resources.
 
 * [FDS/Smokeview](#fds)
 * [Fire engineering tools](#fire-engineering-tools)

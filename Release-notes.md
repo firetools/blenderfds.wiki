@@ -1,9 +1,9 @@
-## 2022-05-28: [BlenderFDS 6.0.0-beta1](https://github.com/firetools/blenderfds/releases/tag/v6.0.0-beta1)
+## 2022-05-28: [BlenderFDS 6.0.0](https://github.com/firetools/blenderfds/releases/tag/v6.0.0)
 
-The *beta version* of a new **major** release is out.
+A new **major** release is out.
 
 * Exporting target is **FDS version 7 (unreleased)**, but the exported file is compatible with the current released FDS solver (`File > Export > FDS case`).
-* This BlenderFDS version shall be installed as an addon of [**Blender 3.2.0 beta**](https://builder.blender.org/download/daily/). It does **not** work with older versions and it **is not guaranteed** to work with newer ones.
+* This BlenderFDS version shall be installed as an addon of [**Blender 3.2.1**](https://www.blender.org/download/). It does **not** work with older versions and it **is not guaranteed** to work with newer ones.
 
 ### What's new
 
@@ -13,12 +13,13 @@ The *beta version* of a new **major** release is out.
 * Added automatic `MPI_PROCESS` **allocation** for `MESH` namelists. You can set the number of available processes and BlenderFDS distributes the `MESHes` evenly to the processes by their number of cells. This feature alone substantially improves your hardware usage and reduce computation times.
 * Added support for setting the number of OpenMP threads in computations run from BlenderFDS.
 * Added utility for **cell size estimation** according to [US NRC, NUREG 1824](https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr1824/index.html) 
-* Improved utility to **snap and align** different `MESH` cells according to FDS requirements.
+* Improved utility to **snap and align** different `MESH` cells according to FDS requirements (rewritten since beta1).
 
 #### Run FDS and Smokeview from BlenderFDS
 
 * Added support for **running FDS and Smokeview** directly from BlenderFDS on all platforms. Starting a local calculation on Linux, MacOS, and MS Windows computers is supported by default.
 * FDS and Smokeview running commands can be easily customized from the preferences, and even linked to external scripts, so that you can run your FDS cases **everywhere** (eg. on clusters or cloud services).
+* Added utility to **estimate the duration** of an ongoing FDS calculation.
 
 #### `GEOM` namelist
 
@@ -53,40 +54,17 @@ The *beta version* of a new **major** release is out.
 * Unified file path transformations to hopefully overcome related bugs on the MS Windows platform.
 * Set Blender `render.engine` to `WORKBENCH` to improve `3DView` display and Blender Material preview. A related bug on the Blender side was opened and is still unsolved at the moment: [T98428](https://developer.blender.org/T98428).
 
+#### Usability and stability,
+
+* Added tool to manage BlenderFDS **addon update** from Blender Preferences.
+* Renewed automatic BlenderFDS **verification suite**, guaranteeing better stability of the results, and usability. All the cases from the FDS Validation and Verification are imported and exported.
+
 #### Removed features
 
 * Removed `HVAC` namelist support, unfortunately it was not stable and mature enough.
 * Removed any reference to FDS+EVAC. Looking forward to **open alternatives** to this beloved project.
 * Removed seldom used `SURF` namelist parameters for simplicity.
 
-#### Usability and stability,
-
-* Renewed automatic BlenderFDS **verification suite**, guaranteeing better stability of the results, and usability. All the cases from the FDS Validation and Verification are imported and exported. At the time of this release the verification gives:
-
-```
-Overall test results (see details in file):
-      5 =     5 ok +     0 failed in tests.CATF_import
-      8 =     8 ok +     0 failed in tests.MESH_export
-     25 =    25 ok +     0 failed in tests.MOVE_import
-      3 =     3 ok +     0 failed in tests.MPI_export
-      5 =     5 ok +     0 failed in tests.MPI_import
-     10 =    10 ok +     0 failed in tests.MULT_import
-      8 =     8 ok +     0 failed in tests.View_Layer_export
-     15 =    15 ok +     0 failed in tests.fds_cad_export
-   4784 =  4784 ok +     0 failed in tests.fds_validation_import
-     10 =    10 ok +     0 failed in tests.fds_verification_bad_geom_import
-    248 =   248 ok +     0 failed in tests.fds_verification_geom_import
-   1250 =  1250 ok +     0 failed in tests.fds_verification_import
-      5 =     5 ok +     0 failed in tests.free_text_import
-     80 =    80 ok +     0 failed in tests.geometries_export
-     30 =    30 ok +     0 failed in tests.geometries_import
-      3 =     3 ok +     0 failed in tests.old_file_format
-     15 =    15 ok +     0 failed in tests.op_align_MESHes_export
-     12 =    12 ok +     0 failed in tests.op_copy_export
-      5 =     5 ok +     0 failed in tests.op_set_suggested_cell_size
-      1 =     1 ok +     0 failed in tests.preloaded
-   6522 completed
-```
 
 ## 2021-02-16: [BlenderFDS 5.1.0](https://github.com/firetools/blenderfds/releases/tag/v5.1.0)
 

@@ -1,4 +1,4 @@
-## 2022-05-28: [BlenderFDS 6.0.0](https://github.com/firetools/blenderfds/releases/tag/v6.0.0)
+## 2022-07-19: [BlenderFDS 6.0.0](https://github.com/firetools/blenderfds/releases/tag/v6.0.0)
 
 A new **major** release is out.
 

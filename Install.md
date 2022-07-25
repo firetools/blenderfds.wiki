@@ -11,8 +11,6 @@ as explained in the relevant [Blender documentation](https://docs.blender.org/ma
 
 Take a look at the [software requirements](Software-requirements) page for required software versions.
 
-![](images/install/ui_imported_couch.png)
-
 ## Install a *stable* version
 
 Being so specific in scope, the BlenderFDS addon is not distributed with Blender.

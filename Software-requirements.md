@@ -6,8 +6,8 @@ The latest released stable version of the *BlenderFDS* addon is tested with the 
 
 | Tool | Supported version |
 | :--- | ---: |
-| FDS  | [6.7.7](https://pages.nist.gov/fds-smv/) |
-| Blender |  [2.93.0](https://www.blender.org/download/lts/2-93/) |
+| FDS  | [6.7.9](https://pages.nist.gov/fds-smv/) |
+| Blender |  [3.2.1](https://www.blender.org/download/) |
 
 ## Requirements of the current *development* version
 
@@ -16,4 +16,4 @@ The current development version is tested with the following software versions:
 | Tool | Supported version |
 | :--- | ---: |
 | FDS  | [dev](https://github.com/firemodels/fds) |
-| Blender | [3.2.0 beta](https://builder.blender.org/download/daily/) |
+| Blender | [dev](https://builder.blender.org/download/daily/) |

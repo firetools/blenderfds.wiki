@@ -8,6 +8,8 @@
 
 * [Requirements](Software-requirements)
 
+* [FAQ](FAQ)
+
 * [Geometries](Geometries)
 
 * [Boundary conditions](Boundary-conditions)

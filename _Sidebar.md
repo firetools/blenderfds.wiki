@@ -1,11 +1,11 @@
 
+* [Quickstart](Quickstart) :fire:
+
 * [Release notes](Release-notes)
 
 * [Install](Install)
 
 * [Requirements](Software-requirements)
-
-* [Quickstart](Quickstart) :fire:
 
 * [Geometries](Geometries)
 
@@ -17,7 +17,7 @@
 
 
 <!--
-
+Scripting
 :white_check_mark: [Blender to FDS](Blender-to-FDS)
 
 :white_check_mark: [User interface](User-interface)

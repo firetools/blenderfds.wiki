@@ -3,6 +3,7 @@ This wiki page explains how to set and link boundary conditions to the object ge
  * [The Blender Object and its Material data-blocks](#the-blender-object-and-its-material-data-blocks)
  * [Setting the boundary condition of `OBST` and `VENT` namelists](#setting-the-boundary-condition-of-OBST-and-vent-namelists)
  * [Setting the boundary conditions of `GEOM` namelists](#setting-the-boundary-conditions-of-geom-namelists)
+ * [Disappearing SURFs](#after-saving-and-reopening-a-file-some-of-my-surf-namelists-disappear)
 
 ## The Blender Object and its Material data-blocks
 
@@ -71,3 +72,7 @@ Here is an example of the exported FDS namelists:
 &SURF ID='Burner bc' RGB=255,0,0 HRRPUA=500.0 /
 &GEOM ID='Example' SURF_ID='INERT','Burner bc' VERTS=... FACES=... /
 ```
+
+## After saving and reopening a file, some of my `SURF` namelists disappear!
+
+When saving, Blender removes unused datablocks. So if the `Blender Material` that exports a certain `SURF` namelist is not referenced by any `Blender Object` it is automatically purged. You can prevent its removal by setting the `Fake User` shield in the `Material Property` tab. See the following [page](https://docs.blender.org/manual/en/3.2/render/materials/assignment.html?highlight=material%20fake%20user#deleting-a-material) of the Blender docs for details.

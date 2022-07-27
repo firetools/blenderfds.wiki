@@ -33,10 +33,6 @@ The `Material` tab of the `Properties` panel contains the parameters of the link
 ![](images/boundary-conditions/SURF_properties.png)
 
 By default, the `SURF` namelist gets exported only when called by any of the exported objects.
-Anyway, you can have all the `SURF` lines exported by selecting the `All SURFs` toggle
-in the exporting panel opened by the `File > Export > NIST FDS` menu.
-
-![](images/boundary-conditions/Export_all_SURFs.png)
 
 Here is an example of the exported FDS namelists:
 
@@ -47,7 +43,7 @@ Here is an example of the exported FDS namelists:
 
 Conversely, the `SURF_IDS` and `SURF_ID6` parameters of the `OBST` namelist are not supported.
 If you need to define different boundary conditions on the faces of an `OBST` parallelepiped,
-add one or more `VENTs` over the appropriate faces, or use the new `GEOM` namelist.
+add one or more `VENTs` over the appropriate faces.
 
 ## Setting the boundary conditions of `GEOM` namelists
 

@@ -10,7 +10,7 @@ Each `Blender Object` represents a geometric entity in the `Blender Scene` domai
 
 While the object data-block acts as a local reference system and contains the item *location*, *rotation*, and *scale*, the object shape is described by a related `Blender Mesh` data-block. The mesh is a collection of connected *vertices*, *edges*, and *faces*.
 
-See the FIXME wiki page for a description of the Blender data-blocks and how they are exported/imported to the FDS case.
+See the [Blender datablocks](Blender-datablocks) wiki page for a description of the Blender data-blocks and how they are exported/imported to the FDS case.
 
 ![](images/geometries/faces_edges_vertices.png)
 
@@ -37,7 +37,7 @@ choices for exporting object shapes to the `XB` parameter.
 
 | `XB`  | Exported as | Example |
 | :---: | :--- | :---: |
-| `BBox`   | One namelist, a parallelepiped corresponding to the bounding box of the shape | ![](images/geometries/T_BBOX.png) |
+| `Bounding Box`   | One namelist, a parallelepiped corresponding to the bounding box of the shape | ![](images/geometries/T_BBOX.png) |
 | `Voxels` | Many namelists, stair-stepping approximation of the shape volume | ![](images/geometries/T_VOXELS.png) |
 | `Faces`  | Many namelists, one per face of the shape, set parallel to reference planes | ![](images/geometries/T_FACES.png) 
 | `Edges`  | Many namelists, original shape edges. | ![](images/geometries/T_EDGES.png) |
@@ -108,18 +108,23 @@ Here are the `SLCF` namelists you obtain:
 
 Recent FDS versions propose an additional geometric namelist named `GEOM`. This namelist extends the traditional `OBST` box-shaped obstacle to a generic-shaped obstacle in the fluid domain. The `GEOM` namelist requires other geometric parameters as `VERTS`, `FACES`, `VOLUS`, or the reference to an external `.bingeom` binary file called from the `BINGEOM_FILE` parameter.
 
-For example:
+For example, using the paramters:
 
 ```fortran
 &GEOM ID='Example' SURF_ID='S1','S2',...
       VERTS=-1.0,1.0,-1.0,... FACES=1,2,1,1,...
       /
+```
+
+or referring to an external `.bingeom` binary file:
+
+```fortran
 &GEOM ID='Example' SURF_ID='S1','S2',...
       BINGEOM_FILE='~/example.bingeom'
       /
 ```
 
-BlenderFDS can export/import both formats.
+BlenderFDS imports both formats, but exports only the more compact bingeom format.
 
 As already said, the shape of a Blender Object is made of vertices, edges, and faces. It is exactly the same representation used by the `GEOM` namelist in FDS. So the shapes of the objects can be exported/imported without modification.
 

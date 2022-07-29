@@ -76,14 +76,12 @@ In BlenderFDS we generally use only some of them:
 
 The `3D Viewport` editor is used to interact with the 3D scene for modeling.
 
-![](images/quickstart/bf_editor_3dviewport.png)
-
 #### Navigating the 3D Viewport
 
 The navigation gizmo can be found in the top right of the editor. From top to bottom:
 
  * by dragging the colored gizmo you orbit the view around;
- * when clicking any of the axis labels will align to that view;
+ * when clicking any of the axis labels you align to that view;
  * by dragging over the first two of the grey buttons you zoom or pan the view.
 
 ![](images/quickstart/3dview_navigate.png)
@@ -96,6 +94,8 @@ In BlenderFDS we are going to use just two of them:
  * `Object Mode` is the default mode, and it is dedicated to object data-block editing (eg. position, rotation, size, ...).
 
  * `Edit Mode` is dedicated to object shape editing (eg. creating/moving/linking vertices/edges/faces). In Blender the object shape is called the `Blender Mesh`.
+
+![](images/quickstart/bf_editor_3dviewport.png)
 
 #### Sidebar
 

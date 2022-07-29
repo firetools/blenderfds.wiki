@@ -8,7 +8,11 @@ This wiki page guides the new user to a quick overview on how to use BlenderFDS.
 
 You should already have the [Blender application](https://www.blender.org/) installed on your computer, and the [BlenderFDS](https://github.com/firetools/blenderfds) addon enabled. If not, [this wiki page](Install) explains how to do that.
 
-If you are completely new to Blender, I suggest the following preliminary interesting reads:
+If you are completely new to Blender, I suggest the following great tutorial:
+
+* [beginner donut tutorial](https://www.blenderguru.com/) from Blender Guru
+
+and a glimpse to the official Blender documentation:
 
 * [Blender manual](https://docs.blender.org/manual/en/latest/)
 * [Blender tutorials](https://www.blender.org/support/tutorials/)

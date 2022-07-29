@@ -102,7 +102,8 @@ In BlenderFDS we are going to use just two of them:
 On the right-hand side of the `3D Viewport` you see the `Sidebar`, that has a specific tab `FDS` for BlenderFDS related activities. The sidebar panels change depending on the selected object namelist.
 
 In the following picture, you see:
- * the sidebar panel offering some tools for a `MESH` namelist;
+ * the `FDS Case Utils` panel offering general tools for your FDS case. See [this](running-fds) wiki page for further detail on how to run your FDS case. 
+ * a panel of tools for the selected Object namelist, in this case a `MESH` namelist;
  * the `Remesh` panel, that collects several tools used to fix malformed geometries and make them manifold (eg. the triangulated surfaces required by the `GEOM` namelist);
  * the `Geolocation` panel, with tools that allow the precise geographic positiong of objects on the calculation domain, an useful feature when dealing with terrains in wildfire simulation cases or fire smoke pollution dispersion studies.
 

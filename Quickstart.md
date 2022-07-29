@@ -1,3 +1,5 @@
+> :information_source: Updated to BlenderFDS 6.0.x
+
 This wiki page guides the new user to a quick overview on how to use BlenderFDS.
 
 * [Before starting](#before-starting)
@@ -10,9 +12,9 @@ You should already have the [Blender application](https://www.blender.org/) inst
 
 If you are completely new to Blender, I suggest the following great tutorial:
 
-* [beginner donut tutorial](https://www.blenderguru.com/) from Blender Guru
+* [beginner "donut" tutorial](https://www.blenderguru.com/) from Blender Guru
 
-and a glimpse to the official Blender documentation:
+and a glimpse of the official Blender documentation:
 
 * [Blender manual](https://docs.blender.org/manual/en/latest/)
 * [Blender tutorials](https://www.blender.org/support/tutorials/)
@@ -48,6 +50,7 @@ Click on the `Add-ons` tab on the left, and find the BlenderFDS addon preference
 ![](images/quickstart/bf_preferences_addons.png)
 
 If you hover your cursor over any of the settings, an help popup appears providing an explanation.
+This is also true for any other user interface widget.
 
 ![](images/quickstart/bf_preferences_addons_hover.png)
 
@@ -65,6 +68,8 @@ In BlenderFDS we generally use only some of them:
 
  * and the `Text Editor`.
 
+ Let's have a look at those editors one by one.
+
  ![](images/quickstart/bf_editors.png)
 
 ### The 3D Viewport editor
@@ -72,6 +77,16 @@ In BlenderFDS we generally use only some of them:
 The `3D Viewport` editor is used to interact with the 3D scene for modeling.
 
 ![](images/quickstart/bf_editor_3dviewport.png)
+
+#### Navigating the 3D Viewport
+
+The navigation gizmo can be found in the top right of the editor. From top to bottom:
+
+ * by dragging the colored gizmo you orbit the view around;
+ * when clicking any of the axis labels will align to that view;
+ * by dragging over the first two of the grey buttons you zoom or pan the view.
+
+![](images/quickstart/3dview_navigate.png)
 
 #### Editing modes
 

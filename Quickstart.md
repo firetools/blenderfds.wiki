@@ -99,8 +99,11 @@ The `Outliner` is a tree that organizes the data of the blend file: `Blender Sce
 
 Each row in the `Outliner` shows a data-block, and what other data-blocks it contains. Data-blocks can be dragged and dropped to manage data relations. Objects can be moved to collections by dropping on the name or contents of a collection.
 
+See [this](blender-datablocks) wiki page for further detail on Blender datablocks and their properties. 
+
 Collections are a way BlenderFDS uses to organize the FDS case. The exported namelists are first ordered by collection, then by `ID` parameter alphabetic order.
-See [this](organize-cases) wiki page for further detail. 
+
+See [this](organize-cases) wiki page for further detail on how to organize your FDS case. 
 
 ![](images/quickstart/bf_editor_outliner.png)
 

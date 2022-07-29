@@ -133,12 +133,15 @@ Let's explore each of them.
 
 #### Blender Scene tab
 
-The `Blender Scene` tab is used for the FDS case general configuration.
-In these panels you can edit the parameters of many general FDS namelists: `HEAD`, `TIME`, `MISC`, `REAC`, ...
+The `Blender Scene` tab is used for the FDS case general configuration: for example, here you set the case filename and its exporting directory.
+
+In the attached panels you can edit the parameters of many general FDS namelists: `HEAD`, `TIME`, `MISC`, `REAC`, ...
 
 Each panel manages several of the most common parameters of the related namelist; any parameter that is not directly managed by the interface can be entered in the generic `Other Parameters` widget at the very bottom of each panel.
 
-At the top of the tab, you find two buttons: `FDS Code` and `Copy To`. Clicking on the first button shows the FDS code that is going to be exported from the selected `Blender Scene`. The second button is used to copy the properties from a scene to another.
+At the top of the tab, you find the button `Show FDS Code` used to display the FDS code that is going to be exported from the selected `Blender Scene`. The `Copy To` button attached to the case filename is used to copy the FDS properties from a scene to another.
+
+At the bottom of the tab, the `Units` panel allows you to set your preferred length units: metric or imperial.
 
 ![](images/quickstart/bf_panel_scene.png)
 
@@ -146,19 +149,28 @@ At the top of the tab, you find two buttons: `FDS Code` and `Copy To`. Clicking 
 
 The `Blender Object` tab is used for adding the parameters of FDS namelist groups having any kind of geometric effect, such as `OBST`, `VENT`, `GEOM`, `SLCF`, ...
 
-All these namelists have parameters that set their geometric properties, such as `XB`, `XYZ`, `PB`, `VERTS`, `FACES`, ...
+All these namelists have parameters that set their geometric extension in the FDS case,
+such as `XB`, `XYZ`, `PB`, `VERTS`, `FACES`, ...
 
-The panel changes depending on the selected namelist, and manages several of its most common parameters; any parameter that is not directly managed by the interface can be entered in the generic `Other Parameters` widget at the very bottom of the panel.
+See [this wiki page](Geometries) for further details on how Blender Object geometries are exported to the FDS case.
 
-At the top of the tab, you find three buttons: `FDS Geometry`, `FDS Code`, and `Copy To`. Clicking on the first button creates a temporary object in the `3D Viewport` that shows how the choosen geometry (eg. `XB`, `XYZ`, `PB`, ...) is going to be exported to the FDS case. Clicking on the second button shows the FDS code that is going to be exported from the selected `Blender Object`. The third button is used to copy the parameters values from the currently active object to other selected objects.
+At the top of the tab, you find two buttons: `Show FDS Geometry` and `Show FDS Code`. Clicking on the first button creates a temporary object in the `3D Viewport` that shows how the Object is going to be exported to the FDS case, according to the choosen geometry (eg. `XB`, `XYZ`, `PB`, ...). Clicking the second button displays its exported FDS code.
 
-See [this wiki page](Geometries) for further details on how object geometries are exported to the FDS case.
+Attached to the namelist selection, a `Copy To` button is used to copy the parameters values from the currently active object to other selected objects.
+
+The panel changes depending on the linked FDS namelist, and manages several of its most common parameters; any parameter that is not directly managed by the interface can be entered in the generic `Other Parameters` widget at the very bottom of the panel.
+
+The following pictures shows the tab for a Blender Object exported as one or more `MESH` namelists.
 
 ![](images/quickstart/bf_panel_object.png)
 
 #### Blender Material tab
 
 The `Blender Material` tab is used for editing the FDS boundary conditions in the `SURF` namelist, related to the currently selected Blender Object.
+
+At the top of the tab, you find the `Show FDS Code` button; when clicked, it displays the exported FDS code.
+
+Attached to the namelist selection, a `Copy To` button is used to copy the parameters values from the currently active material to another.
 
 The panel manages several common `SURF` parameters; any parameter that is not directly managed by the interface can be entered in the generic `Other Parameters` widget at the very bottom of the panel.
 
@@ -171,21 +183,24 @@ This feature is used to append other non-geometrical or unmanaged namelists (eg.
 
 ![](images/quickstart/bf_editor_texteditor.png)
 
-The choice of the `Free Text` file to be attached to the FDS case is specified in the `Properties` editor.
+The choice of the `Free Text` file to be attached to the FDS case and its position in the exported file is specified in the `Blender Scene` tab.
 
 ![](images/quickstart/bf_panel_scene_freetext.png)
 
 ## Step 4: Save the example case
 
-After exploring the BlenderFDS user interface, it is time to save the `.blend` file of this default example case to a local directory. Click on the `File > Save As` menu, name the file as `example.blend`, and save it on your computer.
+After exploring the BlenderFDS user interface, it is time to save the `.blend` file of this default example case to a local directory.
+Click on the `File > Save As` menu, name the file as `example.blend`, and save it locally on your computer. 
 
 ## Step 5: Export the FDS case
 
-Now click on the `File > Export > NIST FDS` menu, and export the FDS case you just explored to a newly created directory.
+It is always preferred to save the FDS case to a new empty directory, so that all the resulting calculation output files are neatly organized. So, now click on the `File > Export > NIST FDS` menu, and export the FDS case you just explored to a newly created directory.
 
 ![](images/quickstart/bf_file_export.png)
 
 ![](images/quickstart/bf_file_export_dir.png)
+
+Later, you can always modify the case destination directory, in the `FDS Case Config` panel of the `Blender Scene` tab.
 
 ## Step 6: Look at what you have done!
 
@@ -203,7 +218,7 @@ On macOS, you can install [Sublime Text](https://www.sublimetext.com/) and use [
 
 ![](images/quickstart/fds_gedit.png)
 
-## Step 7: Run the FDS solver, and open the results
+## Step 7: Run the FDS solver, and visualize the results
 
 Depending on the installed operating system on your computer, there are different ways of running the FDS solver. Look at the [FDS User's Guide](https://pages.nist.gov/fds-smv/manuals.html) if you need help on that. I shall add that, if you are willing to learn how to use BlenderFDS, you should *already* be capable of running simple cases in FDS!
 
@@ -219,7 +234,11 @@ The newly opened Smokeview window displays all the wonders of the calculation we
 
 ![](images/quickstart/fds_smokeview.png)
 
-## Step 8: Go back to BlenderFDS and import an existing FDS case
+## Step 8: Run the FDS solver, and visualize the results within BlenderFDS
+
+FIXME
+
+## Step 9: Go back to BlenderFDS and import an existing FDS case
 
 While your computer is running the `Example_case.fds` you just created,
 you can go back to BlenderFDS and try another useful feature.
@@ -238,7 +257,7 @@ If you want to quickly, navigate between the scenes click on the pop-down menu s
 
 ![](images/quickstart/bf_couch_navigate_scenes.png)
 
-## Step 9: Relax and enjoy
+## Step 10: Relax and enjoy
 
 After such a long journey, you are now ready to enjoy BlenderFDS, the free and open-source user interface for FDS.
 Many more features are offered by its interface, described in detail by other wiki pages. 

@@ -30,7 +30,6 @@ I suggest you to study the [beginner "donut" tutorial](https://www.blenderguru.c
 
 We are going to open Blender, explore the BlenderFDS interface, and inspect the example FDS case.
 Then we will export the case, and run it within the FDS solver.
-
 After that we are going to import one of your existing FDS cases,
 and discover that many FDS cases can coexist in the same `.blend` file,
 and share common assets.
@@ -47,7 +46,6 @@ After [installing and configuring](Install) the BlenderFDS addon this is what yo
 ## Step 2: Explore the BlenderFDS preferences
 
 Before going on, I am going to show you where to find the general BlenderFDS settings.
-
 Click on the `Edit > Preferences` menu and the preferences panel opens up.
 
 ![](images/quickstart/bf_edit_preferences.png)
@@ -91,8 +89,10 @@ The navigation gizmo can be found in the top right of the editor. From top to bo
 
 On the left-hand side of this editor, you see its several editing modes,
 used for editing different kinds of data. In BlenderFDS we are going to use just two of them:
- * `Object Mode` is the default mode, and it is dedicated to object data-block editing (eg. position, rotation, size, ...).
+ * `Object Mode` is the default mode, and it is dedicated to object data-block editing (eg. changing position/rotation/size).
  * `Edit Mode` is dedicated to object shape editing (eg. creating/moving/linking vertices/edges/faces). In Blender the object shape is called the `Blender Mesh`.
+
+> If you studied at least the first part of the [beginner "donut" tutorial](https://www.blenderguru.com/) from Blender Guru, you know very well how to create new geometry, and then move, rotate, scale, extrude it in `Object Mode` and `Edit Mode`.
 
 ![](images/quickstart/bf_editor_3dviewport.png)
 

@@ -12,7 +12,8 @@ Before starting, here are some basic requirements.
 
 You should already have the [Blender application](https://www.blender.org/) installed on your computer,
 and the [BlenderFDS](https://github.com/firetools/blenderfds) addon enabled.
-If not, [this wiki page](Install) explains how to do that.
+
+> If not, the [Install](Install) wiki page explains how to do that.
 
 You should also have [FDS and Smokeview](https://pages.nist.gov/fds-smv/) installed on your computer.
 If not, follow [this documentation](https://pages.nist.gov/fds-smv/manuals.html).
@@ -104,8 +105,13 @@ that has a specific tab `FDS` for BlenderFDS related activities.
 In the following picture, you see:
  * the `FDS Case Utils` panel offering general tools for your FDS case. See the [Running FDS](running-fds) wiki page for the details. 
  * a panel of tools for the selected `Blender Object` linked namelist, in this case a `MESH` namelist;
- * the `Remesh` panel, that collects several tools used to fix malformed geometries and make them manifold (eg. the triangulated surfaces required by the `GEOM` namelist). See the [Remesh](remesh) wiki page for the details. 
- * the `Geolocation` panel, with tools that allow the precise geographic positiong of objects on the calculation domain, an useful feature when dealing with terrains in wildfire simulation cases or fire smoke pollution dispersion studies. See the [Geolocation](geolocation) wiki page for the details. 
+ * the `Remesh` panel, that collects several tools used to fix malformed geometries and make them manifold (eg. the triangulated surfaces required by the `GEOM` namelist).
+ 
+ > See the [Remesh](remesh) wiki page for the details.
+
+ * the `Geolocation` panel, with tools that allow the precise geographic positiong of objects on the calculation domain, an useful feature when dealing with terrains in wildfire simulation cases or fire smoke pollution dispersion studies.
+ 
+ > See the [Geolocation](geolocation) wiki page for the details. 
 
 ![](images/quickstart/bf_editor_3dviewport_sidebar.png)
 
@@ -119,12 +125,12 @@ Each row in the `Outliner` shows a data-block, and what other data-blocks it con
 Data-blocks can be dragged and dropped to manage data relations.
 Objects can be moved to collections by dropping on the name or contents of a collection.
 
-See the [Blender datablocks](blender-datablocks) wiki page for the details.
+> See the [Blender datablocks](blender-datablocks) wiki page for the details.
 
 Collections are a way BlenderFDS uses to organize the FDS case.
 The exported namelists are first ordered by collection, then by `ID` parameter alphabetic order.
 
-See the [Organize cases](organize-cases) wiki page for the details. 
+> See the [Organize cases](organize-cases) wiki page for the details. 
 
 ![](images/quickstart/bf_editor_outliner.png)
 
@@ -164,8 +170,8 @@ The `Blender Object` tab hosts a panel used for specifing the linked FDS namelis
 (such as `OBST`, `VENT`, `GEOM`, `SLCF`, ...) and its parameters.
 A `Blender Object` should always refer to FDS namelist groups having
 any kind of geometric extension (such as `XB`, `XYZ`, `PB`, `VERTS`, `FACES`, ...).
-See [this wiki page](Geometries) for the details on
-how `Blender Object` geometries are exported to the FDS case.
+
+> See the [Geometries](Geometries) wiki page for the details on how `Blender Object` geometries are exported to the FDS case.
 
 At the top of the panel, you find two buttons: `Show FDS Geometry` and `Show FDS Code`.
 Clicking the first button creates a temporary geometry in the `3D Viewport` that shows
@@ -181,7 +187,8 @@ any parameter that is not directly managed by the interface can be entered
 in the generic `Other Parameters` widget at the very bottom of the panel.
 
 The following pictures shows the tab for a `Blender Object` linked to one or more `MESH` namelists.
-In particular, see the [Domain](domain) wiki page for further detail
+
+> In particular, see the [Domain](domain) wiki page for further detail
 on how to organize your FDS computational domain. 
 
 ![](images/quickstart/bf_panel_object.png)
@@ -292,7 +299,7 @@ An asynchronous command prompt is opened and FDS is run on your case.
 
 ![](images/quickstart/bf_editor_3dviewport_sidebar_fds.png)
 
-See [this](run-fds) wiki page for the details. 
+> See [this](run-fds) wiki page for the details. 
 
 ## Step 9: Go back to BlenderFDS and import an existing FDS case
 

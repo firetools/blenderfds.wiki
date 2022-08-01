@@ -16,16 +16,15 @@ and the [BlenderFDS](https://github.com/firetools/blenderfds) addon enabled.
 > If not, the [Install](Install) wiki page explains how to do that.
 
 You should also have [FDS and Smokeview](https://pages.nist.gov/fds-smv/) installed on your computer.
-If not, follow [this documentation](https://pages.nist.gov/fds-smv/manuals.html).
-In any case, you should already be capable of writing and running simple FDS cases,
-before using BlenderFDS to facilitate this task.
-BlenderFDS does not hide the FDS complexity from you!
+
+> If not, follow [this documentation](https://pages.nist.gov/fds-smv/manuals.html). In any case, you should already be capable of writing and running simple FDS cases, before using BlenderFDS to facilitate this task. BlenderFDS does not hide the FDS complexity from you!
 
 If you are completely new to Blender,
 I suggest you to study the [beginner "donut" tutorial](https://www.blenderguru.com/) from Blender Guru.
-And, when in doubt, a glimpse to the official Blender documentation is very useful as well:
-* [Blender manual](https://docs.blender.org/manual/en/latest/)
-* [Blender tutorials](https://www.blender.org/support/tutorials/)
+
+> And, when in doubt, a glimpse to the official Blender documentation is very useful as well:
+> * [Blender manual](https://docs.blender.org/manual/en/latest/)
+> * [Blender tutorials](https://www.blender.org/support/tutorials/)
 
 ## Overview of the procedure
 
@@ -103,7 +102,10 @@ On the right-hand side of the `3D Viewport` you see the `Sidebar`,
 that has a specific tab `FDS` for BlenderFDS related activities.
 
 In the following picture, you see:
- * the `FDS Case Utils` panel offering general tools for your FDS case. See the [Running FDS](running-fds) wiki page for the details. 
+ * the `FDS Case Utils` panel offering general tools for your FDS case.
+ 
+ > See the [Running FDS](running-fds) wiki page for the details. 
+
  * a panel of tools for the selected `Blender Object` linked namelist, in this case a `MESH` namelist;
  * the `Remesh` panel, that collects several tools used to fix malformed geometries and make them manifold (eg. the triangulated surfaces required by the `GEOM` namelist).
  

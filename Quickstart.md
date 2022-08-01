@@ -148,23 +148,26 @@ Let's explore each of them.
 
 #### Blender Scene tab
 
-The `Blender Scene` tab contains several panels.
+The `Blender Scene` tab contains several panels that configure your case,
+and setup some of the initial namelists: `HEAD`, `TIME`, `MISC`, `REAC`, ...
 
-The first is the `FDS Case Config` where you find the case general configuration.
+The first panel is the `FDS Case Config` where you find the case general configuration.
 For example, here you set the `Case Filename` and its exporting `Case Directory`.
 At the top of this panel, you find the button `Show FDS Code` used to display the FDS code
 that is going to be exported from the selected `Blender Scene`.
 The `Copy To` button next to the case filename copies the FDS properties from a scene to another.
 
-In the following panels you can edit the parameters of some FDS namelists
-that configure general aspects of your case, as `HEAD`, `TIME`, `MISC`, `REAC`, ...
-Each of these panel manages several of the most common parameters of the related namelist;
-any parameter that is not directly managed by the interface
-can be entered in the generic `Other Parameters` widget at the very bottom of each panel.
+![](images/quickstart/bf_panel_scene.png)
+
+The other panels offer the configuration of other FDS namelists.
+For example, the following picture shows the `TIME` panel and its managed parameters: `T_BEGIN` and `T_END`.
+Any parameter that is not directly managed by the interface
+can be just typed in the generic `Other Parameters` widget at the very bottom of each panel.
+Just add a new parameter with the `+` button and enter what you need, for example `WALL_INCREMENT=1`.
+
+![](images/quickstart/bf_panel_scene_TIME_other_params.png)
 
 At the bottom of the tab, the `Units` panel allows you to set your preferred length units: metric or imperial.
-
-![](images/quickstart/bf_panel_scene.png)
 
 #### Blender Object tab
 

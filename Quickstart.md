@@ -260,14 +260,16 @@ If you have a proper text editor installed on your computer,
 you can double click on the `Example_case.fds` file, and see what is inside.
 
 Here I am opening the `Example_case.fds` file with the GEdit text editor on a Linux computer.
-Notice the nice syntax-highlighting that is provided by [GEdit](https://wiki.gnome.org/Apps/Gedit)
-with the [FDS extension](https://github.com/firetools/gedit-fds).
+Notice the nice syntax-highlighting!
 
-On MS Windows you can install the free and open-source [Notepad++](https://notepad-plus-plus.org/)
-with its [FDS extension](https://github.com/firetools/notepad-plus-plus-fds).
-
-On macOS, you can install [Sublime Text](https://www.sublimetext.com/)
-and use [SublimeFDS](https://github.com/rmcdermo/SublimeFDS) for syntax highlighting.
+> On any **Linux** distribution, this is provided by [GEdit](https://wiki.gnome.org/Apps/Gedit)
+with this [FDS extension](https://github.com/firetools/gedit-fds).
+>
+> On **MS Windows**, I suggest you to install the free and open-source [Notepad++](https://notepad-plus-plus.org/) text editor.
+Here is its [FDS extension](https://github.com/firetools/notepad-plus-plus-fds) for syntax highlighting.
+>
+> On **MacOS**, you can install [Sublime Text](https://www.sublimetext.com/)
+and use this [FDS extension](https://github.com/rmcdermo/SublimeFDS).
 
 ![](images/quickstart/fds_gedit.png)
 
@@ -304,7 +306,7 @@ An asynchronous command prompt is opened and FDS is run on your case.
 
 ![](images/quickstart/bf_editor_3dviewport_sidebar_fds.png)
 
-> See [this](run-fds) wiki page for the details. 
+> See the [Run FDS](run-fds) wiki page for the details. 
 
 ## Step 9: Go back to BlenderFDS and import an existing FDS case
 

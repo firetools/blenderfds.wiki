@@ -212,9 +212,8 @@ This feature is used to append other non-geometrical or unmanaged namelists
 ![](images/quickstart/bf_editor_texteditor.png)
 
 The choice of the `Free Text` file to be attached to the FDS case
-and its position in the exported file is specified in the `Blender Scene` tab.
-
-![](images/quickstart/bf_panel_scene_freetext.png)
+and its position in the exported file is specified in the `FDS Case Config` panel
+of the `Blender Scene` tab.
 
 ## Step 4: Save the example case
 

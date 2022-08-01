@@ -1,7 +1,10 @@
+> :information_source: Updated to BlenderFDS 6.0.x
+
 This wiki page describes how to set up your BlenderFDS installation.
 
  * [Requirements](#requirements)
  * [Install a *stable* version](#install-a-stable-version)
+ * [Upgrade a *stable* version](#upgrade-a-stable-version)
  * [Install a *development* version](#install-a-development-version)
 
 ## Requirements
@@ -13,7 +16,7 @@ Take a look at the [software requirements](Software-requirements) page for requi
 
 ## Install a *stable* version
 
-Being so specific in scope, the BlenderFDS addon is not distributed with Blender.
+Being so specific in scope, the BlenderFDS addon is not distributed as an official Blender addon.
 To begin using this plugin, you need to download, install, and enable the latest released version as follows.
 
 ### Step 1: Download the plugin
@@ -28,7 +31,6 @@ The release zipped file is downloaded to your computer.
 ### Step 2: Install and enable the addon
 
 To install the just downloaded release:
-
  * launch Blender;
  * open the `Preferences` panel by clicking on the `Edit > Preferences` menu;
  * select the `Add-ons` section in the `Preferences` panel;
@@ -46,11 +48,28 @@ In this case, please file an issue on the [issue tracker](https://github.com/fir
 
 By clicking on the arrow at the left of the addon in the `Preferences > Add-ons` panel, you can see the relevant information and links. In the same section, you find the BlenderFDS [preferences]().
 
-Click on the `Load Default BlenderFDS Settings` button to complete the setup.
+Click on the `Load Default BlenderFDS Settings` button to complete the setup. The default BlenderFDS startup file is loaded, and the external commands for your platform updated. 
 
 ![](images/install/pref_addon_postinstall.png)
 
-## Install a *development* version
+## Upgrade a *stable* version
+
+If you have a working internet connection, you can rapidly upgrade the BlenderFDS addon like this:
+ * launch Blender;
+ * open the `Preferences` panel by clicking on the `Edit > Preferences` menu;
+ * select the `Add-ons` section in the `Preferences` panel and search for the `BlenderFDS` addon;
+ * click on the `Upgrade Addon` button, then refresh the choices, and select the new version that you wish to install.
+
+The upgraded BlenderFDS version becomes available after Blender restart.
+
+If you do not have a working internet connection, or if something goes wrong, you can always click on the `Remove` button in the same panel to delete the addon from your computer. Then you can [reinstall](#install-a-stable-version) from scratch a new version.
+
+![](images/install/pref_addon_upgrade.png)
+
+If the upgraded addon does not activate, check the console window for any errors that may have occurred.
+In this case, please file an issue on the [issue tracker](https://github.com/firetools/blenderfds/issues).
+
+## Install and upgrade a *development* version
 
 If you want to stay on the edge of development to test brand new features, instead of installing a stable version, you can clone the `firetools/blenderfds` repository to your local Blender addons folder. Beware that you need to be Git savvy to install a *live* development version.
 
@@ -97,3 +116,11 @@ By clicking on the arrow at the left of the addon in the `Preferences > Add-ons`
 Click on the `Load Default BlenderFDS Settings` button to complete the setup.
 
 ![](images/install/pref_addon_postinstall.png)
+
+### Step 4: Upgrade to the latest
+
+As your addon is now hosted on a git repository, keep your repo synchronized to the development version by typing:
+```
+$ cd ~/Library/ApplicationSupport/Blender/3.2/scripts/addons/blenderfds/
+$ git pull
+```

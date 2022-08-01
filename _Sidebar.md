@@ -1,23 +1,21 @@
 ## Contents
 
 * [Quickstart](Quickstart) :fire:
-
-* [Release notes](Release-notes)
-
-* [Install](Install)
-
-* [Requirements](Software-requirements)
-
 * [FAQ](FAQ)
-
-* [Geometries](Geometries)
-
-* [Boundary conditions](Boundary-conditions)
-
-* [Organize your cases](Organize-cases)
-
 * [Resources](Resources)
 
+* Setup
+ * [Release notes](Release-notes)
+ * [Requirements](Software-requirements)
+ * [Install/Upgrade](Install)
+ * [Run FDS](Run-fds)
+
+* Details
+ * [Geometries](Geometries)
+ * [Boundary conditions](Boundary-conditions)
+ * [Organize your cases](Organize-cases)
+ * [Blender datablocks](Blender-datablocks)
+ * [Geolocation](Geolocation)
 
 <!--
 Scripting

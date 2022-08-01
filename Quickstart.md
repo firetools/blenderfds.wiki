@@ -14,7 +14,7 @@ You should already have the [Blender application](https://www.blender.org/) inst
 and the [BlenderFDS](https://github.com/firetools/blenderfds) addon enabled.
 If not, [this wiki page](Install) explains how to do that.
 
-Youu should also have [FDS and Smokeview](https://pages.nist.gov/fds-smv/) installed on your computer.
+You should also have [FDS and Smokeview](https://pages.nist.gov/fds-smv/) installed on your computer.
 If not, follow [this documentation](https://pages.nist.gov/fds-smv/manuals.html).
 In any case, you should already be capable of writing and running simple FDS cases,
 before using BlenderFDS to facilitate this task.
@@ -22,7 +22,7 @@ BlenderFDS does not hide the FDS complexity from you!
 
 If you are completely new to Blender,
 I suggest you to study the [beginner "donut" tutorial](https://www.blenderguru.com/) from Blender Guru.
-And, when in doubt, a glimpse to the official Blender documentation is very useful:
+And, when in doubt, a glimpse to the official Blender documentation is very useful as well:
 * [Blender manual](https://docs.blender.org/manual/en/latest/)
 * [Blender tutorials](https://www.blender.org/support/tutorials/)
 
@@ -101,11 +101,10 @@ used for editing different kinds of data. In BlenderFDS we are going to use just
 
 On the right-hand side of the `3D Viewport` you see the `Sidebar`,
 that has a specific tab `FDS` for BlenderFDS related activities.
-The sidebar panels change depending on the selected object namelist.
 
 In the following picture, you see:
  * the `FDS Case Utils` panel offering general tools for your FDS case. See the [Running FDS](running-fds) wiki page for further detail on how to run your FDS case. 
- * a panel of tools for the selected Object namelist, in this case a `MESH` namelist;
+ * a panel of tools for the selected `Blender Object` linked namelist, in this case a `MESH` namelist;
  * the `Remesh` panel, that collects several tools used to fix malformed geometries and make them manifold (eg. the triangulated surfaces required by the `GEOM` namelist);
  * the `Geolocation` panel, with tools that allow the precise geographic positiong of objects on the calculation domain, an useful feature when dealing with terrains in wildfire simulation cases or fire smoke pollution dispersion studies.  See the [Geolocation](geolocation) wiki page for further detail on how to run your FDS case. 
 
@@ -146,18 +145,16 @@ Let's explore each of them.
 The `Blender Scene` tab contains several panels.
 
 The first is the `FDS Case Config` where you find the case general configuration.
-For example, here you set the case filename and its exporting directory.
+For example, here you set the `Case Filename` and its exporting `Case Directory`.
+At the top of this panel, you find the button `Show FDS Code` used to display the FDS code
+that is going to be exported from the selected `Blender Scene`.
+The `Copy To` button next to the case filename is used to copy the FDS properties from a scene to another.
 
-In other panels you can edit the parameters of some FDS namelists
+In the following panels you can edit the parameters of some FDS namelists
 that configure general aspects of your case, as `HEAD`, `TIME`, `MISC`, `REAC`, ...
-
 Each of these panel manages several of the most common parameters of the related namelist;
 any parameter that is not directly managed by the interface
 can be entered in the generic `Other Parameters` widget at the very bottom of each panel.
-
-At the top of the tab, you find the button `Show FDS Code` used to display the FDS code
-that is going to be exported from the selected `Blender Scene`.
-The `Copy To` button next to the case filename is used to copy the FDS properties from a scene to another.
 
 At the bottom of the tab, the `Units` panel allows you to set your preferred length units: metric or imperial.
 
@@ -165,19 +162,17 @@ At the bottom of the tab, the `Units` panel allows you to set your preferred len
 
 #### Blender Object tab
 
-The `Blender Object` tab is used for adding the parameters
-of FDS namelist groups having any kind of geometric effect, such as `OBST`, `VENT`, `GEOM`, `SLCF`, ...
-
-All these namelists have parameters that set their geometric extension in the FDS case,
-such as `XB`, `XYZ`, `PB`, `VERTS`, `FACES`, ...
-
+The `Blender Object` tab hosts a panel used for specifing the linked FDS namelist
+(such as `OBST`, `VENT`, `GEOM`, `SLCF`, ...) and its parameters.
+A `Blender Object` should always refer to FDS namelist groups having
+any kind of geometric extension (such as `XB`, `XYZ`, `PB`, `VERTS`, `FACES`, ...).
 See [this wiki page](Geometries) for further details on
-how Blender Object geometries are exported to the FDS case.
+how `Blender Object` geometries are exported to the FDS case.
 
-At the top of the tab, you find two buttons: `Show FDS Geometry` and `Show FDS Code`.
-Clicking on the first button creates a temporary object in the `3D Viewport` that shows
-how the Object is going to be exported to the FDS case,
-according to the choosen geometry (eg. `XB`, `XYZ`, `PB`, ...).
+At the top of the panel, you find two buttons: `Show FDS Geometry` and `Show FDS Code`.
+Clicking the first button creates a temporary geometry in the `3D Viewport` that shows
+how the `Blender Object` is going to be exported to a namelist geometry in the FDS case,
+according to the choosen geometry type (eg. `XB`, `XYZ`, `PB`, ...).
 Clicking the second button displays its exported FDS code.
 
 Next to the namelist selection, a `Copy To` button is used
@@ -187,18 +182,17 @@ The panel changes depending on the linked FDS namelist, and manages several of i
 any parameter that is not directly managed by the interface can be entered
 in the generic `Other Parameters` widget at the very bottom of the panel.
 
-The following pictures shows the tab for a Blender Object exported as one or more `MESH` namelists.
+The following pictures shows the tab for a `Blender Object` linked to one or more `MESH` namelists.
 
 ![](images/quickstart/bf_panel_object.png)
 
 #### Blender Material tab
 
 The `Blender Material` tab is used for editing the FDS boundary conditions
-in the `SURF` namelist, related to the currently selected Blender Object.
+in the `SURF` namelist, related to the currently selected `Blender Object`.
 
 At the top of the tab, you find the `Show FDS Code` button; when clicked,
 it displays the exported FDS code.
-
 Next to the namelist selection, a `Copy To` button is used
 to copy the parameters values from the currently active material to another.
 
@@ -210,8 +204,10 @@ in the generic `Other Parameters` widget at the very bottom of the panel.
 
 ### The Text Editor
 
-The `Text Editor` is used to create a text file, that BlenderFDS can directly attach to the exported FDS case.
-This feature is used to append other non-geometrical or unmanaged namelists (eg. `MATL`, `BNDF`, ...) to the FDS case.
+The `Text Editor` is used to type in a text file containing namelists and comments,
+that BlenderFDS directly attaches to the exported FDS case.
+This feature is used to append other non-geometrical or unmanaged namelists
+(eg. `MATL`, `BNDF`, ...) to the FDS case.
 
 ![](images/quickstart/bf_editor_texteditor.png)
 

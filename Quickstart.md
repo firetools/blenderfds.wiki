@@ -40,8 +40,7 @@ So, let's start!
 ## Step 1: Open Blender
 
 Open the Blender application.
-If the installation of the BlenderFDS addon and the following configuration
-went smoothly here is what you will see.
+After [installing and configuring](Install) the BlenderFDS addon this is what you should expect.
 
 ![](images/quickstart/bf_initial.png)
 
@@ -103,10 +102,10 @@ On the right-hand side of the `3D Viewport` you see the `Sidebar`,
 that has a specific tab `FDS` for BlenderFDS related activities.
 
 In the following picture, you see:
- * the `FDS Case Utils` panel offering general tools for your FDS case. See the [Running FDS](running-fds) wiki page for further detail on how to run your FDS case. 
+ * the `FDS Case Utils` panel offering general tools for your FDS case. See the [Running FDS](running-fds) wiki page for the details. 
  * a panel of tools for the selected `Blender Object` linked namelist, in this case a `MESH` namelist;
- * the `Remesh` panel, that collects several tools used to fix malformed geometries and make them manifold (eg. the triangulated surfaces required by the `GEOM` namelist);
- * the `Geolocation` panel, with tools that allow the precise geographic positiong of objects on the calculation domain, an useful feature when dealing with terrains in wildfire simulation cases or fire smoke pollution dispersion studies.  See the [Geolocation](geolocation) wiki page for further detail on how to run your FDS case. 
+ * the `Remesh` panel, that collects several tools used to fix malformed geometries and make them manifold (eg. the triangulated surfaces required by the `GEOM` namelist). See the [Remesh](remesh) wiki page for the details. 
+ * the `Geolocation` panel, with tools that allow the precise geographic positiong of objects on the calculation domain, an useful feature when dealing with terrains in wildfire simulation cases or fire smoke pollution dispersion studies. See the [Geolocation](geolocation) wiki page for the details. 
 
 ![](images/quickstart/bf_editor_3dviewport_sidebar.png)
 
@@ -120,13 +119,12 @@ Each row in the `Outliner` shows a data-block, and what other data-blocks it con
 Data-blocks can be dragged and dropped to manage data relations.
 Objects can be moved to collections by dropping on the name or contents of a collection.
 
-See the [Blender datablocks](blender-datablocks) wiki page for further detail
-on Blender datablocks and their properties. 
+See the [Blender datablocks](blender-datablocks) wiki page for the details.
 
 Collections are a way BlenderFDS uses to organize the FDS case.
 The exported namelists are first ordered by collection, then by `ID` parameter alphabetic order.
 
-See the [Organize cases](organize-cases) wiki page for further detail on how to organize your FDS case. 
+See the [Organize cases](organize-cases) wiki page for the details. 
 
 ![](images/quickstart/bf_editor_outliner.png)
 
@@ -148,7 +146,7 @@ The first is the `FDS Case Config` where you find the case general configuration
 For example, here you set the `Case Filename` and its exporting `Case Directory`.
 At the top of this panel, you find the button `Show FDS Code` used to display the FDS code
 that is going to be exported from the selected `Blender Scene`.
-The `Copy To` button next to the case filename is used to copy the FDS properties from a scene to another.
+The `Copy To` button next to the case filename copies the FDS properties from a scene to another.
 
 In the following panels you can edit the parameters of some FDS namelists
 that configure general aspects of your case, as `HEAD`, `TIME`, `MISC`, `REAC`, ...
@@ -166,7 +164,7 @@ The `Blender Object` tab hosts a panel used for specifing the linked FDS namelis
 (such as `OBST`, `VENT`, `GEOM`, `SLCF`, ...) and its parameters.
 A `Blender Object` should always refer to FDS namelist groups having
 any kind of geometric extension (such as `XB`, `XYZ`, `PB`, `VERTS`, `FACES`, ...).
-See [this wiki page](Geometries) for further details on
+See [this wiki page](Geometries) for the details on
 how `Blender Object` geometries are exported to the FDS case.
 
 At the top of the panel, you find two buttons: `Show FDS Geometry` and `Show FDS Code`.
@@ -175,14 +173,16 @@ how the `Blender Object` is going to be exported to a namelist geometry in the F
 according to the choosen geometry type (eg. `XB`, `XYZ`, `PB`, ...).
 Clicking the second button displays its exported FDS code.
 
-Next to the namelist selection, a `Copy To` button is used
-to copy the parameters values from the currently active object to other selected objects.
+Next to the `Namelist` dropdown list, a `Copy To` button allows you
+to copy the parameters values from the currently active `Blender Object` to other selected objects.
 
 The panel changes depending on the linked FDS namelist, and manages several of its most common parameters;
 any parameter that is not directly managed by the interface can be entered
 in the generic `Other Parameters` widget at the very bottom of the panel.
 
 The following pictures shows the tab for a `Blender Object` linked to one or more `MESH` namelists.
+In particular, see the [Domain](domain) wiki page for further detail
+on how to organize your FDS computational domain. 
 
 ![](images/quickstart/bf_panel_object.png)
 
@@ -207,7 +207,8 @@ in the generic `Other Parameters` widget at the very bottom of the panel.
 The `Text Editor` is used to type in a text file containing namelists and comments,
 that BlenderFDS directly attaches to the exported FDS case.
 This feature is used to append other non-geometrical or unmanaged namelists
-(eg. `MATL`, `BNDF`, ...) to the FDS case.
+(eg. `MATL`, `BNDF`, ...) to the FDS case, that do not fit
+in `Blender Scene`, `Object`, or `Material` instances.
 
 ![](images/quickstart/bf_editor_texteditor.png)
 
@@ -291,7 +292,7 @@ An asynchronous command prompt is opened and FDS is run on your case.
 
 ![](images/quickstart/bf_editor_3dviewport_sidebar_fds.png)
 
-See [this](run-fds) wiki page for further detail on how to run your FDS case from within BlenderFDS. 
+See [this](run-fds) wiki page for the details. 
 
 ## Step 9: Go back to BlenderFDS and import an existing FDS case
 

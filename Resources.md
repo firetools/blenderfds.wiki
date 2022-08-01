@@ -1,4 +1,4 @@
-This wiki page additional resources.
+This wiki page lists additional resources.
 
 * [FDS/Smokeview](#fds)
 * [Fire engineering tools](#fire-engineering-tools)
@@ -18,4 +18,4 @@ This wiki page additional resources.
 
 ## Learn Blender
 
-* [Blender 3.0 Beginner Donut Tutorial](https://www.youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD), [Blender Guru](https://www.blenderguru.com/)
+* [Blender 3.0 Beginner donut tutorial](https://www.youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD), [Blender Guru](https://www.blenderguru.com/)

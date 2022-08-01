@@ -9,13 +9,13 @@
 * [Release notes](Release-notes)
 * [Requirements](Software-requirements)
 * [Install/Upgrade](Install)
-* [Run FDS](Run-fds)
 
 ### Details
 
 * [Geometries](Geometries)
 * [Boundary conditions](Boundary-conditions)
 * [Organize your cases](Organize-cases)
+* [Run FDS](Run-fds)
 * [Blender datablocks](Blender-datablocks)
 * [Geolocation](Geolocation)
 

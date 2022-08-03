@@ -43,16 +43,47 @@ Look at the command prompt window for all information on the ongoing FDS process
 
 Next to the `Run FDS` button in the `FDS` sidebar tab, there is a small hourglass button.
 If you click on that BlenderFDS estimates the required time to completion for the ongoing calculation.
+
 The estimation is based on the most recent time steps and how long it took to calculate them
 on your hardware under current workloads.
-So, better to wait until the simulated velocity field stabilises (eg. due to fire growth, ventilation)
-to obtain a reasonable estimate.
+So, better wait until the simulated velocity field stabilises (eg. due to fire growth, ventilation)
+to obtain a reasonable estimate of the required time to completion for the ongoing calculation.
 
 ## Visualize the results with Smokeview
 
 Click on the `Open Smokeview` button in the `FDS` sidebar tab to run the Smokeview visualizer
-installed on your computer on the current case.
+installed on your computer on the current case. An external command prompt is opened,
+and Smokeview shows the results from your case.
+
+The new external command prompt is an asyncronous process, detached from Blender:
+you can close the BlenderFDS application and Smokeview will keep running.
 
 ## Configure the external commands
 
-Work in progress (FIXME)
+When you install BlenderFDS the commands used to run the external FDS, Smokeview, and console
+are configured according to your platform (eg. Linux, MacOSX, or Windows).
+These commands have been tested and seem to work well in typical conditions,
+when you run FDS and Smokeview locally from your computer.
+
+But if, for example, you want to run FDS on a remote server, you can customize
+the commands to your desire, even pointing to any external script.
+
+Open the general BlenderFDS settings in the preferences panels, as explained in the [Quickstart](quickstart#step-2-explore-the-blenderfds-preferences) paragraph. At the bottom of the preferences panel you can set your customized external commands.
+
+![](images/quickstart/bf_preferences_addons.png)
+
+If you hover the mouse, over the commands an help baloon shows
+how the `{...}` placeholders are replaced with paths and values from your case. 
+
+BlenderFDS runs the `Terminal` command to open up an asyncronous console window
+and execute the other commands `{c}`.
+In that console, the `FDS` and `Smokeview` commands are executed on your case `{f}`,
+and set the right working path `{p}`, the numbers of processes `{n}`, the number of threads `{t}`.
+
+## In MacOSX the console window remains open after FDS and Smokeview terminate...
+
+In MacOSX, the user should also modify a (much debated in the forums ;-) default of
+the `Terminal App` setting to have the console window self-close
+after FDS or Smokeview succesful execution. So, open your Terminal App and set the following preference:
+`Preferences > Profiles > (pick whichever is yours) > Shell > When the shell exits`.
+Change its default value to `Close if the shell exits cleanly`.

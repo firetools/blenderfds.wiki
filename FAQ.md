@@ -1,3 +1,5 @@
+> :information_source: Updated to BlenderFDS 6.0.x
+
 This wiki page contains the frequently asked questions.
 
 ## Can BlenderFDS import CAD files?

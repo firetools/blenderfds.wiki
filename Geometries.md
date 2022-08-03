@@ -1,3 +1,5 @@
+> :information_source: Updated to BlenderFDS 5.1.x
+
 This wiki page explains how the geometries referenced by a `Blender Object` are exported to FDS *geometric* namelists.
 
  * [The Blender Object and its shape](#the-blender-object-and-its-shape)

@@ -1,3 +1,5 @@
+> :information_source: Updated to BlenderFDS 6.0.x
+
 The *BlenderFDS* addon extends the [Blender application](https://www.blender.org/) and produces input files for the [NIST Fire Dynamics Simulator (FDS)](https://pages.nist.gov/fds-smv/) tool.
 
 ## Requirements of the latest released *stable* version

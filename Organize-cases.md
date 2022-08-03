@@ -1,3 +1,5 @@
+> :information_source: Updated to BlenderFDS 5.1.x
+
 This wiki page explains how to organize the namelists of your FDS case
 
  * [Overall order of the exported FDS namelist groups](#overall-order-of-the-exported-FDS-namelist-groups)
@@ -18,9 +20,10 @@ The order of namelists in the exported FDS case file is the following:
 | 3 | Boundary conditions | `SURF` | `Blender Material` | See [link](Quickstart#blender-material-tab) |
 | 4 | Geometric entities  | `OBST`, `VENT`, `GEOM`, `SLCF`, `DEVC`, ... | `Blender Object` | See [link](Quickstart#blender-object-tab) |
 
-Boundary conditions are sorted in alphabetic order by name, corresponding to their FDS `ID` parameter.
+Boundary conditions are sorted in alphabetic order by their FDS `ID` identificators.
 
-The geometric entities are grouped by `Blender Collection` and sorted in alphabetic order by name, corresponding to their FDS `ID` parameter.
+The geometric entities are grouped by `Blender Collection`
+and also sorted in alphabetic order by their FDS `ID` identificators.
 
 ## Order your geometric namelists with collections
 
@@ -37,7 +40,6 @@ All you need to do to create a new collection is to right-click in Blender `Outl
 You can reorder the collections by dragging and dropping their names in the `Outliner` panel at the desired position.
 
 For example, if you want to have all your `MESH` lines, and relative `VENT` boundary conditions, first in the FDS case file:
-
  * create a collection suitably named (e.g., `Domain`),
  * put all your `MESH` and related `VENT` entities into the collection,
  * drop the created collection to the first position in the `Outliner` panel,
@@ -63,38 +65,48 @@ This example is exported with the `Domain` collection first, then the rest:
 &SLCF ID='Temp slice' QUANTITY='TEMPERATURE' PBX=... /
 ```
 
-You can even disable an entire collection from being exported to the FDS case by clicking on the `Disable in Renders` button.
+You can even disable an entire collection from being exported to the FDS case
+by clicking on the `Disable in Renders` button.
 
 ![](images/organize-cases/disable-collection.png)
 
-See [this page](https://docs.blender.org/manual/en/latest/scene_layout/collections/collections.html) of the Blender Manual for a reference on collections. 
+See the [Collections](https://docs.blender.org/manual/en/latest/scene_layout/collections/collections.html) page
+of the Blender Manual for a reference on `Blender Collections`.
 
 ## Parenting geometric entities
 
-When modeling a compound object, such a table and its chairs, you may choose to model the different parts as separate objects. However, all of the parts may be related to each other. In these cases, you want to designate one object (e.g., the table) as the parent of all the children (e.g., the chairs). Movement, rotation or scaling of the parent also affects the children.
+When modeling a compound object, such a table and its chairs,
+you may choose to model the different parts as separate objects.
+However, all of the parts may be related to each other.
+In these cases, you want to designate one object (e.g., the table)
+as the parent of all the children (e.g., the chairs).
+Movement, rotation or scaling of the parent also affects the children.
 
 Unlike collections, parenting objects groups them together with a *transformation relationship*.
 
-Here is the example of the table and its chairs objects, grouped in a `Table collection` before parenting:
+Here is the example of the table and its chairs objects,
+grouped in a `Table collection` before parenting:
 
 ![](images/organize-cases/tandc_before_parent.png)
 
-To parent the chairs to the table, drag and drop each chair over the table name in the `Outliner` panel while pressing the `Shift` key.
+To parent the chairs to the table, drag and drop each chair
+over the table name in the `Outliner` panel while pressing the `Shift` key.
 After parenting, if you rotate the table, the chairs are rotated accordingly:
 
 ![](images/organize-cases/tandc_after_parent.png)
 
-See [this page](https://docs.blender.org/manual/en/2.93/scene_layout/object/editing/parent.html) the Blender Manual for a reference on parenting geometric entities.
+See the [Parenting](https://docs.blender.org/manual/en/2.93/scene_layout/object/editing/parent.html) page
+of the Blender Manual for a reference on parenting geometric entities.
 
 ## Set FDS case variations with view layers
 
-TODO
+FIXME
 
 ## Set many related FDS cases with scenes
 
-TODO
+FIXME
 
 ## Share entities between projects with linked libraries
 
-TODO
+FIXME
 

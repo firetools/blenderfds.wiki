@@ -309,8 +309,8 @@ Select `File > Import > NIST FDS Case` in the main menu, and import any of your 
 Your case is imported into a new `Blender Scene`,
 because each `Scene` of a `.blend` file represents a different FDS case.
 
-> Each case assets (eg. `Blender Object` and `Material` instances) can be shared
-> with your other cases, therefore avoiding repetition.
+> The assets you create (eg. `Blender Object` and `Material` instances) can be shared
+> between all your cases, therefore avoiding repetition and errors.
 
 > A single `.blend` file can act as a container of all the variations
 > of your many FDS cases related to the same project.

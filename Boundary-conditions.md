@@ -62,12 +62,12 @@ BlenderFDS can export/import the index pointing to the right `SURF` namelist for
 
 In the case of `GEOMs`, you can add as many boundary conditions as you like to the object
 by adding `Blender Material` data-blocks to its `Material slots`,
-and the assign those boundary conditions to each of the faces of the object shape.
+and then assign those boundary conditions to each of the faces of the object shape.
 
 ![](p/props-ma-slots.png)
 
-The following screencast shows how to assign the boundary conditions
-from the `Material slots` to the faces of the `Object` shape. 
+The following screencast shows how to add a new `Material` to the `Material slot`
+and then assign that boundary condition to a few faces of the `Object` shape. 
 
 ![](p/screencast-assign_material_to_GEOM.gif)
 

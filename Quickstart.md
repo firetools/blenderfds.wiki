@@ -320,8 +320,8 @@ that is included in the official FDS package, inside the `FDS/FDS6/Examples/Visu
 
 ![](p/file-import-thouse5.png)
 
-If you want to quickly navigate between your cases use the `Blender Scene` pop-down
-that you find on the right-hand side of the main menu bar, as shown in the following picture.
+If you want to quickly navigate between your cases, use the `Blender Scene` pop-down
+that you find on the right-hand side of the main menu bar.
 
 ![](p/file-import-thouse5-switch-scene.png)
 

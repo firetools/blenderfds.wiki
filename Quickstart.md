@@ -139,7 +139,7 @@ whether exporting the related FDS namelist.
 
 ## Step 3c: The Properties editor and its tabs
 
-The `Properties` editor shows and allows editing of the many active data properties.
+The `Properties` editor shows and allows editing of the many *active* data properties.
 This editor has several categories, which can be chosen via tabs, the icons column to its left.
 Each tab regroups properties and settings of a specific data type,
 such as `Blender Scene`, `Object`, and `Material`.
@@ -150,8 +150,8 @@ Let's explore each of them.
 
 ### The Scene tab
 
-The `Scene` tab contains several panels that configure your case,
-and setup some of the general FDS namelists.
+The `Scene` tab contains several panels that configure your *active* case,
+and setup some of its general FDS namelists.
 
 | Panel | Description |
 | :--- | :--- |
@@ -169,7 +169,7 @@ At the bottom of the tab, the `Units` panel allows you to set your preferred len
 ### The Object tab
 
 The `Object` tab panels can link any managed *geometric* FDS namelist,
-such as `OBST`, `VENT`, `GEOM`, `SLCF`, ..., to the active `Blender Object`.
+such as `OBST`, `VENT`, `GEOM`, `SLCF`, ..., to the *active* `Blender Object`.
 These namelists are called *geometric*, because they express their effect on a *geometric entity*,
 such as a volume, face, point, or plane, by means of an FDS *geometric parameter*,
 for example: `XB`, `XYZ`, `PB`, `VERTS`, `FACES`.
@@ -189,13 +189,13 @@ Clicking the second button displays its exported FDS code.
 
 ### The Material tab
 
-The `Material` tab can link one or more FDS `SURF` boundary conditions to the active `Blender Object`.
+The `Material` tab can link one or more FDS `SURF` boundary conditions to the *active* `Blender Object`.
 
 At the top of the `SURF` panel, you find the `Show FDS Code` button. When clicked,
 it displays the exported FDS code.
 
-The panel manages several common `SURF` parameters. Any parameter
-that is not directly managed by the interface can be entered
+The panel manages several common `SURF` parameters linked to the *active* `Material`.
+Any parameter that is not directly managed by the interface can be entered
 in the generic `Other Parameters` widget at the very bottom of the panel,
 as in the picture for `HRRPUA=500.000` and `TAU_Q=1.0`.
 

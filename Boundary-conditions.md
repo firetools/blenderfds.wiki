@@ -15,25 +15,25 @@ The shape of each object can be decorated by one or more materials.
 At the very top of the `Material` tab of the `Properties` panel, you find the material slots,
 the list of all the materials that are referenced by the object
 and can be used to set the appearance of the shape faces.
-When looking at the list of material slots, the currently selected slot sets the *active* material.
+When looking at the list of the material slots, the currently selected slot sets the *active* material.
 
 As with all Blender data-blocks, even `Blender Material` data-blocks can be shared
 between objects and `.blend` files.
 
 BlenderFDS uses those same materials to define the boundary conditions,
 both exporting/importing the related `SURF` namelists,
-and appling them to certain objects with the `SURF_ID` parameter.
+and appling them to certain namelists with the `SURF_ID` parameter.
 
 ## Setting the boundary condition of `OBST` and `VENT` namelists
 
 In BlenderFDS, the *active* material of the object with `OBST` and `VENT` namelists
 is exported as its `SURF_ID` boundary condition.
 
-![](images/boundary-conditions/VENT_properties_SURF_ID.png)
+![](p/props-ob-vent-surf_id.png)
 
 The `Material` tab of the `Properties` panel contains the parameters of the linked `SURF` namelists.
 
-![](images/boundary-conditions/SURF_properties.png)
+![](p/props-ma.png)
 
 By default, the `SURF` namelist gets exported only when called by any of the exported objects.
 
@@ -61,12 +61,15 @@ See the [FDS User's Guide](https://pages.nist.gov/fds-smv/manuals.html) for furt
 BlenderFDS can export/import the index pointing to the right `SURF` namelist for each face.
 
 In the case of `GEOMs`, you can add as many boundary conditions as you like to the object
-by adding `Blender Material` data-blocks to its materials slots,
-and assign those boundary conditions to each of the faces of the object shape.
+by adding `Blender Material` data-blocks to its `Material slots`,
+and the assign those boundary conditions to each of the faces of the object shape.
 
-The following screencast shows how to assign different boundary conditions to the faces of the object shape. 
+![](p/props-ma-slots.png)
 
-![](images/boundary-conditions/GEOM_assign_material.gif)
+The following screencast shows how to assign the boundary conditions
+from the `Material slots` to the faces of the `Object` shape. 
+
+![](p/screencast-assign_material_to_GEOM.gif)
 
 Here is an example of the exported FDS namelists:
 
@@ -77,9 +80,14 @@ Here is an example of the exported FDS namelists:
 
 ## My `SURF` namelist disappeared!
 
-When saving, Blender removes unused datablocks. So if the `Blender Material` that exports a certain `SURF` namelist is not referenced by any `Blender Object` it is automatically purged. You can prevent its removal by setting the `Fake User` shield in the `Material Property` tab. See the following [page](https://docs.blender.org/manual/en/3.2/render/materials/assignment.html?highlight=material%20fake%20user#deleting-a-material) of the Blender docs for details.
+When saving, Blender removes unused datablocks.
+So if the `Blender Material` that exports a certain `SURF` namelist is not referenced
+by any `Blender Object` it is automatically purged.
+You can prevent its removal by setting the `Fake User` shield in the `Material Property` tab.
 
-![](images/boundary-conditions/material_fake_user.png)
+![](p/props-ma-surf-fake_user.png)
+
+> See the following [page](https://docs.blender.org/manual/en/3.2/render/materials/assignment.html?highlight=material%20fake%20user#deleting-a-material) of the Blender docs for further details.
 
 <!--
 ## Copying FDS parameters to a new boundary condition

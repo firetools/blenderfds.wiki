@@ -137,7 +137,7 @@ whether exporting the related FDS namelist.
 
 > See the [Organize cases](organize-cases) wiki page for the details. 
 
-## Step 3c: The Properties editor
+## Step 3c: The Properties editor and its tabs
 
 The `Properties` editor shows and allows editing of the many active data properties.
 This editor has several categories, which can be chosen via tabs, the icons column to its left.
@@ -151,18 +151,20 @@ Let's explore each of them.
 ### Scene tab
 
 The `Scene` tab contains several panels that configure your case,
-and setup some of the general FDS namelists. The next table describes some of them.
+and setup some of the general FDS namelists.
 
-| Panel | Description | |
-| :--- | :--- | :--- |
-| `FDS Case Config` | ![](p/props-sc-config.png) | This panel is used for the general configuration of your FDS case. Here you set the `Case Filename` and its exporting `Case Directory`. At the top of this panel, you find the button `Show FDS Code` used to display the FDS code that is going to be exported from the selected `Scene`. | 
-| `FDS HEAD` | ![](p/props-sc-head.png) | The `FDS HEAD` panel configures the `HEAD` namelist parameters: `CHID` and `TITLE`. Sometimes you want to export a partial FDS case and do not need the `HEAD` namelist. In this case use the toggle preceding the panel header to decide whether exporting that namelist. | 
-| `FDS TIME` | ![](p/props-sc-time.png) | The `FDS TIME` panel configures the `TIME` namelist managed parameters: `T_BEGIN` and `T_END`. Any parameter that is not directly managed by the interface can be just typed in the generic `Other Parameters` widget at the very bottom of each panel. Just add a new parameter with the `+` button and enter what you need, for example `WALL_INCREMENT=1`. |
+| Panel | Description |
+| :--- | :--- |
+| `FDS Case Config` | This panel is used for the general configuration of your FDS case. Here you set the `Case Filename` and its exporting `Case Directory`. At the top of this panel, you find the button `Show FDS Code` used to display the FDS code that is going to be exported from the selected `Scene`. | 
+| `FDS HEAD` | The `FDS HEAD` panel configures the `HEAD` namelist parameters: `CHID` and `TITLE`. Sometimes you want to export a partial FDS case and do not need the `HEAD` namelist. In this case use the toggle preceding the panel header to decide whether exporting that namelist. | 
+| `FDS TIME` | The `FDS TIME` panel configures the `TIME` namelist managed parameters: `T_BEGIN` and `T_END`. Any parameter that is not directly managed by the interface can be just typed in the generic `Other Parameters` widget at the very bottom of each panel. Just add a new parameter with the `+` button and enter what you need, for example `WALL_INCREMENT=1`. |
 
 The other panels work the same way and are used to setup the other general namelists.
 Remember that, if you hover your cursor over any of the settings, an help popup appears providing an explanation.
 
 At the bottom of the tab, the `Units` panel allows you to set your preferred length units: metric or imperial.
+
+![](p/props-sc.png)
 
 ### Object tab
 
@@ -177,7 +179,7 @@ for example: `XB`, `XYZ`, `PB`, `VERTS`, `FACES`.
 The panel changes depending on the parameters of the linked FDS namelist.
 The following picture shows the tab for an `OBST` namelist.
 
-![](p/props-ob-obst.png)
+![](p/props-ob.png)
 
 At the top of the panel, you always find two buttons: `Show FDS Geometry` and `Show FDS Code`.
 Clicking the first button creates a temporary geometry in the `3D Viewport` that shows
@@ -189,9 +191,7 @@ Clicking the second button displays its exported FDS code.
 
 The `Material` tab can link one or more FDS `SURF` boundary conditions to the active `Blender Object`.
 
-![](p/props-ma-surf-surf_id.png)
-
-At the top of the tab, you find the `Show FDS Code` button. When clicked,
+At the top of the `SURF` panel, you find the `Show FDS Code` button. When clicked,
 it displays the exported FDS code.
 
 The panel manages several common `SURF` parameters. Any parameter
@@ -201,6 +201,8 @@ as in the picture for `HRRPUA=500.000` and `TAU_Q=1.0`.
 
 > See the [Boundary conditions](boundary-conditions) wiki page for the details
 on how `Blender Materials` are used to set the boundary conditions for your FDS namelists.
+
+![](p/props-ma.png)
 
 ## Step 4c: The Text Editor
 
@@ -215,6 +217,8 @@ and its position in the exported file is specified in the `FDS Case Config` pane
 of the `Blender Scene` tab.
 
 Note that BlenderFDS also allows the use of an external file as `Free Text`.
+
+![](p/texted.png)
 
 ## Step 4: Save the example case
 
@@ -309,15 +313,15 @@ The `.blend` file can contain many scenes, and the scenes can share data-block a
 So you can have one `.blend` file containing all the variations
 of your many FDS cases related to the same project.
 
-In the following picture, I imported the `couch.fds` case.
-This case is included in the official FDS package, inside the `FDS/FDS6/Examples/Fires` directory.
+In the following picture, I imported the `thouse5.fds` case,
+that is included in the official FDS package, inside the `FDS/FDS6/Examples/Visualization` directory.
 
-![](p/file-import-couch.png)
+![](p/file-import-thouse5.png)
 
 If you want to quickly navigate between your cases use the `Blender Scene` pop-down
 that you find on the right-hand side of the main menu bar, as shown in the following picture.
 
-![](p/file-import-couch-switch-scene.png)
+![](p/file-import-thouse5-switch-scene.png)
 
 ## Step 10: Relax and enjoy
 

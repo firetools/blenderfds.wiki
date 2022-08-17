@@ -33,7 +33,7 @@ When you are ready to start, click on the `Run FDS` button in the `FDS` sidebar 
  * then an external command prompt is opened,
  * and FDS starts crunching the numbers of your `Example_case.fds` file there.
 
-![](images/quickstart/bf_editor_3dviewport_sidebar_fds.png)
+![](p/3dview-sidebar-fds.png)
 
 The new external command prompt is an asyncronous process, detached from Blender:
 you can close the BlenderFDS application and FDS will keep running.
@@ -70,7 +70,7 @@ the commands to your desire, even pointing to any external script.
 
 Open the general BlenderFDS settings in the preferences panels, as explained in the [Quickstart](quickstart#step-2-explore-the-blenderfds-preferences) paragraph. At the bottom of the preferences panel you can set your customized external commands.
 
-![](images/quickstart/bf_preferences_addons.png)
+![](p/prefs-addons-bf.png)
 
 If you hover the mouse, over the commands an help baloon shows
 how the `{...}` placeholders are replaced with paths and values from your case. 

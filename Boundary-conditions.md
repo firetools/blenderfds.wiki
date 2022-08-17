@@ -66,7 +66,7 @@ and then assign those boundary conditions to each of the faces of the object sha
 
 ![](p/props-ma-slots.png)
 
-The following screencast shows how to add a new `Material` to the `Material slot`
+The following screencast shows how to add a new `Material` to the `Material slots`
 and then assign that boundary condition to a few faces of the `Object` shape. 
 
 ![](p/screencast-assign_material_to_GEOM.gif)

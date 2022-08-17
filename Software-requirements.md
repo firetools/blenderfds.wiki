@@ -9,7 +9,7 @@ The latest released stable version of the *BlenderFDS* addon is tested with the 
 | Tool | Supported version |
 | :--- | ---: |
 | FDS  | [6.7.9](https://pages.nist.gov/fds-smv/) |
-| Blender |  [3.2.1](https://www.blender.org/download/) |
+| Blender |  [3.2.2](https://www.blender.org/download/) |
 
 ## Requirements of the current *development* version
 

@@ -1,4 +1,4 @@
-> :information_source: Updated to BlenderFDS 6.0.x
+> :information_source: Work in progress
 
 This wiki page explains how to set and manage
 the FDS computational domain in BlenderFDS

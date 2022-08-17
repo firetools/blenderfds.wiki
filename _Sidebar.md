@@ -18,7 +18,6 @@
 * [Launch FDS and Smokeview](Run-FDS)
 * [Domain and parallel run](Domain)
 * [Organize your cases](Organize-cases)
-* [Blender datablocks](Blender-datablocks)
 * [Use CAD files](Use-CAD-files)
 * [Geolocation](Geolocation)
 * [Scripting](Scripting)

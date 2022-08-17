@@ -50,7 +50,7 @@ After [installing and configuring](Install) the BlenderFDS addon this is what yo
 ## Step 2: Explore the BlenderFDS preferences
 
 Before going on, I am showing you where to find the general BlenderFDS settings.
-Click on the `Edit > Preferences` menu and the preferences panel opens up.
+Select `Edit > Preferences` in the main menu and the preferences panel opens up.
 Then click on the `Add-ons` tab on the left, and find the BlenderFDS addon preferences panel.
 If you hover your cursor over any of the settings, an help popup appears providing an explanation message.
 This is also true for any other BlenderFDS user interface widget.
@@ -81,21 +81,26 @@ The `3D Viewport` editor is used to interact with the 3D scene for modeling.
 The navigation gizmo can be found in the top right of the editor. From top to bottom:
  * by dragging the colored gizmo you **orbit** the view around;
  * when clicking any of the axis labels you **align** to that view;
- * by dragging over the first two of the grey buttons you **zoom** or **pan** the view.
+ * you **zoom** the view by dragging over the *magnifying glass* icon;
+ * for **panning**, drag over the *hand* icon;
+ 
+magnifying glass.
 
-### Mode selector
+### The Mode selector
 
 On the left-hand side of this editor, you see its several editing modes,
 used for editing different kinds of data. In BlenderFDS we are going to use just two of them:
- * `Object Mode` is the default mode, and it is dedicated to object data-block editing (eg. changing position/rotation/size).
- * `Edit Mode` is dedicated to object shape editing (eg. creating/moving/linking vertices/edges/faces). In Blender the object shape is called the `Blender Mesh`.
+ * `Object Mode`: it is the default mode, dedicated to object data-block editing (eg. changing position/rotation/size).
+ * `Edit Mode`: dedicated to object shape editing (eg. creating/moving/linking vertices/edges/faces).
+ 
+> In Blender the object shape is called the `Blender Mesh`.
 
 > If you studied at least the first part of the [beginner *donut* tutorial](https://www.blenderguru.com/)
 > from Blender Guru, you know very well how to create new geometry,
 > and then move, rotate, scale, extrude it in `Object Mode` and `Edit Mode`.
 > Therefore I am not repeating that. 
 
-### Sidebar
+### The Sidebar
 
 On the right-hand side of the `3D Viewport` you see the `Sidebar`.
 In its `FDS` tab you find all the panels that offer tools for BlenderFDS related activities.
@@ -112,8 +117,7 @@ In particular:
 
 The `Outliner` is a tree that organizes the data of the blend file:
 `Blender Scenes`, `Collections`, `Objects`, `Meshes`, and `Materials`.
-This editor is used to view, select, manage the data in the scene.
-By toggling the camera icon you can decide whether exporting the FDS namelist related to the Blender Object 
+This editor is used to view, select, manage the data in the selected `Scene`.
 
 Each row in the `Outliner` shows a data-block, and what other data-blocks it contains.
 Data-blocks can be dragged and dropped to manage data relations.
@@ -128,6 +132,8 @@ At the bottom of the tree, the *Domain bcs* shape has a reference to a `Blender 
 `Collections` are a way BlenderFDS uses to organize the exported FDS case.
 `Objects` can be moved to collections by dropping on the name or contents of a collection.
 The exported namelists are first ordered by collection, then by `ID` parameter alphabetic order.
+By toggling the *camera* icon of the data-block you can decide
+whether exporting the related FDS namelist. 
 
 > See the [Organize cases](organize-cases) wiki page for the details. 
 
@@ -190,7 +196,8 @@ it displays the exported FDS code.
 
 The panel manages several common `SURF` parameters. Any parameter
 that is not directly managed by the interface can be entered
-in the generic `Other Parameters` widget at the very bottom of the panel.
+in the generic `Other Parameters` widget at the very bottom of the panel,
+as in the picture for `HRRPUA=500.000` and `TAU_Q=1.0`.
 
 > See the [Boundary conditions](boundary-conditions) wiki page for the details
 on how `Blender Materials` are used to set the boundary conditions for your FDS namelists.
@@ -212,16 +219,17 @@ Note that BlenderFDS also allows the use of an external file as `Free Text`.
 ## Step 4: Save the example case
 
 After exploring the BlenderFDS user interface,
-it is time to save the `.blend` file of this default example case to a local directory.
-Click on the `File > Save As` menu, name the file as `example.blend`,
-and save it locally on your computer because BlenderFDS needs
-an absolute reference for the relative paths you may have configured.
+it is time to save the `.blend` file of this default example case to a local directory,
+because BlenderFDS needs an absolute reference for the relative paths you may have configured.
+
+Select `File > Save As` in the main menu, name the file `example.blend`,
+and save it locally on your computer.
 
 ## Step 5: Export the FDS case
 
 It is always preferred to export the FDS case to a new empty directory,
 so that all the resulting calculation output files will be neatly organized.
-So, now click on the `File > Export > NIST FDS Case` menu,
+So, now select `File > Export > NIST FDS Case` in the main menu,
 and export the FDS case you just explored to an empty directory.
 
 If you want to create a new directory, click on the folder icon.
@@ -293,8 +301,8 @@ An asynchronous command prompt is opened and FDS is run on your case.
 While your computer is running the `Example_case.fds` you just created,
 you can go back to BlenderFDS and try another useful feature.
 
-Click on the `File > Import > NIST FDS` menu, and import any of your FDS cases.
-The new case is imported into a new `Blender Scene`,
+Select `File > Import > NIST FDS Case` in the main menu, and import any of your FDS cases.
+Your new case is imported into a new `Blender Scene`,
 because each scene of a `.blend` file refers to a different FDS case.
 The `.blend` file can contain many scenes, and the scenes can share data-block assets
 (eg. `Blender Objects`, `Materials`).
@@ -306,8 +314,8 @@ This case is included in the official FDS package, inside the `FDS/FDS6/Examples
 
 ![](p/file-import-couch.png)
 
-If you want to quickly navigate between your cases use the `Blender Scene` pop-down menu
-that you find in the upper main menu bar, as shown in the following picture.
+If you want to quickly navigate between your cases use the `Blender Scene` pop-down
+that you find on the right-hand side of the main menu bar, as shown in the following picture.
 
 ![](p/file-import-couch-switch-scene.png)
 

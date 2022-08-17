@@ -148,7 +148,7 @@ Let's explore each of them.
 
 ![](p/props.png)
 
-### Scene tab
+### The Scene tab
 
 The `Scene` tab contains several panels that configure your case,
 and setup some of the general FDS namelists.
@@ -166,7 +166,7 @@ At the bottom of the tab, the `Units` panel allows you to set your preferred len
 
 ![](p/props-sc.png)
 
-### Object tab
+### The Object tab
 
 The `Object` tab panels can link any managed *geometric* FDS namelist,
 such as `OBST`, `VENT`, `GEOM`, `SLCF`, ..., to the active `Blender Object`.
@@ -187,7 +187,7 @@ how the `Blender Object` is going to be exported to a namelist geometry in the F
 according to the choosen geometry type (eg. `XB`, `XYZ`, `PB`, ...).
 Clicking the second button displays its exported FDS code.
 
-### Blender Material tab
+### The Material tab
 
 The `Material` tab can link one or more FDS `SURF` boundary conditions to the active `Blender Object`.
 
@@ -305,13 +305,15 @@ An asynchronous command prompt is opened and FDS is run on your case.
 While your computer is running the `Example_case.fds` you just created,
 you can go back to BlenderFDS and try another useful feature.
 
-Select `File > Import > NIST FDS Case` in the main menu, and import any of your FDS cases.
-Your new case is imported into a new `Blender Scene`,
-because each scene of a `.blend` file refers to a different FDS case.
-The `.blend` file can contain many scenes, and the scenes can share data-block assets
-(eg. `Blender Objects`, `Materials`).
-So you can have one `.blend` file containing all the variations
-of your many FDS cases related to the same project.
+Select `File > Import > NIST FDS Case` in the main menu, and import any of your existing FDS cases.
+Your case is imported into a new `Blender Scene`,
+because each `Scene` of a `.blend` file represents a different FDS case.
+
+> Each case assets (eg. `Blender Object` and `Material` instances) can be shared
+> with your other cases, therefore avoiding repetition.
+
+> A single `.blend` file can act as a container of all the variations
+> of your many FDS cases related to the same project.
 
 In the following picture, I imported the `thouse5.fds` case,
 that is included in the official FDS package, inside the `FDS/FDS6/Examples/Visualization` directory.

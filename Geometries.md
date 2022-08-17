@@ -12,8 +12,6 @@ Each `Blender Object` represents a geometric entity in the `Blender Scene` domai
 
 While the object data-block acts as a local reference system and contains the item *location*, *rotation*, and *scale*, the object shape is described by a related `Blender Mesh` data-block. The mesh is a collection of connected *vertices*, *edges*, and *faces*.
 
-See the [Blender datablocks](Blender-datablocks) wiki page for a description of the Blender data-blocks and how they are exported/imported to the FDS case.
-
 ![](images/geometries/faces_edges_vertices.png)
 
 ## The traditional FDS geometric namelists

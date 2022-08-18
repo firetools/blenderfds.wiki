@@ -1,15 +1,17 @@
 ## Contents
 
-* [Quickstart](Quickstart) :fire:
-* [FAQ](FAQ)
-* [Obtain support](Support)
-* [External resources](Resources)
-
 ### Setup
 
 * [Release notes](Release-notes)
 * [Requirements](Software-requirements)
 * [Install and upgrade](Install)
+
+### Usage
+
+* [Quickstart](Quickstart) :fire:
+* [FAQ](FAQ)
+* [Obtain support](Support)
+* [External resources](Resources)
 
 ### Details
 

@@ -10,16 +10,17 @@ This wiki page guides the new user to a quick overview on how to use BlenderFDS.
 
 Before starting, here are some basic requirements.
 
-You should already have the [Blender application](https://www.blender.org/) installed on your computer,
+You should already have the right version of the [Blender](https://www.blender.org/) application installed on your computer,
 and the [BlenderFDS](https://github.com/firetools/blenderfds) addon enabled.
 
 > If not, the [Install](Install) wiki page explains how to do that.
 
-You should also have [FDS and Smokeview](https://pages.nist.gov/fds-smv/) installed on your computer.
+You should also have [FDS and Smokeview](https://pages.nist.gov/fds-smv/) installed on your computer,
+to complete this quickstart guide.
 
 > If not, follow [this documentation](https://pages.nist.gov/fds-smv/manuals.html).
 > In any case, you should already be capable of writing and running simple FDS cases,
-> before using BlenderFDS to facilitate the task.
+> before learning how to use BlenderFDS to facilitate this complex task.
 > BlenderFDS does not hide the FDS complexity from you!
 
 If you are completely new to Blender,

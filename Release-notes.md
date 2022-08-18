@@ -1,9 +1,31 @@
+This wiki page describes the new features of the BlenderFDS releases,
+that can be installed on all major platforms: Linux, MacOS, and MS Windows.
+It also specifies the *required* software version for:
+ * the [Blender](https://www.blender.org/) platform hosting the BlenderFDS addon, other versions may not work;
+ * the target [FDS](https://pages.nist.gov/fds-smv/) solver, other versions may fail to read the exported cases.
+
+## Now: [BlenderFDS dev](https://github.com/firetools/blenderfds/archive/refs/heads/master.zip)
+
+This is a placeholder for the **current** in development version.
+This version is *not recommended* for production use, as it is may be unstable.
+
+| Tool | Required version |
+| :--- | ---: |
+| Blender | [dev](https://builder.blender.org/download/daily/) |
+| FDS  | [dev](https://github.com/firemodels/fds) |
+
+### What's new
+
+No new features, now working on the wiki documentation.
+
 ## 2022-07-19: [BlenderFDS 6.0.0](https://github.com/firetools/blenderfds/releases/tag/v6.0.0)
 
-A new **major** release is out.
+A new **major** stable release is out.
 
-* Exporting target is **FDS version 7 (unreleased)**, but the exported file is compatible with the current released FDS solver (`File > Export > FDS case`).
-* This BlenderFDS version shall be installed as an addon of [**Blender 3.2.1**](https://www.blender.org/download/). It does **not** work with older versions and it **is not guaranteed** to work with newer ones.
+| Tool | Required version |
+| :--- | ---: |
+| Blender |  [3.2.x](https://www.blender.org/download/) |
+| FDS  | [6.7.9](https://pages.nist.gov/fds-smv/) |
 
 ### What's new
 

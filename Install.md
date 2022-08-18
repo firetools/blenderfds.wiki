@@ -9,10 +9,12 @@ This wiki page describes how to set up your BlenderFDS installation.
 
 ## Requirements
 
-First, install the [Blender application](https://www.blender.org/) on your computer,
-as explained in the relevant [Blender documentation](https://docs.blender.org/manual/en/latest/getting_started/install/index.html).
+First, take a look at the [Release notes](Release-notes) page to get the *required* software versions for:
+ * the [Blender](https://www.blender.org/) platform hosting the BlenderFDS addon, other versions may not work;
+ * the target [NIST FDS](https://pages.nist.gov/fds-smv/) solver, other versions may fail to read the exported cases.
 
-Take a look at the [software requirements](Software-requirements) page for required software versions.
+Then, install the required version of [Blender](https://www.blender.org/) on your computer,
+as explained in the relevant [Blender documentation](https://docs.blender.org/manual/en/latest/getting_started/install/index.html).
 
 ## Install a *stable* version
 
@@ -26,57 +28,68 @@ and click on the `blenderfds.zip` package of the latest stable release.
 
 The release zipped file is downloaded to your computer.
 
-![](images/install/pref_addon_download.png)
+![](p/prefs-addons-bf-download.png)
 
 ### Step 2: Install and enable the addon
 
 To install the just downloaded release:
  * launch Blender;
- * open the `Preferences` panel by clicking on the `Edit > Preferences` menu;
+ * open the `Preferences` panel by selecting `Edit > Preferences` in the main menu;
  * select the `Add-ons` section in the `Preferences` panel;
  * click on the `Install` button and use the file browser to select the `blenderfds.zip` you downloaded in the previous step;
  * enable the BlenderFDS addon by checking the box to the left;
 
-![](images/install/pref_addon_enable.png)
+![](p/prefs-addons-bf-enable.png)
 
 The BlenderFDS functionality should become immediately available.
 
-If the addon does not activate, check the console window for any errors that may have occurred.
-In this case, please file an issue on the [issue tracker](https://github.com/firetools/blenderfds/issues).
+> If the addon does not activate, check the console window for any errors that may have occurred.
+> In this case, please file an issue on the [issue tracker](https://github.com/firetools/blenderfds/issues).
 
 ### Step 3: Post install setup
 
-By clicking on the arrow at the left of the addon in the `Preferences > Add-ons` panel, you can see the relevant information and links. In the same section, you find the BlenderFDS [preferences]().
+By clicking on the arrow at the left of the addon in the `Preferences > Add-ons` panel,
+you can see the relevant information and links.
+In the same section, you find the BlenderFDS [preferences]().
 
-Click on the `Load Default BlenderFDS Settings` button to complete the setup. The default BlenderFDS startup file is loaded, and the external commands for your platform updated. 
+Click on the `Load Default BlenderFDS Settings` button to complete the setup.
+The default BlenderFDS startup file is loaded, and the external commands for your platform updated. 
 
-![](images/install/pref_addon_postinstall.png)
+![](p/prefs-addons-bf-postinstall.png)
 
 ## Upgrade a *stable* version
 
 If you have a working internet connection, you can rapidly upgrade the BlenderFDS addon like this:
  * launch Blender;
- * open the `Preferences` panel by clicking on the `Edit > Preferences` menu;
+ * open the `Preferences` panel by selecting `Edit > Preferences` in the main menu;
  * select the `Add-ons` section in the `Preferences` panel and search for the `BlenderFDS` addon;
- * click on the `Upgrade Addon` button, then refresh the choices, and select the new version that you wish to install.
+ * click on the `Upgrade Addon` button, then refresh the choices,
+ and select the new version that you wish to install.
 
 The upgraded BlenderFDS version becomes available after Blender restart.
 
-If you do not have a working internet connection, or if something goes wrong, you can always click on the `Remove` button in the same panel to delete the addon from your computer. Then you can [reinstall](#install-a-stable-version) from scratch a new version.
+![](p/prefs-addons-bf-upgrade.png)
 
-![](images/install/pref_addon_upgrade.png)
+> If you do not have a working internet connection, or if something goes wrong,
+> you can always click on the `Remove` button in the same panel to delete the addon from your computer.
+> Then you can [reinstall](#install-a-stable-version) from scratch a new version.
 
-If the upgraded addon does not activate, check the console window for any errors that may have occurred.
-In this case, please file an issue on the [issue tracker](https://github.com/firetools/blenderfds/issues).
+> If the upgraded addon does not activate, check the console window for any errors that may have occurred.
+> In this case, please file an issue on the [issue tracker](https://github.com/firetools/blenderfds/issues).
 
 ## Install and upgrade a *development* version
 
-If you want to stay on the edge of development to test brand new features, instead of installing a stable version, you can clone the `firetools/blenderfds` repository to your local Blender addons folder. Beware that you need to be Git savvy to install a *live* development version.
+If you want to stay on the edge of development to test brand new features,
+instead of installing a stable version, you can clone the `firetools/blenderfds` repository
+to your local Blender addons folder.
+
+> Beware that you need to be Git savvy to install a *live* development version.
 
 ### Step 1: Find the right location
 
 [This Blender documentation page](https://docs.blender.org/manual/en/latest/advanced/blender_directory_layout.html)
-specifies the default directories for Blender application and settings, depending on the operating system.
+specifies the default directories for Blender application and settings,
+depending on the operating system.
 
 For example, the user's addons are currently stored in:
 
@@ -86,41 +99,47 @@ For example, the user's addons are currently stored in:
 
 This `addons` directory is the right location for the clone of the `firetools/blenderfds` repository.
 
-Note that, if installing the first addon yourself, you may need to create the `addons` directory and its tree.
+> Note that, if installing the first addon yourself,
+> you may need to create the `addons` directory and its tree.
 
 ### Step 2: Clone the repo and enable the addon
 
-Next, with the `Git` tool already installed, get into your `addons` directory and clone the `blenderfds` repository as follows:
-```
+Next, with the `Git` tool already installed, get into your `addons` directory
+and clone the `blenderfds` repository as follows:
+
+```Bash
 $ cd ~/Library/ApplicationSupport/Blender/3.2/scripts/addons/
 $ git clone git@github.com:firetools/blenderfds.git
 ```
-
 To enable the just cloned addon:
 
- * launch Blender (note: if Blender is open, first close it, then reopen);
- * open the `Preferences` panel by clicking on the `Edit > Preferences` menu;
+ * launch Blender; if Blender is already open, first close it, then reopen;
+ * open the `Preferences` panel by selecting `Edit > Preferences` in the main menu;
  * select the `Add-ons` section in the `Preferences` panel;
  * search and enable the BlenderFDS addon by checking the box to the right;
 
-![](images/install/pref_addon_enable.png)
+![](p/prefs-addons-bf-enable.png)
 
 The BlenderFDS functionality should become immediately available.
 
-If the addon does not activate, check the console window for any errors that may have occurred. In this case, please file an issue on the [issue tracker](https://github.com/firetools/blenderfds/issues).
+> If the addon does not activate, check the console window for any errors that may have occurred.
+> In this case, please file an issue on the [issue tracker](https://github.com/firetools/blenderfds/issues).
 
 ### Step 3: Post install setup
 
-By clicking on the arrow at the left of the addon in the `Preferences > Add-ons` panel, you can see the relevant information and links. In the same section, you find the BlenderFDS [preferences]().
+By clicking on the arrow at the left of the addon in the `Preferences > Add-ons` panel,
+you can see the relevant information and links.
+In the same section, you find the BlenderFDS preferences.
 
 Click on the `Load Default BlenderFDS Settings` button to complete the setup.
 
-![](images/install/pref_addon_postinstall.png)
+![](p/prefs-addons-bf-postinstall.png)
 
 ### Step 4: Upgrade to the latest
 
 As your addon is now hosted on a git repository, keep your repo synchronized to the development version by typing:
-```
+
+```Bash
 $ cd ~/Library/ApplicationSupport/Blender/3.2/scripts/addons/blenderfds/
 $ git pull
 ```

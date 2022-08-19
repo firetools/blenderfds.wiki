@@ -259,13 +259,15 @@ In the following picture,  I am opening the `Example_case.fds` file with the GEd
 Notice the nice syntax-highlighting!
 
 > On any **Linux** distribution, this is provided by [GEdit](https://wiki.gnome.org/Apps/Gedit)
-with this [FDS extension](https://github.com/firetools/gedit-fds).
->
-> On **MS Windows**, I suggest you to install the free and open-source [Notepad++](https://notepad-plus-plus.org/) text editor.
-Here is its [FDS extension](https://github.com/firetools/notepad-plus-plus-fds) for syntax highlighting.
->
+> or the new [Gnome Text Editor](https://apps.gnome.org/en/app/org.gnome.TextEditor/)
+> with this [extension](https://github.com/firetools/gedit-fds).
+
+> On **MS Windows**, I suggest you to install the free and open-source
+> [Notepad++](https://notepad-plus-plus.org/) text editor.
+> Here is its [extension](https://github.com/firetools/notepad-plus-plus-fds) for syntax highlighting.
+
 > On **MacOS**, you can install [Sublime Text](https://www.sublimetext.com/)
-and use this [FDS extension](https://github.com/rmcdermo/SublimeFDS).
+> and use this [extension](https://github.com/rmcdermo/SublimeFDS).
 
 ![](p/fds-gedit.png)
 

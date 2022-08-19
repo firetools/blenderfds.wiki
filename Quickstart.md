@@ -92,8 +92,7 @@ magnifying glass.
 On the left-hand side of this editor, you see Blender several editing modes,
 used for editing different kinds of data.
 Within BlenderFDS we are going to use just two of them.
-Unfortunately, it is currently not possible to hide from the user interface
-the other ones.
+Unfortunately, it is currently not possible to hide the other ones from the user interface.
 
 | Mode | Description |
 | :--- | :--- |

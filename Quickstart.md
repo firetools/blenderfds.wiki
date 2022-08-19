@@ -89,10 +89,16 @@ magnifying glass.
 
 ### The Mode selector
 
-On the left-hand side of this editor, you see its several editing modes,
-used for editing different kinds of data. In BlenderFDS we are going to use just two of them:
- * `Object Mode`: it is the default mode, dedicated to object data-block editing (eg. changing position/rotation/size).
- * `Edit Mode`: dedicated to object shape editing (eg. creating/moving/linking vertices/edges/faces).
+On the left-hand side of this editor, you see Blender several editing modes,
+used for editing different kinds of data.
+Within BlenderFDS we are going to use just two of them.
+Unfortunately, it is currently not possible to hide from the user interface
+the other ones.
+
+| Mode | Description |
+| :--- | :--- |
+| `Object Mode` | This is the default mode, dedicated to object data-block editing (eg. changing position/rotation/size). |
+| `Edit Mode` | This mode is dedicated to object shape editing (eg. creating/moving/linking vertices/edges/faces). |
  
 > In Blender the object shape is called the `Blender Mesh`.
 

@@ -69,7 +69,7 @@ and then assign those boundary conditions to each of the faces of the object sha
 The following screencast shows how to add a new `Material` to the `Material slots`
 and then assign that boundary condition to a few faces of the `Object` shape. 
 
-![](p/screencast-assign_material_to_GEOM.gif)
+![](p/screencast/GEOM-assign_material.gif)
 
 Here is an example of the exported FDS namelists:
 

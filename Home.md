@@ -1,4 +1,4 @@
-![](p/logo.png)
+![](p/web/logo.png)
 
 This is the wiki home page of *BlenderFDS*, the open user interface for
 the [NIST Fire Dynamics Simulator (FDS)](https://pages.nist.gov/fds-smv/) solver.

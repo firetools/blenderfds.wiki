@@ -133,7 +133,8 @@ At the bottom of the tree, the *Domain bcs* shape has a reference to a `Blender 
 `Collections` are a way BlenderFDS uses to organize the exported FDS case.
 `Objects` can be moved to collections by dropping on the name or contents of a collection.
 The exported namelists are first ordered by collection, then by `ID` parameter alphabetic order.
-By toggling the *camera* icon of the data-block you can decide
+
+By toggling the `Disable in Renders` *camera* icon of the data-block you can decide
 whether exporting the related FDS namelist. 
 
 > See the [Organize cases](organize-cases) wiki page for the details. 

@@ -10,7 +10,7 @@ This wiki page describes how to set up your BlenderFDS installation.
 ## Requirements
 
 First, take a look at the [Release notes](Release-notes) page to get the *required* software versions for:
- * the [Blender](https://www.blender.org/) platform hosting the BlenderFDS addon, other versions may not work;
+ * the [Blender application](https://www.blender.org/) hosting the BlenderFDS addon, other versions may not work;
  * the target [NIST FDS](https://pages.nist.gov/fds-smv/) solver, other versions may fail to read the exported cases.
 
 Then, install the required version of [Blender](https://www.blender.org/) on your computer,
@@ -107,7 +107,7 @@ This `addons` directory is the right location for the clone of the `firetools/bl
 Next, with the `Git` tool already installed, get into your `addons` directory
 and clone the `blenderfds` repository as follows:
 
-```Bash
+```bash
 $ cd ~/Library/ApplicationSupport/Blender/3.2/scripts/addons/
 $ git clone git@github.com:firetools/blenderfds.git
 ```
@@ -139,7 +139,7 @@ Click on the `Load Default BlenderFDS Settings` button to complete the setup.
 
 As your addon is now hosted on a git repository, keep your repo synchronized to the development version by typing:
 
-```Bash
+```bash
 $ cd ~/Library/ApplicationSupport/Blender/3.2/scripts/addons/blenderfds/
 $ git pull
 ```

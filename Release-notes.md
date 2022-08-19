@@ -6,7 +6,7 @@ It also specifies the *required* software version for:
 
 ## Now: [BlenderFDS dev](https://github.com/firetools/blenderfds/archive/refs/heads/master.zip)
 
-This is a placeholder for the **current** in development version.
+This is a placeholder for the **current** development version.
 This version is *not recommended* for production use, as it is may be unstable.
 
 | Tool | Required version |
@@ -24,7 +24,7 @@ A new **major** stable release is out.
 
 | Tool | Required version |
 | :--- | ---: |
-| Blender |  [3.2.x](https://www.blender.org/download/) |
+| Blender | [3.2.x](https://www.blender.org/download/) |
 | FDS  | [6.7.9](https://pages.nist.gov/fds-smv/) |
 
 ### What's new

@@ -12,10 +12,10 @@
 * [FAQ](FAQ)
 * [Geometries](Geometries)
 * [Boundary conditions](Boundary-conditions)
-* [Run FDS and Smokeview](Run-FDS)
-* [Domain and parallel calc](Domain)
 * [Organize your cases](Organize-cases)
-* [Use CAD files](Use-CAD-files)
-* [Geolocation](Geolocation)
-* [Scripting](Scripting)
+* [Run FDS and Smokeview](Run-FDS)
+* [Domain and parallel calc](Domain) :wrench:
+* [Use CAD files](Use-CAD-files) :wrench:
+* [Geolocation](Geolocation) :wrench:
+* [Scripting](Scripting) :wrench:
 * [External resources](Resources)

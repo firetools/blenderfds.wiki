@@ -49,6 +49,10 @@ on your hardware under current workloads.
 So, better wait until the simulated velocity field stabilises (eg. due to fire growth, ventilation)
 to obtain a reasonable estimate of the required time to completion for the ongoing calculation.
 
+Here is a sample of the message you could obtain:
+
+`Estimated completion time: August 20 at 9:32.`
+
 ## Visualize the results with Smokeview
 
 Click on the `Open Smokeview` button in the `FDS` sidebar tab to run the Smokeview visualizer

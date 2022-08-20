@@ -4,6 +4,8 @@ It also specifies the *required* software version for:
  * the [Blender](https://www.blender.org/) platform hosting the BlenderFDS addon, other versions may not work;
  * the target [FDS](https://pages.nist.gov/fds-smv/) solver, other versions may fail to read the exported cases.
 
+***
+
 ## Now: [BlenderFDS dev](https://github.com/firetools/blenderfds/archive/refs/heads/master.zip)
 
 This is a placeholder for the **current** development version.
@@ -17,6 +19,8 @@ This version is *not recommended* for production use, as it is may be unstable.
 ### What's new
 
 No new features, now working on the wiki documentation.
+
+***
 
 ## 2022-07-19: [BlenderFDS 6.0.0](https://github.com/firetools/blenderfds/releases/tag/v6.0.0)
 
@@ -87,6 +91,7 @@ A new **major** stable release is out.
 * Removed any reference to FDS+EVAC. Looking forward to **open alternatives** to this beloved project.
 * Removed seldom used `SURF` namelist parameters for simplicity.
 
+***
 
 ## 2021-02-16: [BlenderFDS 5.1.0](https://github.com/firetools/blenderfds/releases/tag/v5.1.0)
 
@@ -101,9 +106,13 @@ A new **minor** release is out.
 Blender collections that are not enabled in the current view layer, and all the contained objects, are excluded from exporting.
 The user can set and export different geometric configurations from several `View layer` instances of the same `Scene`.
 
+***
+
 ## 2020-11-12: [BlenderFDS 5.0.1](https://github.com/firetools/blenderfds/releases/tag/v5.0.1)
 
 A new **maintenance** release is out. Just bugfixing.
+
+***
 
 ## 2020-11-05: [BlenderFDS 5.0.0](https://github.com/firetools/blenderfds/releases/tag/v5.0.0)
 

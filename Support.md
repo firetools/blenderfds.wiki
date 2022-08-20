@@ -25,7 +25,7 @@ If you are reporting a bug then you should submit an issue instead of asking on 
 Before submitting an issue you should search the current issues for relevant keywords,
 has someone else *already submitted* your same issue?
 
-If you issue is still not solved, take time to prepare your submission.
+If your issue is still not fixed, take time to prepare your submission.
 A *simple demo file* for the issue is worth a thousand words.
 Reproduce the problem with the latest version of BlenderFDS
 and a simplified version of your input file.

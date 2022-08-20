@@ -10,7 +10,7 @@ documentation, in particular the [Quickstart](quickstart);
 * be somehow a little proficient with Blender and FDS;
 * search the Discussion Group for relevant keywords: has someone else already asked your question?
 
-If you problem is still not solved, take time to prepare your question.
+If your problem is still not solved, take time to prepare your question.
 A *simple example file* is worth a thousand words.
 Make sure your software is up to date.
 

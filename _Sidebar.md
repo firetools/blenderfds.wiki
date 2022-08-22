@@ -16,6 +16,6 @@
 * [Run FDS and Smokeview](Run-FDS)
 * [Domain and parallel calc](Domain) :wrench:
 * [Use CAD files](Use-CAD-files) :wrench:
-* [Geolocation](Geolocation) :wrench:
+* [Geolocation](Geolocation)
 * [Scripting](Scripting) :wrench:
 * [External resources](Resources)

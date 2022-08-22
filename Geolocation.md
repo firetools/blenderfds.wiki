@@ -50,3 +50,5 @@ prepare the `WIND` profiles, and much more.
 
 The qgis2fds plugin exports the geographic data into an FDS case, that can be then imported to BlenderFDS
 for further customization.
+
+![](p/screencast/qgis2fds.gif)

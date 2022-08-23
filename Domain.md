@@ -183,8 +183,31 @@ allow updating those sizes, too.
 
 ![](p/3dview-sidebar-mesh.png)
 
+> If you would like to have FDS check the alignment without running the full case,
+> set the parameter `CHECK_MESH_ALIGNMENT=T` to any MESH line.
+> If the job stops with no errors, the meshes obey the alignment rules.
+> This check can sometimes take a few tens of seconds,
+> but you can open Smokeview after launching the job to check the
+> alignment by eye.
+
 ## Parallel calculations
 
-FIXME
+If you switch on the `MPI_PROCESS` parameter in the `FDS Case Config` panel,
+and set the number of processes you wish to dedicate to the FDS run,
+all the `MESH` lines of your FDS cases will have the `MPI_PROCESS` number assigned.
 
 ![](p/props-sc-config-mpi.png)
+
+BlenderFDS tries to evenly distribute the load between the MPI processes, as much as possible,
+by using a simple [first-fit bin pack algorithm](https://en.wikipedia.org/wiki/First-fit_bin_packing)
+for assigning the `MESH` lines to the available MPI processes.
+
+The following picture shows an example of the algorithm sorting the `MESH` instances
+by cell quantity (colored boxes) and evenly distributing them on the 4 processes.
+
+![](p/props-sc-config-mpi-binpack.png)
+
+In the same `FDS Case Config` panel you can also setup the number of `OpenMP Threads`,
+that are going to be used when performing FDS computations from BlenderFDS,
+as described in the [Run FDS](run-fds) wiki page.
+

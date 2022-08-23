@@ -14,7 +14,7 @@
 * [Boundary conditions](Boundary-conditions)
 * [Organize your cases](Organize-cases)
 * [Run FDS and Smokeview](Run-FDS)
-* [Domain and parallel calc](Domain) :wrench:
+* [Domain and parallel calc](Domain)
 * [Use CAD files](Use-CAD-files) :wrench:
 * [Geolocation](Geolocation)
 * [Scripting](Scripting) :wrench:

@@ -3,6 +3,10 @@
 This wiki page explains how to setup the geolocation of your FDS case,
 place Objects at specific coordinates, and import terrains from qgis2fds.
 
+ * [Geolocation of the FDS domain origin](#set-the-geolocation-of-the-fds-domain-origin)
+ * [Geolocation of a Blender Object](#set-the-geolocation-of-a-blender-object)
+ * [Advanced geographic processing](#advanced-geographic-processing)
+
 ## Set the geolocation of the FDS domain origin
 
 FDS `MISC` namelist has specific parameters to reference the geographic location of your case domain origin:
@@ -25,7 +29,7 @@ At the bottom of the panel the exact UTM WGS84 coordinates of the point are calc
 
 > For more info on UTM see [Wikipedia](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system)
 
-![](p/props-sc-misc.png)
+![](p/props-sc-misc-geoloc-osm.png)
 
 ## Set the geolocation of a Blender Object
 

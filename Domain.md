@@ -24,9 +24,6 @@ of the flow dynamics.
 The computational domain can consist of more than one computational `MESH`,
 usually connected, although this is not required.
 The order in which these `MESH` lines are entered in the input file matters.
-In general, the meshes should be entered from finest to coarsest.
-FDS assumes that a mesh listed first in the input file has
-precedence over a mesh listed second if the two meshes overlap.
 
 Furthermore, to run FDS in parallel, you must break up the computational
 domain into multiple `MESH` volumes so that the workload can
@@ -60,7 +57,7 @@ Cell Qty: 12000 | Size: 0.200·0.200·0.150m | Aspect: 1.3 | Poisson: Yes
 The `MESH` is subdivided into uniform cells via the parameter `IJK`.
 In the previous example, that `MESH` is divided into 12000 cells.
 
-BlenderFDS show some diagnostic information on the `MESH` namelist:
+BlenderFDS shows some diagnostic information on the `MESH` namelist:
 the total cell quantities, the cell size, the aspect of the cell,
 and the respect of the Poisson constraint for `IJK` values.
 The information is also saved to your FDS case when exporting.
@@ -82,7 +79,7 @@ The second one helps you translating the desired cell size to the
 
 ## Split a `MESH`
 
-The same panel allows splitting the `MESH` along the axis,
+The `MESH` properties panel also allows splitting the `MESH` along the axis,
 duly conserving the cell size you previously set, and evenly dividing the cells.
 If the number of cells along the splitted axis cannot be exactly divided (eg. 10 cells splitted in 3 distinct parts),
 BlenderFDS distributes the remaining cells between the splits.
@@ -184,7 +181,7 @@ allow updating those sizes, too.
 ![](p/3dview-sidebar-mesh.png)
 
 > If you would like to have FDS check the alignment without running the full case,
-> set the parameter `CHECK_MESH_ALIGNMENT=T` to any MESH line.
+> set the parameter `CHECK_MESH_ALIGNMENT=T` to any `MESH` line.
 > If the job stops with no errors, the meshes obey the alignment rules.
 > This check can sometimes take a few tens of seconds,
 > but you can open Smokeview after launching the job to check the
@@ -192,22 +189,22 @@ allow updating those sizes, too.
 
 ## Parallel calculations
 
-If you switch on the `MPI_PROCESS` parameter in the `FDS Case Config` panel,
+If you switch on the `MPI_PROCESS` parameter in the `FDS Case Config` panel
 and set the number of processes you wish to dedicate to the FDS run,
 all the `MESH` lines of your FDS cases will have the `MPI_PROCESS` number assigned.
 
 ![](p/props-sc-config-mpi.png)
 
-BlenderFDS tries to evenly distribute the load between the MPI processes, as much as possible,
-by using a simple [first-fit bin pack algorithm](https://en.wikipedia.org/wiki/First-fit_bin_packing)
-for assigning the `MESH` lines to the available MPI processes.
+BlenderFDS tries to evenly distribute the load between the MPI processes, as much as possible.
+By using a simple [first-fit bin pack algorithm](https://en.wikipedia.org/wiki/First-fit_bin_packing)
+the `MESH` lines are assigned to the available MPI processes, according to their cell quantity.
 
 The following picture shows an example of the algorithm sorting the `MESH` instances
 by cell quantity (colored boxes) and evenly distributing them on the 4 processes.
 
 ![](p/props-sc-config-mpi-binpack.png)
 
-In the same `FDS Case Config` panel you can also setup the number of `OpenMP Threads`,
-that are going to be used when performing FDS computations from BlenderFDS,
-as described in the [Run FDS](run-fds) wiki page.
+> In the same `FDS Case Config` panel you can also setup the number of `OpenMP Threads`,
+> that are going to be used when performing FDS computations from BlenderFDS,
+> as described in the [Run FDS](run-fds) wiki page.
 

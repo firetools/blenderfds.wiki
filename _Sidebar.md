@@ -14,8 +14,13 @@
 * [Boundary conditions](Boundary-conditions)
 * [Organize your cases](Organize-cases)
 * [Run FDS and Smokeview](Run-FDS)
-* [Domain and parallel calc](Domain)
+* [Domain and parallel computation](Domain)
 * [Use CAD files](Use-CAD-files) :wrench:
+* [Use laser scans](Use-scans) :wrench:
 * [Geolocation](Geolocation)
 * [Scripting](Scripting) :wrench:
 * [External resources](Resources)
+
+### Teach
+
+* [Lesson plan](Lesson-plan) :wrench:

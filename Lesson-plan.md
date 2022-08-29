@@ -16,19 +16,15 @@ If a fully *open source toolchain* is employed, the student can be guided throug
 
 ## Requirements
 
-The lesson takes at least **4 hours**, pauses included. If you want to teach the new `GEOM` namelist, consider an additional hour.
+The lesson takes at least **4 hours**, pauses included. If you want to teach the new `GEOM` namelist, consider **an additional hour**.
 
 The timing of each part depends a lot on student interaction, be flexible with the timing if an interesting discussion arises. The same subjects can be demonstrated in 2 hours by removing the interaction, but effectiveness is deeply affected.
 
-The in-person attendency should be limited to no more than *10 students per trainer* and no more than *50 students* in total, so that the trainers could provide direct assistance to the students.
-
-Students should work in self-selected *pairs* for self-assistance and micro-exchange.
+The in-person attendency should be limited to no more than *10 students per trainer* and no more than *50 students* in total, so that the trainers could provide direct assistance to the students. Students should work in self-selected *pairs* for self-assistance and micro-exchange.
 
 Due to its hands-on and interactive nature, the lesson has proven to be much more effective when held *in-person*, instead of *online*: humans are *social beasts*, not bots.
 
-The students should already have a basic knowledge of the fire safety engineering topics.
-
-No previous Blender knowledge is needed, but the students should be able to:
+The students should already have a basic knowledge of the fire safety engineering topics. No previous Blender knowledge is needed, but the students should be able to:
 * browse the internet and download files;
 * open a console, browse directories and list files from the command line in the chosen platform (Linux, MacOS, or MS Windows);
 * create and edit simple FDS cases with any sane text editor (eg. [Notepad++](https://notepad-plus-plus.org)) in MS Windows);

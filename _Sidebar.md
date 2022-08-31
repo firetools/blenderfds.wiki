@@ -26,5 +26,5 @@
 
 ### Develop
 
-* [Hidden settings](Configure)
+* [Hidden settings](Hidden-settings)
 * [Scripting](Scripting) :wrench:

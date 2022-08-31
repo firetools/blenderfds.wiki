@@ -10,3 +10,7 @@ These configuration settings are hidden because they are not meant for the basic
 and their incorrect setting might disrupt BlenderFDS correct functioning.
 The [`config.py`](https://github.com/firetools/blenderfds/blob/master/config.py) file lists all the setting variables
 and their detailed description.
+
+For example, if you prefer exporting the ASCII `GEOM` notation, instead of the binary type (`bingeom` file),
+edit the `EXPORT_ASCII_GEOM = False` setting and replace it with `EXPORT_ASCII_GEOM = True`.
+Then close and reload BlenderFDS.

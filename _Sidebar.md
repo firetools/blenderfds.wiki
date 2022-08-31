@@ -18,9 +18,13 @@
 * [Use CAD files](Use-CAD-files) :wrench:
 * [Use laser scans](Use-scans) :wrench:
 * [Geolocation](Geolocation)
-* [Scripting](Scripting) :wrench:
 * [External resources](Resources)
 
 ### Teach
 
 * [Lesson plan](Lesson-plan) :wrench:
+
+### Develop
+
+* [Configure](Configure) :wrench:
+* [Scripting](Scripting) :wrench:

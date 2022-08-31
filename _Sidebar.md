@@ -26,5 +26,5 @@
 
 ### Develop
 
-* [Configure](Configure) :wrench:
+* [Configure](Configure)
 * [Scripting](Scripting) :wrench:

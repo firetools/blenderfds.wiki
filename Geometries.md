@@ -84,7 +84,7 @@ transformations for exporting `Object` shapes to the `XYZ` parameter.
 | `Center`   | Export one namelist, center point of the object | None |
 
 For example, if you wish to create a line of thermocouples,
-add a new an object, set its namelist to `DEVC` and `XB` parameter to `Vertices`.
+add a new an object, set its namelist to `DEVC` and `XYZ` parameter to `Vertices`.
 Then create the vertices in the appropriate locations.
 
 ![](p/props-ob-devc-xyzs.png)

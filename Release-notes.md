@@ -28,8 +28,8 @@ A new **major** stable release is out.
 
 | Tool | Required version |
 | :--- | ---: |
-| Blender | [3.2.x](https://www.blender.org/download/) |
-| FDS  | [6.7.9](https://pages.nist.gov/fds-smv/) |
+| Blender | [3.6 LTS](https://www.blender.org/download/) |
+| FDS  | [6.8.0](https://pages.nist.gov/fds-smv/) |
 
 ### What's new
 

@@ -12,7 +12,7 @@ able to keep learning by themselves, if interested.
 If a fully *open source toolchain* is employed, the student can be guided through direct experience of:
 * the importance of transparent tools for the engineering/scientific practice as an added value for the dependability of their results (eg. public peer-review is facilitated, no hidden algorithms/data),
 * the role of Communities and social interaction in open source projects, 
-* the advantages of the [sharing economy](), as a just and effective alternative to the [gated economy]().
+* the advantages of the [sharing economy](https://en.wikipedia.org/wiki/Sharing_economy), as a just and effective alternative to the gated economy.
 
 ## Requirements
 
@@ -27,7 +27,7 @@ Due to its hands-on and interactive nature, the lesson has proven to be much mor
 The students should already have a basic knowledge of the fire safety engineering topics. No previous Blender knowledge is needed, but the students should be able to:
 * browse the internet and download files;
 * open a console, browse directories and list files from the command line in the chosen platform (Linux, MacOS, or MS Windows);
-* create and edit simple FDS cases with any sane text editor (eg. [Notepad++](https://notepad-plus-plus.org)) in MS Windows);
+* create and edit simple FDS cases with any sane text editor (eg. [Notepad++](https://notepad-plus-plus.org) in MS Windows);
 * run simple FDS cases and visualize the results with Smokeview;
 * open `.csv` files and make graphs of the imported FDS data in [Libroffice Calc](https://www.libreoffice.org/), or any other tool.
 

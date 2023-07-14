@@ -12,7 +12,7 @@ able to keep learning by themselves, if interested.
 If a fully *open source toolchain* is employed, the student can be guided through direct experience of:
 * the importance of transparent tools for the engineering/scientific practice as an added value for the dependability of their results (eg. public peer-review is facilitated, no hidden algorithms/data),
 * the role of Communities and social interaction in open source projects, 
-* the advantages of the [sharing economy](), as a just and effective alternative to the [gated economy]().
+* the advantages of the [sharing economy](https://en.wikipedia.org/wiki/Sharing_economy), as a just and effective alternative to the gated economy.
 
 ## Requirements
 
@@ -27,7 +27,7 @@ Due to its hands-on and interactive nature, the lesson has proven to be much mor
 The students should already have a basic knowledge of the fire safety engineering topics. No previous Blender knowledge is needed, but the students should be able to:
 * browse the internet and download files;
 * open a console, browse directories and list files from the command line in the chosen platform (Linux, MacOS, or MS Windows);
-* create and edit simple FDS cases with any sane text editor (eg. [Notepad++](https://notepad-plus-plus.org)) in MS Windows);
+* create and edit simple FDS cases with any sane text editor (eg. [Notepad++](https://notepad-plus-plus.org) in MS Windows);
 * run simple FDS cases and visualize the results with Smokeview;
 * open `.csv` files and make graphs of the imported FDS data in [Libroffice Calc](https://www.libreoffice.org/), or any other tool.
 
@@ -47,7 +47,7 @@ FIXME bf folder, thouse5, syntax highlighting for the text editor
 Before starting the lesson:
 * prepare and check the initial presentation;
 * set the right zoom level in the Blender session of the trainer, the default level is generally too small;
-* switch on the keystrokes and mouse clicks overlay in Blender, I suggest using the [`Shortcut VUr` addon](https://github.com/jayanam/shortcut_VUr));
+* switch on the keystrokes and mouse clicks overlay in Blender, I suggest using the [`Screencast-Keys` addon](https://github.com/nutti/Screencast-Keys);
 * print enough copies of the example cases drawing;
 * prepare FDS code snippets, if needed;
 * review the great [Blender 3.0 Beginner donut tutorial](https://www.youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD), [Blender Guru](https://www.blenderguru.com/) for inspiration.
@@ -57,9 +57,9 @@ During the lesson:
 * and have fun: Blender is magic, FDS is amazing!
 
 After the lesson:
-* thanks the students for their effort,
+* thank the students for their effort,
 * be proud of yourself (you did it!),
-* reserve some time to ask the student's opinion about possible improvements.
+* reserve some time to ask the student's opinion about possible improvements, and share it back with this Community.
 
 ## Lesson rules
 
@@ -78,16 +78,16 @@ After sharing, ask for the student's approval of the rules.
 | :---: | :--- | :--- | :--- |
 | 0:00  | Introduction | Introduce yourself | The students quickly introduce themselves and why they choose to attend |
 |       | Objective | State the lesson objective, share the rules | Obtain approval |
-|       | Blender world | Present the slides on Blender background and fundamentals, with short video, and the relevance of open source initiatives | Discuss: has anyone used Blender before? What applications with FDS? |
+|       | Blender world | Present the [slides]() on Blender background and fundamentals, with short video, and the relevance of open source initiatives | Discuss: has anyone used Blender before? What applications with FDS? |
 | 15:00 | End |  | |
 
 ### Install BlenderFDS, explore its UI (25 minutes)
 
 | Time  | Activity | Description | Interaction |
 | :---: | :--- | :--- | :--- |
-| 0:00  | Install | Open Blender, show Preferences panel, install BlenderFDS addon, load its default settings | Same |
-|       | UI structure | Show the Preferences panel, close it, quickly show the default user interface editors (`3DView`, `Outliner`, `Properties`, `Text Editor`) and customization of areas (move border, open new editor) | Explore |
-|       | Save case | Save the default file on `bf/demo.blend`, set the FDS case directory to `bf/demo` | Same |
+| 0:00  | Install | Open Blender, show Preferences panel, [install BlenderFDS addon](Install), load its default settings, show upgrade options | Same |
+|       | UI structure | Show the Preferences panel, close it, quickly show the default user interface editors (`3DView`, `Outliner`, `Properties`, `Text Editor`) and customization of areas (move border, open new editor), explain we only use 10% of Blender complexity | Explore |
+|       | Save case | Create the `bf` directory, save the default file on `bf/demo.blend`, set the FDS case directory to `bf/demo` | Same |
 |       | Run case | Compute the `demo.blend` case from BlenderFDS, run Smokeview, show output files, open `demo_hrr.csv` in Libreoffice | Same |
 | 25:00 | End |  | |
 
@@ -106,10 +106,10 @@ After sharing, ask for the student's approval of the rules.
 
 | Time  | Activity | Description | Interaction |
 | :---: | :--- | :--- | :--- |
-| 0:00  | Open `thouse5.fds` | Open `visualization/thouse5.fds` in the text editor, show no syntax highlighting | Same |
-|       | Install syntax highlighting | Install syntax highlighting in the text editor | Same |
+| 0:00  | Open `thouse5.fds` | Open [`visualization/thouse5.fds`](https://github.com/firemodels/smv/blob/master/Verification/Visualization/thouse5.fds) in the text editor, show no syntax highlighting | Same |
+|       | Install syntax highlighting | Install [syntax highlighting](Quickstart#step-6-look-at-what-you-have-done) in the text editor | Same |
 |       | Explore case text | Explore `thouse5.fds` in the text editor with syntax highlighting, explain how syntax highlighting helps preventing syntax errors | Same, then discuss: what to expect from this case (eg. geometry, output) |
-| 20:00 | Import case in BlenderFDS | Back to Blender, import `thouse5.fds`, show correspondance to what students expected, set simulation end time to 10 seconds in `TIME` > `T_END` | Same |
+| 20:00 | Import case in BlenderFDS | Back to Blender, import `thouse5.fds`, show correspondance to what students expected, set simulation end time to 10 seconds in `TIME T_END` | Same |
 |       | Save case | Save in `bf/thouse5.blend`, set the FDS case directory to `bf/thouse5` | Same |
 |       | Run case | Compute the `thouse5.blend` case from BlenderFDS, run Smokeview, show output files, open `thouse5_hrr.csv` in Libreoffice | Same |
 | 35:00 | Explore `Blender Scenes` | Show how to switch to another `Scene`, explain that each `Scene` is a distinct FDS case, the `.blend` file can act as a container, the assets (Blender datablocks) are shared | Same |
@@ -121,7 +121,7 @@ After sharing, ask for the student's approval of the rules.
 | :---: | :--- | :--- | :--- |
 | 0:00  | New `Scene` | Add a new empty `Scene`| Same |
 |       | New cube | Add a new cube in the `3DView` from  `Add > Mesh > Cube` | Same |
-|       | `Object` transformations | Grab, rotate, and scale the cube with the `3DView` tools. Then introduce keyboard shortcuts (`G`, `R`, `S`). Show how to set the `Object` dimension and trasformations in the sidepanel. Show grabbing along the x axis precisely ( eg. `G` + `X` + `3.5`) | Play |
+|       | `Object` transformations | Grab, rotate, and scale the cube with the `3DView` tools. Then introduce keyboard shortcuts (`G`, `R`, `S`). Show how to set the `Object` dimension and trasformations in the sidepanel. Show grabbing along the x axis precisely ( eg. `G` + `X` + `3.5`). Show undo/redo (eg. `Ctrl-Z`, `Shift-Ctrl-Z`) | Play |
 |       | New plane | Add a new plane in the `3DView` from  `Add > Mesh > Plane` | Same |
 |       | Snapping  | Switch on the vertex snapping (*magnet* icon), grab the plane and show snapping to the cube | Play |
 |       | `Outliner` | Show the `Outliner`, a running inventory of your datablocks |  |
@@ -150,7 +150,7 @@ After sharing, ask for the student's approval of the rules.
 | :---: | :--- | :--- | :--- |
 | 0:00  | Linked/Unlinked | Go to `Object Mode`. Duplicate the *My toy* cube (`Object > Duplicate Objects`), and call the copy *My unlinked toy*. Duplicate linked the *My toy* cube (`Object > Duplicate Linked`), and call the copy *My linked toy*. Show the difference between linked/unlinked datablocks by going to `Edit Mode` and editing the *My toy* shape. | Same |
 |       | Separate shapes | Select the *My toy* cube and go to `Edit Mode`. Select a couple of faces and separate them (`Mesh > Separate`). Show the selected faces are now the shape of another `Object`. | Same |
-| 30:00 | End |  | |
+| 10:00 | End |  | |
 
 ### Pause (10 minutes)
 

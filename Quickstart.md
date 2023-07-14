@@ -83,9 +83,7 @@ The navigation gizmo can be found in the top right of the editor. From top to bo
  * by dragging the colored gizmo you **orbit** the view around;
  * when clicking any of the axis labels you **align** to that view;
  * you **zoom** the view by dragging over the *magnifying glass* icon;
- * for **panning**, drag over the *hand* icon;
- 
-magnifying glass.
+ * for **panning**, drag over the *hand* icon.
 
 ### The Mode selector
 

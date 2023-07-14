@@ -150,9 +150,18 @@ After sharing, ask for the student's approval of the rules.
 | :---: | :--- | :--- | :--- |
 | 0:00  | Linked/Unlinked | Go to `Object Mode`. Duplicate the *My toy* cube (`Object > Duplicate Objects`), and call the copy *My unlinked toy*. Duplicate linked the *My toy* cube (`Object > Duplicate Linked`), and call the copy *My linked toy*. Show the difference between linked/unlinked datablocks by going to `Edit Mode` and editing the *My toy* shape. | Same |
 |       | Separate shapes | Select the *My toy* cube and go to `Edit Mode`. Select a couple of faces and separate them (`Mesh > Separate`). Show the selected faces are now the shape of another `Object`. | Same |
-| 30:00 | End |  | |
+| 10:00 | End |  | |
 
 ### Pause (10 minutes)
+
+***
+
+### Quick summary (10 minutes)
+
+| Time  | Activity | Description | Interaction |
+| :---: | :--- | :--- | :--- |
+| 0:00  | Linked/Unlinked | Show slides what we learned so far |      |
+| 10:00 | End |  | |
 
 ***
 

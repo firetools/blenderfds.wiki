@@ -86,7 +86,7 @@ After sharing, ask for the student's approval of the rules.
 | Time  | Activity | Description | Interaction |
 | :---: | :--- | :--- | :--- |
 | 0:00  | Install | Open Blender, show Preferences panel, [install BlenderFDS addon](Install), load its default settings, show upgrade options | Same |
-|       | UI structure | Show the Preferences panel, close it, quickly show the default user interface editors (`3DView`, `Outliner`, `Properties`, `Text Editor`) and customization of areas (move border, open new editor) | Explore |
+|       | UI structure | Show the Preferences panel, close it, quickly show the default user interface editors (`3DView`, `Outliner`, `Properties`, `Text Editor`) and customization of areas (move border, open new editor), explain we only use 10% of Blender complexity | Explore |
 |       | Save case | Create the `bf` directory, save the default file on `bf/demo.blend`, set the FDS case directory to `bf/demo` | Same |
 |       | Run case | Compute the `demo.blend` case from BlenderFDS, run Smokeview, show output files, open `demo_hrr.csv` in Libreoffice | Same |
 | 25:00 | End |  | |

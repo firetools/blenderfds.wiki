@@ -57,9 +57,9 @@ During the lesson:
 * and have fun: Blender is magic, FDS is amazing!
 
 After the lesson:
-* thanks the students for their effort,
+* thank the students for their effort,
 * be proud of yourself (you did it!),
-* reserve some time to ask the student's opinion about possible improvements.
+* reserve some time to ask the student's opinion about possible improvements, and share it back with this Community.
 
 ## Lesson rules
 
@@ -78,7 +78,7 @@ After sharing, ask for the student's approval of the rules.
 | :---: | :--- | :--- | :--- |
 | 0:00  | Introduction | Introduce yourself | The students quickly introduce themselves and why they choose to attend |
 |       | Objective | State the lesson objective, share the rules | Obtain approval |
-|       | Blender world | Present the slides on Blender background and fundamentals, with short video, and the relevance of open source initiatives | Discuss: has anyone used Blender before? What applications with FDS? |
+|       | Blender world | Present the [slides]() on Blender background and fundamentals, with short video, and the relevance of open source initiatives | Discuss: has anyone used Blender before? What applications with FDS? |
 | 15:00 | End |  | |
 
 ### Install BlenderFDS, explore its UI (25 minutes)
@@ -109,7 +109,7 @@ After sharing, ask for the student's approval of the rules.
 | 0:00  | Open `thouse5.fds` | Open `visualization/thouse5.fds` in the text editor, show no syntax highlighting | Same |
 |       | Install syntax highlighting | Install syntax highlighting in the text editor | Same |
 |       | Explore case text | Explore `thouse5.fds` in the text editor with syntax highlighting, explain how syntax highlighting helps preventing syntax errors | Same, then discuss: what to expect from this case (eg. geometry, output) |
-| 20:00 | Import case in BlenderFDS | Back to Blender, import `thouse5.fds`, show correspondance to what students expected, set simulation end time to 10 seconds in `TIME` > `T_END` | Same |
+| 20:00 | Import case in BlenderFDS | Back to Blender, import `thouse5.fds`, show correspondance to what students expected, set simulation end time to 10 seconds in `TIME T_END` | Same |
 |       | Save case | Save in `bf/thouse5.blend`, set the FDS case directory to `bf/thouse5` | Same |
 |       | Run case | Compute the `thouse5.blend` case from BlenderFDS, run Smokeview, show output files, open `thouse5_hrr.csv` in Libreoffice | Same |
 | 35:00 | Explore `Blender Scenes` | Show how to switch to another `Scene`, explain that each `Scene` is a distinct FDS case, the `.blend` file can act as a container, the assets (Blender datablocks) are shared | Same |

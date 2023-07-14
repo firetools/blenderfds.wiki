@@ -121,7 +121,7 @@ After sharing, ask for the student's approval of the rules.
 | :---: | :--- | :--- | :--- |
 | 0:00  | New `Scene` | Add a new empty `Scene`| Same |
 |       | New cube | Add a new cube in the `3DView` from  `Add > Mesh > Cube` | Same |
-|       | `Object` transformations | Grab, rotate, and scale the cube with the `3DView` tools. Then introduce keyboard shortcuts (`G`, `R`, `S`). Show how to set the `Object` dimension and trasformations in the sidepanel. Show grabbing along the x axis precisely ( eg. `G` + `X` + `3.5`) | Play |
+|       | `Object` transformations | Grab, rotate, and scale the cube with the `3DView` tools. Then introduce keyboard shortcuts (`G`, `R`, `S`). Show how to set the `Object` dimension and trasformations in the sidepanel. Show grabbing along the x axis precisely ( eg. `G` + `X` + `3.5`). Show undo/redo (eg. `Ctrl-Z`, `Shift-Ctrl-Z`) | Play |
 |       | New plane | Add a new plane in the `3DView` from  `Add > Mesh > Plane` | Same |
 |       | Snapping  | Switch on the vertex snapping (*magnet* icon), grab the plane and show snapping to the cube | Play |
 |       | `Outliner` | Show the `Outliner`, a running inventory of your datablocks |  |

@@ -87,7 +87,7 @@ After sharing, ask for the student's approval of the rules.
 | :---: | :--- | :--- | :--- |
 | 0:00  | Install | Open Blender, show Preferences panel, install BlenderFDS addon, load its default settings | Same |
 |       | UI structure | Show the Preferences panel, close it, quickly show the default user interface editors (`3DView`, `Outliner`, `Properties`, `Text Editor`) and customization of areas (move border, open new editor) | Explore |
-|       | Save case | Save the default file on `bf/demo.blend`, set the FDS case directory to `bf/demo` | Same |
+|       | Save case | Create the `bf` directory, asave the default file on `bf/demo.blend`, set the FDS case directory to `bf/demo` | Same |
 |       | Run case | Compute the `demo.blend` case from BlenderFDS, run Smokeview, show output files, open `demo_hrr.csv` in Libreoffice | Same |
 | 25:00 | End |  | |
 

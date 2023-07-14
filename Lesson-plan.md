@@ -158,6 +158,26 @@ After sharing, ask for the student's approval of the rules.
 
 ### `Burning room` from scratch (50 minutes)
 
+| Time  | Activity | Description | Interaction |
+| :---: | :--- | :--- | :--- |
+| 0:00  | Quick summary | What we learned so far, show the slides | | 
+|       | Drawing | Describe the `burning room` case drawing | | 
+| 0:05  | New `Scene` | Add a new empty `Scene`, name it *room* | Same |
+|       | Case directory | Set its case directory to `bf/room` | |
+|       | `OBST` burner | Add new cylinder, set its name to *OBurner*, set center position (z position, apply location), set size, set namelist to `OBST`, discuss `XB` and set it to `Voxels`, set `SURF_ID` to `INERT` | |
+|       | `VENT` burner | Add new circle, set its name to *VBurner*, set center position (z position), set size, go to `Edit Mode` and fill it (F), set namelist to `VENT`, discuss `XB` and set it to `Pixels`, set `SURF_ID` to `Burner bc` | |
+|       | Parent and move | Parent *VBurner* to *OBurner* (by context menu or d&d), and move *OBurner* to the chosen position in the room | |
+|       | `OBST` wall | Add new plane, set its name to *OWall*. Set incremental snapping. In `Edit Mode` rotate it vertically, move upwards, and set its size. Add `Solidify` modifier. Set namelist to `OBST`, discuss `XB` and set it to `Voxels`. Add `Gypsum Plaster` `MATL` from snippet, set `SURF_ID` to `Wall bc`. | |
+|       | `OBST` door | Add new cube, set its name to *ODoor*, set center position (z position, apply location), set size, set namelist to `OBST`, discuss `XB` and set it to `Voxels`, set `SURF_ID` to `Wood panel bc`. | |
+|       | Door to wall | Parent *ODoor* to *OWall*. Select *OWall* add boolean modifier and subtract the *ODoor*. Show carved hole in the wall. | |
+|       | Domain | Add new plane, set its name to *Domain*. Set vertices snapping. In `Edit Mode` extrude to the *OWall* height. Set its size, set namelist to `MESH`, set `IJK` with the operator. | |
+|       | Domain bc | Duplicate the *Domain* `Object`, set its name to *Domain open*. In the `Outliner`, put *Domain* and *Domain open* in a new *CDomain* collection. Set namelist to `VENT`, discuss `XB` and set it to `Faces`, set `SURF_ID` to `OPEN`. Show the exported geometry, show the generated faces. Go to `Edit Mode` and remove the lower face.
+|       | Case configuration | Show `HEAD` and `TIME`, they should be ready. Load the `REAC` snippet. | |
+|       |
+|       | Output namelists | `SLCF` `DEVC` `BNDF` `ISOF`| |
+|       | Parallel computation | Split *Domain* and set `MPI_PROCESS` | |
+|       | Quick summary | What we learned so far | |
+
 FIXME burning room drawing
 
 FIXME

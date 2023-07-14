@@ -156,18 +156,29 @@ After sharing, ask for the student's approval of the rules.
 
 ***
 
-### Quick summary (10 minutes)
+### Quick recap (10 minutes) FIXME timing
 
 | Time  | Activity | Description | Interaction |
 | :---: | :--- | :--- | :--- |
-| 0:00  | Linked/Unlinked | Show slides what we learned so far |      |
+| 0:00  | Recap | Show slides of what we learned so far |      |
 | 10:00 | End |  | |
 
 ***
 
 ### `Burning room` from scratch (50 minutes)
 
-FIXME burning room drawing
+FIXME burning room drawing and repo
+
+| Time  | Activity | Description | Interaction |
+| :---: | :--- | :--- | :--- |
+| 0:00  | Intro | Show draw with quotations, explain that you could import a CAD file, or model it directly in Blender |      |
+| 5:00  | New | Open new blend file, add new empty `Scene` and name it `room`, delete the `Example_case` `Scene`, set its FDS directory to `bf/room`, add new `Collection` and name it `Obstacles` |      |
+| 0:00  | Intro | Show draw with quotations |      | FIXME
+| 0:00  | Intro | Show draw with quotations |      |
+| 0:00  | Intro | Show draw with quotations |      |
+| 10:00 | End |  | |
+
+
 
 FIXME
 

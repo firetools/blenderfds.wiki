@@ -107,7 +107,7 @@ After sharing, ask for the student's approval of the rules.
 | Time  | Activity | Description | Interaction |
 | :---: | :--- | :--- | :--- |
 | 0:00  | Open `thouse5.fds` | Open [`visualization/thouse5.fds`](https://github.com/firemodels/smv/blob/master/Verification/Visualization/thouse5.fds) in the text editor, show no syntax highlighting | Same |
-|       | Install syntax highlighting | Install syntax highlighting in the text editor | Same |
+|       | Install syntax highlighting | Install [syntax highlighting](Quickstart#step-6-look-at-what-you-have-done) in the text editor | Same |
 |       | Explore case text | Explore `thouse5.fds` in the text editor with syntax highlighting, explain how syntax highlighting helps preventing syntax errors | Same, then discuss: what to expect from this case (eg. geometry, output) |
 | 20:00 | Import case in BlenderFDS | Back to Blender, import `thouse5.fds`, show correspondance to what students expected, set simulation end time to 10 seconds in `TIME T_END` | Same |
 |       | Save case | Save in `bf/thouse5.blend`, set the FDS case directory to `bf/thouse5` | Same |

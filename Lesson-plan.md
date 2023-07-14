@@ -47,7 +47,7 @@ FIXME bf folder, thouse5, syntax highlighting for the text editor
 Before starting the lesson:
 * prepare and check the initial presentation;
 * set the right zoom level in the Blender session of the trainer, the default level is generally too small;
-* switch on the keystrokes and mouse clicks overlay in Blender, I suggest using the [`Shortcut VUr` addon](https://github.com/jayanam/shortcut_VUr));
+* switch on the keystrokes and mouse clicks overlay in Blender, I suggest using the [`Screencast-Keys` addon](https://github.com/nutti/Screencast-Keys);
 * print enough copies of the example cases drawing;
 * prepare FDS code snippets, if needed;
 * review the great [Blender 3.0 Beginner donut tutorial](https://www.youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD), [Blender Guru](https://www.blenderguru.com/) for inspiration.

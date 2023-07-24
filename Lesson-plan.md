@@ -165,8 +165,8 @@ After sharing, ask for the student's approval of the rules.
 | 0:05  | New `Scene` | Add a new empty `Scene`, name it *room* | Same |
 |       | Case directory | Set its case directory to `bf/room` | |
 |       | `OBST` burner | Add new cylinder, set its name to *OBurner*, set center position (z position, apply location), set size, set namelist to `OBST`, discuss `XB` and set it to `Voxels`, set `SURF_ID` to `INERT` | |
-|       | `VENT` burner | Add new circle, set its name to *VBurner*, set center position (z position), set size, go to `Edit Mode` and fill it (F), set namelist to `VENT`, discuss `XB` and set it to `Pixels`, set `SURF_ID` to `Burner bc` | |
-|       | Parent and move | Parent *VBurner* to *OBurner* (by context menu or d&d), and move *OBurner* to the chosen position in the room | |
+|       | `VENT` burner | Add new circle, set its name to *VBurner*, set center position (z position), set size, go to `Edit Mode` and fill it (`F`), set namelist to `VENT`, discuss `XB` and set it to `Pixels`, set `SURF_ID` to `Burner bc` | |
+|       | Parent and move | Parent *VBurner* to *OBurner* (context menu or d&d), and move *OBurner* to the chosen position in the room | |
 |       | `OBST` wall | Add new plane, set its name to *OWall*. Set incremental snapping. In `Edit Mode` rotate it vertically, move upwards, and set its size. Add `Solidify` modifier. Set namelist to `OBST`, discuss `XB` and set it to `Voxels`. Add `Gypsum Plaster` `MATL` from snippet, set `SURF_ID` to `Wall bc`. | |
 |       | `OBST` door | Add new cube, set its name to *ODoor*, set center position (z position, apply location), set size, set namelist to `OBST`, discuss `XB` and set it to `Voxels`, set `SURF_ID` to `Wood panel bc`. | |
 |       | Door to wall | Parent *ODoor* to *OWall*. Select *OWall* add boolean modifier and subtract the *ODoor*. Show carved hole in the wall. | |

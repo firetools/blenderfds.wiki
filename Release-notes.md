@@ -28,7 +28,7 @@ A new **major** stable release is out.
 
 | Tool | Required version |
 | :--- | ---: |
-| Blender | [4.0.1](https://www.blender.org/download/) |
+| Blender | [4.1.1](https://www.blender.org/download/) |
 | FDS  | [6.8.0](https://pages.nist.gov/fds-smv/) |
 
 ### What's new

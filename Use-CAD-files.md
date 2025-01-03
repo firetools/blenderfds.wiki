@@ -37,7 +37,7 @@ When exported, also the Smokeview `.GE1` file gets created and linked to the FDS
 &DUMP RENDER_FILE='yourfilename.GE1' /
 ```
 
-After running the FDS case and opening it in Smokeview, by pressing the `Q` shortcut key you cycle between visualizations.
+After running the FDS case and opening it in Smokeview, by pressing the lowercase `q` shortcut key you cycle between visualizations.
 
 Here is an example of Smokeview visualizing the geometry as read by FDS:
 
